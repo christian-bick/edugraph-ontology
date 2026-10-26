@@ -18,7 +18,7 @@ dates or downstream adoption.
   and final decisions across the consolidation series, organized by the resulting structure.
 - [Working-plan archive](2026-10-working-plan-archive.md): disposition of the removed plans,
   preserving unfinished findings and optional choices as they stood on 2026-10-26.
-- [v0.32.0 dataset adoption](../releases/v0.32.0-dataset-adoption.md): the implementation
+- [v0.32.0 dataset adoption](https://github.com/christian-bick/edugraph-ontology/blob/v0.32.0/docs/releases/v0.32.0-dataset-adoption.md): the released implementation
   handover for identifier, definition, eligibility and relation changes since v0.31.0.
 
 Detailed former drafts and curriculum mappings remain in

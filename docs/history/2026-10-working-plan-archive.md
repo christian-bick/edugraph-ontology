@@ -6,7 +6,7 @@ The final pre-cleanup sources remain available at
 [commit 337e1ec](https://github.com/christian-bick/edugraph-ontology/tree/337e1ec8b3fc06094a8ace4deb356ca2d793fa01/docs/plan).
 
 The [tree-organized design history](2026-10-hierarchy-design-decisions.md) preserves the
-consolidation decisions. The [v0.32.0 dataset handover](../releases/v0.32.0-dataset-adoption.md)
+consolidation decisions. The [v0.32.0 dataset handover](https://github.com/christian-bick/edugraph-ontology/blob/v0.32.0/docs/releases/v0.32.0-dataset-adoption.md)
 replaces the scattered adoption notes. Current rules and workflows remain in
 [the reference library](../README.md) and [DOCS.md](../../DOCS.md).
 

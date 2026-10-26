@@ -40,7 +40,7 @@ snapshot, not an additional present defect.
 | [Statistics](#statistics) | Central tendency and inference |
 | [Repository decisions](#cross-cutting-dispositions-and-repository-decisions) | Parked proposals, documentation and generated RDF |
 
-Implementation consequences are in the [dataset adoption handover](../releases/v0.32.0-dataset-adoption.md).
+Implementation consequences are in the [released dataset adoption handover](https://github.com/christian-bick/edugraph-ontology/blob/v0.32.0/docs/releases/v0.32.0-dataset-adoption.md).
 Unfinished matters outside this family review are preserved in the
 [working-plan archive](2026-10-working-plan-archive.md).
 

@@ -11,7 +11,7 @@ Start here when changing a descriptor, relation, or competency description.
 | Review or implement any ontology change | [Change review](change-review.md), plus the relevant references above |
 | Use descriptors with annotated content or models | [Content evidence](content-evidence.md), especially [labeling eligibility](content-evidence.md#ont-e7--label-observable-descriptors-not-organizational-nodes), and [annotations and models](annotations-and-models.md) |
 | Review proof, evidence, or error-guarantee context | [Justification Scopes](justification.md) and [content evidence](content-evidence.md) |
-| Adopt v0.32.0 in the dataset | [Dataset adoption handover](releases/v0.32.0-dataset-adoption.md) |
+| Adopt v0.32.0 in the dataset | [Released dataset adoption handover](https://github.com/christian-bick/edugraph-ontology/blob/v0.32.0/docs/releases/v0.32.0-dataset-adoption.md) |
 | Review hierarchy alternatives and final decisions by family | [Hierarchy design decisions](history/2026-10-hierarchy-design-decisions.md) |
 | Recover unfinished boundary, curriculum, validation or consumer findings from the retired plans | [Working-plan archive](history/2026-10-working-plan-archive.md) |
 | Read brief summaries of completed work | [History](history/README.md) |

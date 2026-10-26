@@ -169,7 +169,7 @@ Review the [release notes](docs/releases/) and
 before upgrading consumers. Identifier, definition, relation, and labeling-eligibility changes
 can affect stored annotations, generated-client keys, and model vocabularies. Brief accounts of
 completed work are in [history](docs/history/README.md). The
-[v0.32.0 dataset handover](docs/releases/v0.32.0-dataset-adoption.md) specifies adoption from
+[v0.32.0 dataset handover](https://github.com/christian-bick/edugraph-ontology/blob/v0.32.0/docs/releases/v0.32.0-dataset-adoption.md) specifies adoption from
 v0.31.0; implementation and completion records belong in the consuming repository.
 
 ---
