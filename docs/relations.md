@@ -43,7 +43,8 @@ Apply two authoring rules to relation assertions in the descriptor Turtle files:
 
 For example, the hypothetical pair `A inverts B` and `A expands B` repeats a parent property.
 The pair `A expands B` and `A integrates B` is also disallowed, although neither assertion
-is derived from the other. It requires choosing the intended progression relationship.
+is derived from the other. Choose using the conceptual-expansion precedence in
+[ONT-R6](#ont-r6--prefer-conceptual-expansion-over-strategy-integration).
 Relations in different families remain independent; this is not a one-relation-total rule or
 a restriction on how many different entities a descriptor may relate to. `involves` is separate
 composition, not a member of these three families.
@@ -85,12 +86,16 @@ interval intersections.
 
 Use the existing progression relations for objective conceptual relationships:
 
-| Relation | Authoring question | Example from the ontology |
+| Relation | Authoring question | Example (authored unless marked illustrative) |
 | --- | --- | --- |
 | `expands` | How does understanding A extend or build on understanding B? | `Multiplication expands Addition` |
 | `inverts` | Does that expansion reverse the underlying operation or concept? | `Subtraction inverts Addition` |
-| `integrates` | Is B used as a component in constructing or applying A? | `Multiplication integrates Iteration` |
+| `integrates` | With A's conceptual basis accounted for, does B supply a strategy for applying A? | Illustrative, not currently asserted: `PythagoreanTheorem integrates Exponentiation` |
 | `translates` | Does that integration express a different representation or perspective? | `BaseTenBlocks translates Base10` |
+
+Apply [ONT-R6](#ont-r6--prefer-conceptual-expansion-over-strategy-integration) before choosing
+between the expansion and integration families. The examples remain subject to that review;
+an assertion's presence is not evidence of its correctness.
 
 Explain the particular relationship before adding the edge. For `inverts` and `translates`,
 record the intended direction; do not add both forward directions merely because the conceptual
@@ -149,6 +154,32 @@ automatically copy every relation of its descriptors onto the composed competenc
 The current generated descriptor clients do not expose `involves` helpers; a consumer using
 competency descriptions must handle those schema relations explicitly.
 
+## ONT-R6 — Prefer conceptual expansion over strategy integration
+
+For each directed pair A to B, assess conceptual development first. If understanding A extends
+or builds on understanding B, use `expands`, or `inverts` when the more specific reversal meaning
+applies. This takes precedence over `integrates` and `translates`, even when B also supplies a
+way to solve problems involving A. A conceptual connection here means an explained development
+of understanding, not association, co-occurrence, or a shared structural parent.
+
+Use `integrates` only when A's conceptual basis is accounted for and B contributes a
+strategy for applying A rather than explaining that conceptual development. Identify the other
+concepts that account for A's development and the particular role B plays in the strategy.
+The account must point to reviewed expansion relations or a justified foundation/no-expansion
+decision. If those relations are missing, record and resolve the coverage gap; do not use
+`integrates` to stand in for missing conceptual progression. Merely appearing in a formula or
+being one possible calculation is insufficient to justify a reusable relation between concepts.
+
+For example, `Multiplication expands Addition` describes the conceptual step from addition to
+equal groups and scaling. Repeated addition can also be a calculation strategy, but that reuse
+does not make `integrates` the appropriate relation for this pair.
+
+Record the conceptual increment or strategy, the intended direction, and a contrasting
+example in the change review. Assess existing edges individually; neither a blanket conversion
+from `integrates` to `expands` nor the absence of an expansion edge proves the right relation.
+Structural ancestry and progression reachability do not establish a new direct assertion;
+apply [ONT-R4](#ont-r4--state-the-inference-rule-separately).
+
 ## Audit
 
 - [ ] **ONT-R1:** Authored assertions use only primary properties, with at most one relation per family for each directed pair; every choice has a justified meaning and direction.
@@ -156,3 +187,4 @@ competency descriptions must handle those schema relations explicitly.
 - [ ] **ONT-R3:** Progression expresses a specific conceptual relationship rather than an assumed teaching sequence; the combined progression graph has no self-edge or cycle, including mixed-relation cycles, after inverse normalization.
 - [ ] **ONT-R4:** Any inference names its rule and does not confuse traversal with entailment.
 - [ ] **ONT-R5:** Competency composition remains open, conjunctive, and separate from structural organization.
+- [ ] **ONT-R6:** Conceptual expansion takes precedence, with `inverts` retained where appropriate; each retained integration or translation identifies A's conceptual basis and B's distinct strategy or representation role.

@@ -242,6 +242,12 @@ The two general relations are `expands` and `integrates`, with `inverts` and `tr
 as their respective subproperties. They describe proposed conceptual dependencies rather than
 a mandatory sequence for every learner.
 
+Conceptual development is the primary account of how understanding grows; a borrowed
+strategy serves a different purpose. Giving the conceptual account priority keeps the expansion
+graph informative even when the same knowledge is also used in calculations. The authoring
+decision and subproperty handling are specified in
+[ONT-R6](docs/relations.md#ont-r6--prefer-conceptual-expansion-over-strategy-integration).
+
 Their coverage and inference semantics remain a separate refinement task. The capability rule
 for `specializes` does not decide how progression propagates through a hierarchy:
 a `partOf` relation may also contribute to a justified inference without permitting capability
@@ -271,7 +277,10 @@ Growing with implied inversion: Entity A inverts Entity B when the expands relat
 
 ### 3.2 Integrates
 
-Directly applying formed capabilities: A *integrates* B when the relation explains a reference between parts of the competency space, showing that the capabilities formed in B are directly applied in A. 
+Directly applying formed capabilities: integration records how an already-accounted-for concept
+uses knowledge from elsewhere as part of a strategy. It does not substitute for explaining
+that concept's development. The illustrations below describe possible application roles;
+each proposed assertion still needs the pair-specific review in ONT-R6, especially for broad fields.
 
 | Field | Example |
 | :---- | :---- |
