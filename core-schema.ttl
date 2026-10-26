@@ -105,7 +105,7 @@ edu:integratedBy rdf:type owl:ObjectProperty ;
                  owl:inverseOf edu:integrates ;
                  rdfs:domain edu:CompetencyEntity ;
                  rdfs:range edu:CompetencyEntity ;
-                 rdfs:isDefinedBy "A is integrated by B when A is used as a component in constructing or applying B." ;
+                 rdfs:isDefinedBy "A is integrated by B when B's conceptual basis is accounted for and A supplies a strategy for applying B rather than its conceptual development." ;
                  rdfs:comment "This is the inverse direction of integrates." .
 
 
@@ -114,7 +114,7 @@ edu:integrates rdf:type owl:ObjectProperty ;
                rdfs:subPropertyOf owl:topObjectProperty ;
                rdfs:domain edu:CompetencyEntity ;
                rdfs:range edu:CompetencyEntity ;
-               rdfs:isDefinedBy "A integrates B when B is used as a component in constructing or applying A." ;
+               rdfs:isDefinedBy "A integrates B when A's conceptual basis is accounted for and B supplies a strategy for applying A rather than its conceptual development." ;
                rdfs:comment "Multiplication integrates Iteration." .
 
 
@@ -209,7 +209,7 @@ edu:translatedBy rdf:type owl:ObjectProperty ;
                  owl:inverseOf edu:translates ;
                  rdfs:domain edu:CompetencyEntity ;
                  rdfs:range edu:CompetencyEntity ;
-                 rdfs:isDefinedBy "A is translated by B when B represents A through a different form or perspective." ;
+                 rdfs:isDefinedBy "A is translated by B when B integrates A through a different representation or perspective of A." ;
                  rdfs:comment "This is the inverse direction of translates." .
 
 
@@ -218,7 +218,7 @@ edu:translates rdf:type owl:ObjectProperty ;
                rdfs:subPropertyOf edu:integrates ;
                rdfs:domain edu:CompetencyEntity ;
                rdfs:range edu:CompetencyEntity ;
-               rdfs:isDefinedBy "A translates B when A represents B through a different form or perspective, using B as a component of that representation." ;
+               rdfs:isDefinedBy "A translates B when A integrates B through a different representation or perspective of B." ;
                rdfs:comment "BaseTenBlocks translates Base10. The authored direction does not declare the property symmetric." .
 
 
