@@ -43,9 +43,33 @@ export function assertNumericStructure(context: OntologyContext): void {
   ok(context.related(arithmeticExpression, relation.specializes, "authored").includes(iri("MathematicalExpression")));
   ok(within(arithmeticExpression, iri("FormalMathematics")), "arithmetic expressions retain their formal ancestry");
   strictEqual(context.isLabelEligible(arithmeticExpression), true);
-  for (const name of ["MathematicalExpression", "AlgebraicExpression", "PiecewiseExpression", "GroupingSymbol", "OrderOfOperations"]) {
+  for (const name of ["MathematicalExpression", "AlgebraicExpression", "PiecewiseExpression", "ExpressionStructure"]) {
     strictEqual(within(iri(name), iri("Arithmetic")), false,
       "arithmetic expression placement does not move general or symbolic expression concepts");
+  }
+
+  const evaluation = iri("ArithmeticEvaluation");
+  const evaluationTopics = ["GroupingSymbol", "IteratedOperation", "OrderOfOperations"].map(iri).sort();
+  deepStrictEqual([...context.related(evaluation, relation.structuredBy)].sort(), evaluationTopics,
+    "arithmetic evaluation organizes exactly its three constituent topics");
+  deepStrictEqual([...context.related(evaluation, relation.hasPart)].sort(), evaluationTopics);
+  strictEqual(context.related(evaluation, relation.specializedBy).length, 0);
+  strictEqual(context.isLabelEligible(evaluation), false, "arithmetic evaluation is an organizational Area");
+  ok(context.related(evaluation, relation.partOf, "authored").includes(iri("Arithmetic")));
+  ok(context.related(evaluation, relation.integrates, "authored").includes(arithmeticExpression));
+  strictEqual(within(arithmeticExpression, evaluation), false,
+    "integration does not make arithmetic expressions constituents of evaluation");
+  for (const topic of evaluationTopics) {
+    ok(context.related(topic, relation.partOf, "authored").includes(evaluation));
+    ok(within(topic, iri("Arithmetic")));
+    strictEqual(context.traverse(topic, relation.specializes).includes(evaluation), false,
+      "constituents do not inherit an organizer capability");
+    strictEqual(context.isLabelEligible(topic), true);
+  }
+  ok(context.related(iri("IteratedOperation"), relation.expands, "authored").includes(iri("ArithmeticOperations")));
+  for (const name of ["GroupingSymbol", "OrderOfOperations"]) {
+    ok(context.related(iri(name), relation.partOf, "authored").includes(iri("ExpressionStructure")));
+    ok(within(iri(name), iri("FormalMathematics")), "syntax topics retain their general formal context");
   }
 
   const root = iri("OperandDigitCount");

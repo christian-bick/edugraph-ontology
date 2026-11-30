@@ -198,7 +198,8 @@
     rdfs:isDefinedBy "The study of numerical values and the operations and relationships used to calculate with them.";
     rdfs:comment "Addition, subtraction, multiplication, and division.".
 :ArithmeticEvaluation a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "The structured formulation and evaluation of numerical statements through the combination of values and operations.";
+    rdfs:isDefinedBy "The methods and conventions used to formulate and evaluate numerical expressions and statements.";
+    rdfs:comment "Evaluating (2 + 3) × 4 as 20; evaluating 2 + 3 × 4 as 14; evaluating 3 + 3 + 3 as 9.";
     edu:integrates :ArithmeticExpression;
     edu:partOf :Arithmetic.
 :ArithmeticExpression a owl:NamedIndividual, edu:Area;
@@ -1602,7 +1603,7 @@
 :GroupingSymbol a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The role of a symbol or matched set of symbols delimiting a subexpression that is treated as a unit in surrounding syntax.";
     rdfs:comment "Using parentheses to make x + 2 one factor in 3(x + 2); using brackets to make a + b the base in [a + b]^2.";
-    edu:partOf :ExpressionStructure.
+    edu:partOf :ArithmeticEvaluation, :ExpressionStructure.
 :GroupRecognition a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The foundational cognitive ability to perceive multiple distinct items as a single, unified collection. This focuses on recognizing the boundary that separates a group from its environment, rather than analyzing the individual items within it.";
     edu:partOf :CollectionSense.
@@ -1822,7 +1823,7 @@
 :IteratedOperation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "An arithmetic evaluation that repeatedly applies the same arithmetic operations on a single operand value.";
     edu:expands :ArithmeticOperations;
-    edu:specializes :ArithmeticEvaluation.
+    edu:partOf :ArithmeticEvaluation.
 :Iteration a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Repeatedly applying the exact same operation, evaluation or rule an exact number of times.";
     edu:expands :Numeration;
@@ -2438,7 +2439,7 @@
 :OrderOfOperations a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The conventions determining how operators bind to subexpressions in written mathematical notation, including precedence and the prescribed grouping of operators at equal precedence.";
     rdfs:comment "Interpreting a + b × c as a + (b × c); interpreting a - b - c as (a - b) - c.";
-    edu:partOf :ExpressionStructure.
+    edu:partOf :ArithmeticEvaluation, :ExpressionStructure.
 :Origin a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The point (0,0) where the coordinate axes intersect on the Cartesian plane.";
     edu:expands :CoordinateAxes;
