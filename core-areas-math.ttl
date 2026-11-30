@@ -905,6 +905,7 @@
     rdfs:isDefinedBy "The use and interpretation of the digit symbols 0 through 9 in numerical representations.";
     rdfs:comment "Identifying the digit symbols in 307 and distinguishing them from the value of the whole numeral.";
     edu:expands :NumericIdentity;
+    edu:partOf :WritingNumbers;
     edu:specializes :NumberNotation.
 :Dilation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Uniform scaling about a fixed center O, mapping each point P to O + k(P − O) for a nonzero real factor k.";
@@ -1717,6 +1718,7 @@
     rdfs:isDefinedBy "The conventions for representing integer values with digits and an optional sign, without a decimal separator or fraction bar.";
     rdfs:comment "Writing -3, 0, and 12; distinguishing the integer notation 2 from the decimal notation 2.0 and the fraction notation 4/2.";
     edu:expands :DigitNotation;
+    edu:partOf :WritingNumbers;
     edu:specializes :NumberNotation.
 :IntegerParity a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The even or odd character of integers, represented by the forms 2k and 2k + 1 for integer k, and its behavior under integer operations.";
@@ -2252,11 +2254,11 @@
     rdfs:isDefinedBy "The words and conventions used to express numerical values in written language.";
     rdfs:comment "Writing 437 as four hundred thirty-seven.";
     edu:expands :NumericIdentity;
+    edu:partOf :WritingNumbers;
     edu:specializes :NumberNotation.
 :NumberNotation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The systems of symbols and conventions used to express numerical values.";
     rdfs:comment "Positional numerals, fraction notation, decimal notation, or number names.";
-    edu:partOf :IntuitiveMathematics;
     edu:specializes :MathematicalNotation.
 :NumberOperationResultTypes a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The necessary or possible number-system membership of an operation's result, given the operand types and stated restrictions.";
@@ -3908,6 +3910,10 @@
     rdfs:isDefinedBy "An average formed by dividing the sum of values multiplied by specified nonnegative weights by the positive total weight.";
     rdfs:comment "Scores 70 and 90 with weights 1 and 3 have weighted mean 85.";
     edu:specializes :CentralTendencyMeasure.
+:WritingNumbers a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The knowledge and conventions involved in writing numbers using digit symbols, integer numerals, and written number names.";
+    rdfs:comment "Writing the digit 7; writing -12 as an integer numeral; writing 437 as four hundred thirty-seven.";
+    edu:partOf :IntuitiveMathematics.
 :Zero a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Understanding zero as an integer expressing absence of quantity, the additive identity, and the origin between negative and positive values.";
     rdfs:comment "Recognizing that adding zero leaves a value unchanged, or using a zero digit as a placeholder in 305.";

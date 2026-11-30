@@ -7,12 +7,29 @@ export function assertNumericStructure(context: OntologyContext): void {
   const within = (child: string, parent: string) =>
     child === parent || context.traverse(child, relation.structures).includes(parent);
   const notation = iri("NumberNotation");
-  ok(context.related(notation, relation.partOf, "authored").includes(iri("IntuitiveMathematics")));
+  const writing = iri("WritingNumbers");
+  const writingTopics = ["DigitNotation", "NumberNameNotation", "IntegerNotation"].map(iri).sort();
+  ok(context.related(writing, relation.partOf, "authored").includes(iri("IntuitiveMathematics")));
+  deepStrictEqual([...context.related(writing, relation.structuredBy)].sort(), writingTopics,
+    "writing numbers organizes exactly the three agreed notation topics");
+  deepStrictEqual([...context.related(writing, relation.hasPart)].sort(), writingTopics);
+  strictEqual(context.isLabelEligible(writing), false, "writing numbers is an organizational Area");
+  strictEqual(within(writing, notation), false, "the organizer does not specialize number notation");
+  for (const topic of writingTopics) {
+    ok(context.related(topic, relation.partOf, "authored").includes(writing));
+    ok(context.related(topic, relation.specializes, "authored").includes(notation));
+  }
   ok(context.related(notation, relation.specializes, "authored").includes(iri("MathematicalNotation")));
-  for (const { iri: descriptor } of context.descriptors().filter(d => within(d.iri, notation))) {
-    ok(within(descriptor, iri("IntuitiveMathematics")), "number notation keeps its intuitive placement");
+  const notationFamily = context.descriptors().filter(d => within(d.iri, notation)).map(d => d.iri);
+  deepStrictEqual(notationFamily.filter(d => within(d, iri("IntuitiveMathematics"))).sort(), writingTopics,
+    "only the three writing topics gain intuitive ancestry, not other number notations");
+  for (const descriptor of notationFamily) {
     ok(within(descriptor, iri("FormalMathematics")), "number notation retains its formal ancestry");
     strictEqual(context.isLabelEligible(descriptor), true);
+  }
+  for (const name of ["DecimalNotation", "FractionNotation"]) {
+    ok(context.related(iri(name), relation.expands, "authored").includes(iri("IntegerNotation")));
+    strictEqual(within(iri(name), writing), false, "progression does not grant structural membership");
   }
   for (const name of ["MathematicalExpression", "FunctionNotation"]) {
     strictEqual(within(iri(name), iri("IntuitiveMathematics")), false,
