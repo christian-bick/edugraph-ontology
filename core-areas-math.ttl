@@ -2256,6 +2256,7 @@
 :NumberNotation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The systems of symbols and conventions used to express numerical values.";
     rdfs:comment "Positional numerals, fraction notation, decimal notation, or number names.";
+    edu:partOf :IntuitiveMathematics;
     edu:specializes :MathematicalNotation.
 :NumberOperationResultTypes a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The necessary or possible number-system membership of an operation's result, given the operand types and stated restrictions.";
