@@ -8,10 +8,10 @@ export function assertNumericStructure(context: OntologyContext): void {
     child === parent || context.traverse(child, relation.structures).includes(parent);
   const notation = iri("NumberNotation");
   const writing = iri("WritingNumbers");
-  const writingTopics = ["DigitNotation", "NumberNameNotation", "IntegerNotation"].map(iri).sort();
+  const writingTopics = ["DigitNotation", "NumberNameNotation", "IntegerNotation", "DecimalNotation", "FractionNotation"].map(iri).sort();
   ok(context.related(writing, relation.partOf, "authored").includes(iri("IntuitiveMathematics")));
   deepStrictEqual([...context.related(writing, relation.structuredBy)].sort(), writingTopics,
-    "writing numbers organizes exactly the three agreed notation topics");
+    "writing numbers organizes exactly the five agreed notation topics");
   deepStrictEqual([...context.related(writing, relation.hasPart)].sort(), writingTopics);
   strictEqual(context.isLabelEligible(writing), false, "writing numbers is an organizational Area");
   strictEqual(within(writing, notation), false, "the organizer does not specialize number notation");
@@ -22,18 +22,30 @@ export function assertNumericStructure(context: OntologyContext): void {
   ok(context.related(notation, relation.specializes, "authored").includes(iri("MathematicalNotation")));
   const notationFamily = context.descriptors().filter(d => within(d.iri, notation)).map(d => d.iri);
   deepStrictEqual(notationFamily.filter(d => within(d, iri("IntuitiveMathematics"))).sort(), writingTopics,
-    "only the three writing topics gain intuitive ancestry, not other number notations");
+    "only the five writing topics gain intuitive ancestry, not other number notations");
   for (const descriptor of notationFamily) {
     ok(within(descriptor, iri("FormalMathematics")), "number notation retains its formal ancestry");
     strictEqual(context.isLabelEligible(descriptor), true);
   }
   for (const name of ["DecimalNotation", "FractionNotation"]) {
     ok(context.related(iri(name), relation.expands, "authored").includes(iri("IntegerNotation")));
-    strictEqual(within(iri(name), writing), false, "progression does not grant structural membership");
   }
+  ok(context.related(iri("PercentageNotation"), relation.expands, "authored").includes(iri("DecimalNotation")));
+  strictEqual(within(iri("PercentageNotation"), writing), false,
+    "progression from decimal notation does not grant structural membership");
   for (const name of ["MathematicalExpression", "FunctionNotation"]) {
     strictEqual(within(iri(name), iri("IntuitiveMathematics")), false,
       "the placement does not move unrelated formal concepts");
+  }
+
+  const arithmeticExpression = iri("ArithmeticExpression");
+  ok(context.related(arithmeticExpression, relation.partOf, "authored").includes(iri("Arithmetic")));
+  ok(context.related(arithmeticExpression, relation.specializes, "authored").includes(iri("MathematicalExpression")));
+  ok(within(arithmeticExpression, iri("FormalMathematics")), "arithmetic expressions retain their formal ancestry");
+  strictEqual(context.isLabelEligible(arithmeticExpression), true);
+  for (const name of ["MathematicalExpression", "AlgebraicExpression", "PiecewiseExpression", "GroupingSymbol", "OrderOfOperations"]) {
+    strictEqual(within(iri(name), iri("Arithmetic")), false,
+      "arithmetic expression placement does not move general or symbolic expression concepts");
   }
 
   const root = iri("OperandDigitCount");

@@ -205,6 +205,7 @@
     rdfs:isDefinedBy "The form and meaning of mathematical expressions composed solely of numbers and arithmetic operations, with grouping as needed.";
     rdfs:comment "Interpreting 5, 5 + 5, 2 × (8 + 7), 2^3, sqrt(4), log_2(8), and pi + 2 as arithmetic expressions.";
     edu:expands :ArithmeticOperations;
+    edu:partOf :Arithmetic;
     edu:specializes :MathematicalExpression.
 :ArithmeticLaws a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The fundamental axiomatic rules that govern the manipulation and equivalence of mathematical expressions and statements.";
@@ -762,6 +763,7 @@
     rdfs:isDefinedBy "The symbols and conventions used to write numbers in base-ten positional notation, including the decimal separator and the place values on either side of it.";
     rdfs:comment "Explaining why the 3 in 2.35 represents three tenths.";
     edu:expands :IntegerNotation;
+    edu:partOf :WritingNumbers;
     edu:specializes :NumberNotation.
 :DecimalPadding a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Appending trailing zeros to a finite decimal representation to express the same value with additional decimal places.";
@@ -1286,6 +1288,7 @@
     rdfs:isDefinedBy "The symbols and conventions used to express a fraction through a numerator, a denominator, and their division relationship.";
     rdfs:comment "Explaining what the fraction bar and the two positions mean in 3/4.";
     edu:expands :IntegerNotation;
+    edu:partOf :WritingNumbers;
     edu:specializes :NumberNotation.
 :FractionNumeratorInterpretation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Interpreting a fraction's numerator as the count of parts of the size determined by its denominator.";
@@ -3911,8 +3914,8 @@
     rdfs:comment "Scores 70 and 90 with weights 1 and 3 have weighted mean 85.";
     edu:specializes :CentralTendencyMeasure.
 :WritingNumbers a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "The knowledge and conventions involved in writing numbers using digit symbols, integer numerals, and written number names.";
-    rdfs:comment "Writing the digit 7; writing -12 as an integer numeral; writing 437 as four hundred thirty-seven.";
+    rdfs:isDefinedBy "The knowledge and conventions involved in writing numbers using digit symbols, integer numerals, decimal notation, fraction notation, and written number names.";
+    rdfs:comment "Writing the digit 7; writing -12 as an integer numeral; writing 2.35 for two and thirty-five hundredths; writing 3/4 with 3 as numerator and 4 as denominator; writing 437 as four hundred thirty-seven.";
     edu:partOf :IntuitiveMathematics.
 :Zero a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Understanding zero as an integer expressing absence of quantity, the additive identity, and the origin between negative and positive values.";
