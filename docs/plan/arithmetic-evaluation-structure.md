@@ -1,6 +1,6 @@
 # Arithmetic evaluation as an organizational Area
 
-Status: implemented in source after v0.35.0; not yet released or adopted by consumers.
+Included in [v0.36.0](../releases/v0.36.0.md). Consumer adoption remains a separate step.
 
 ArithmeticEvaluation organizes the methods and conventions used to formulate and evaluate
 numerical expressions and statements. Its three constituents are IteratedOperation,
@@ -60,7 +60,7 @@ classifier training/validation metadata. It did find allowed-vocabulary entries 
 model predictions. This is evidence from inspected consumers, not a guarantee about all uses.
 Detailed annotation evidence and application implementation belong in their owning repositories.
 
-Consumers adopting a future release should refresh eligibility and structural closures, update
+Consumers adopting v0.36.0 should refresh eligibility and structural closures, update
 closed label vocabularies, and verify any matching or scoring that used the removed specialization.
 Existing IteratedOperation annotations need not be renamed or dropped. Historical predictions
 remain interpreted under the ontology version that produced them; they are not silently rewritten.

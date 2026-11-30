@@ -5,8 +5,8 @@ The three-topic WritingNumbers group and operand-width structure shipped in
 to WritingNumbers and gives ArithmeticExpression an Arithmetic parent. Consumer adoption remains
 a separate step.
 
-The subsequent [ArithmeticEvaluation restructuring](arithmetic-evaluation-structure.md) is an
-unreleased follow-up. It adds Arithmetic membership for grouping and precedence through an
+The subsequent [ArithmeticEvaluation restructuring](arithmetic-evaluation-structure.md) ships in
+[v0.36.0](../releases/v0.36.0.md). It adds Arithmetic membership for grouping and precedence through an
 organizational ArithmeticEvaluation; the release comparisons below describe the v0.35.0 checkpoint.
 
 ## Writing numbers
@@ -100,7 +100,7 @@ relation uses one of the four role groups as an endpoint.
   A policy admitting only the first two will also reach DecimalNotation and FractionNotation
   through WritingNumbers, and ArithmeticExpression through Arithmetic, after adoption. It does
   not include the broader NumberNotation family. In v0.35.0, removing FormalMathematics still
-  affects GroupingSymbol, OrderOfOperations, Operand and Equation. The unreleased follow-up changes
+  affects GroupingSymbol, OrderOfOperations, Operand and Equation. The v0.36.0 follow-up changes
   the first two placements; consumers must rerun the comparison after adoption. Application
   activation remains a separate decision.
 
