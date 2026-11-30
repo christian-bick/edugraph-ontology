@@ -1,9 +1,9 @@
 # Arithmetic expressions, writing numbers and operand-width structure
 
 The three-topic WritingNumbers group and operand-width structure shipped in
-[v0.34.0](../releases/v0.34.0.md). This unreleased follow-up adds decimal and fraction notation
-to WritingNumbers and gives ArithmeticExpression an Arithmetic parent. Publication and consumer
-adoption remain separate steps.
+[v0.34.0](../releases/v0.34.0.md). [v0.35.0](../releases/v0.35.0.md) adds decimal and fraction notation
+to WritingNumbers and gives ArithmeticExpression an Arithmetic parent. Consumer adoption remains
+a separate step.
 
 ## Writing numbers
 
@@ -89,8 +89,8 @@ relation uses one of the four role groups as an endpoint.
 - Keep `WritingNumbers` available for structural navigation without adding it to the vocabulary
   of eligible direct labels.
 - The operand-width changes and first three writing topics are included in ontology v0.34.0.
-  The added notation topics and ArithmeticExpression placement need a subsequent release and
-  explicit consumer adoption; unrelated progression changes are outside this update.
+  The added notation topics and ArithmeticExpression placement are included in ontology v0.35.0
+  and need explicit consumer adoption; unrelated progression changes are outside this update.
 - Keep application activation rules separate. A policy admitting Arithmetic, IntuitiveMathematics,
   and FormalMathematics still covers the existing notation labels through their formal ancestry.
   A policy admitting only the first two will also reach DecimalNotation and FractionNotation
