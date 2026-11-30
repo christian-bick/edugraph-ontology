@@ -349,14 +349,14 @@
     rdfs:isDefinedBy "Distance or length concepts.";
     edu:partOf :AbstractionScope.
 :DividendDigitCount a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "The exact digit count of the dividend.";
+    rdfs:isDefinedBy "Digit-count distinctions for the dividend of a mathematical operation.";
     edu:partOf :OperandDigitCount.
 :DividingByVariableExpression a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Constraint transformations that divide both sides of an equation or inequality by the same expression containing a variable, with its zeros considered relative to the original domain.";
     rdfs:comment "The proposed step from x(x - 1) = 0 to x - 1 = 0 by division by x over the reals.";
     edu:specializes :ConstraintTransformationScope.
 :DivisorDigitCount a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "The exact digit count of the divisor.";
+    rdfs:isDefinedBy "Digit-count distinctions for the divisor of a mathematical operation.";
     edu:partOf :OperandDigitCount.
 :Dollar a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The Dollar currency.";
@@ -628,7 +628,7 @@
     edu:specializes :MetricDistanceScale;
     edu:translates :MeterScale.
 :LargestOperandDigitCount a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "The exact digit count of the largest operand.";
+    rdfs:isDefinedBy "Digit-count distinctions for the largest operand of a mathematical operation.";
     edu:partOf :OperandDigitCount.
 :LaserRuler a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A device or representation that determines distance using a laser-based measurement.";
@@ -768,19 +768,19 @@
 :MultipleDigitDividend a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A dividend with multiple digits.";
     edu:expands :SingleDigitDividend;
-    edu:specializes :DividendDigitCount.
+    edu:partOf :DividendDigitCount.
 :MultipleDigitDivisor a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A divisor with multiple digits.";
     edu:expands :SingleDigitDivisor;
-    edu:specializes :DivisorDigitCount.
+    edu:partOf :DivisorDigitCount.
 :MultipleDigitLargestOperand a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A largest operand with multiple digits.";
     edu:expands :SingleDigitLargestOperand;
-    edu:specializes :LargestOperandDigitCount.
+    edu:partOf :LargestOperandDigitCount.
 :MultipleDigitSmallestOperand a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A smallest operand with multiple digits.";
     edu:expands :SingleDigitSmallestOperand;
-    edu:specializes :SmallestOperandDigitCount.
+    edu:partOf :SmallestOperandDigitCount.
 :MultipleFramesOfReference a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Interpreting or operating on quantities, relations, or representations across more than one frame of reference.";
     rdfs:comment "Comparing fractions of different wholes, converting between measurement scales, or relating positions in different coordinate systems.";
@@ -1082,7 +1082,7 @@
     rdfs:comment "4 + 4 has two operands, 8 × (2 + 10) has three, and (8 × 2) + (8 × 10) has four. Repeated values count separately. In 8 × (2 + 10) = 96, the composite 2 + 10 and the result 96 are not additional operands of the left-hand expression.";
     edu:partOf :ExpressionComplexity.
 :OperandDigitCount a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "The exact digit count of operands within a mathematical operation.";
+    rdfs:isDefinedBy "Digit-count distinctions for operands in their roles within a mathematical operation.";
     edu:partOf :ExpressionComplexity.
 :OrderAbstraction a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Ordering or comparison concepts.";
@@ -1324,16 +1324,16 @@
     edu:specializes :EvidenceBasis.
 :SingleDigitDividend a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A dividend with a single digit.";
-    edu:specializes :DividendDigitCount.
+    edu:partOf :DividendDigitCount.
 :SingleDigitDivisor a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A divisor with a single digit.";
-    edu:specializes :DivisorDigitCount.
+    edu:partOf :DivisorDigitCount.
 :SingleDigitLargestOperand a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A largest operand with a single digit.";
-    edu:specializes :LargestOperandDigitCount.
+    edu:partOf :LargestOperandDigitCount.
 :SingleDigitSmallestOperand a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A smallest operand with a single digit.";
-    edu:specializes :SmallestOperandDigitCount.
+    edu:partOf :SmallestOperandDigitCount.
 :SingleFrameOfReference a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Interpreting or operating on quantities, relations, or representations within one consistent frame of reference.";
     rdfs:comment "Comparing fractions of one common whole, using one measurement scale, or locating positions in one coordinate system.";
@@ -1359,7 +1359,7 @@
     edu:expands :ThirdFractions;
     edu:specializes :CommonDenominator.
 :SmallestOperandDigitCount a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "The exact digit count of the smallest operand.";
+    rdfs:isDefinedBy "Digit-count distinctions for the smallest operand of a mathematical operation.";
     edu:partOf :OperandDigitCount.
 :SoftwareTool a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Software applications or environments, including explicit representations of them, supplied or used to carry out a task.";

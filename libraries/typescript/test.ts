@@ -3,8 +3,9 @@ import {
   structures, structuredBy, partOf, hasPart, partOfTransitive, specializes, specializedBy,
   structuresTransitive, specializesTransitive,
   expands, definition, implies, impliesTransitive, contradicts,
-  deductCompatible, deductAdmitting, incompatible, isLabelEligible
+  deductCompatible, deductAdmitting, incompatible, isLabelEligible, bundledContext
 } from "./index";
+import { assertNumericStructure } from "./numeric-structure.test";
 
 console.log("🧪 Running relation and definition tests with step-by-step progress logging...");
 
@@ -87,6 +88,9 @@ assertEqual(isLabelEligible(Scope.JustificationScope), false,
 assertEqual(isLabelEligible(Scope.ProofMethod), true,
   "a specialized family can itself remain observable");
 console.log("✅ Direct-label eligibility checks passed.");
+
+assertNumericStructure(bundledContext);
+console.log("✅ Number notation placement and operand-width grouping checks passed.");
 
 // Conceptual grouping must not inherit the physical part relationships of the figures.
 console.log("Asserting circular-shape grouping...");
