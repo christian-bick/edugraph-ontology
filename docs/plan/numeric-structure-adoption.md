@@ -55,8 +55,8 @@ relation uses one of the four role groups as an endpoint.
   adopting a release. Their meaning and eligibility change together; the identifiers are retained.
 - Keep `WritingNumbers` available for structural navigation without adding it to the vocabulary
   of eligible direct labels.
-- This branch starts from ontology v0.33.0. Choose a release for downstream adoption separately;
-  unrelated progression changes are outside this structural update.
+- These changes are included in [ontology v0.34.0](../releases/v0.34.0.md), following v0.33.0.
+  Downstream adoption remains a separate step; unrelated progression changes are outside this update.
 - Keep application activation rules separate. A policy admitting Arithmetic, IntuitiveMathematics,
   and FormalMathematics still covers the existing notation labels through their formal ancestry.
   A policy admitting only the first two includes the three selected notation topics through
