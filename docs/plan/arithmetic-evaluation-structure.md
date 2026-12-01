@@ -1,6 +1,12 @@
 # Arithmetic evaluation as an organizational Area
 
-Included in [v0.36.0](../releases/v0.36.0.md). Consumer adoption remains a separate step.
+Historical v0.36.0 decision, **superseded by [v0.37.0](../releases/v0.37.0.md)**. The structure
+below was published in v0.36.0 and is retained as its rationale and adoption record. v0.37.0
+restores the v0.35.0 structure: general grouping and precedence remain within ExpressionStructure,
+IteratedOperation specializes ArithmeticEvaluation, and ArithmeticEvaluation is eligible again.
+The proposed further Operand/Factor/Term membership additions are not adopted. Application coverage
+for genuine formal companions belongs in the application policy; it does not require extending
+these general syntax families into Arithmetic. Published v0.36.0 artifacts remain available.
 
 ArithmeticEvaluation organizes the methods and conventions used to formulate and evaluate
 numerical expressions and statements. Its three constituents are IteratedOperation,
