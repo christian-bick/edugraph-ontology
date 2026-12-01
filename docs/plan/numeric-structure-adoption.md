@@ -101,8 +101,9 @@ relation uses one of the four role groups as an endpoint.
   through WritingNumbers, and ArithmeticExpression through Arithmetic, after adoption. It does
   not include the broader NumberNotation family. In v0.35.0, removing FormalMathematics still
   affects GroupingSymbol, OrderOfOperations, Operand and Equation. The v0.36.0 follow-up changes
-  the first two placements; consumers must rerun the comparison after adoption. Application
-  activation remains a separate decision.
+  the first two placements; v0.37.0 restores their v0.35.0 placement and the former
+  IteratedOperation specialization. Consumers must rerun the comparison after adoption.
+  Application activation remains a separate decision.
 
 The focused TypeScript regression checks the exact WritingNumbers membership, its organizational
 eligibility, the children's preserved formal ancestry, excluded notation topics, the isolated
