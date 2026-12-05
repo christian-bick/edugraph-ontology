@@ -169,6 +169,11 @@
     rdfs:comment "Combining coins to represent a given amount.";
     edu:specializes :CurrencyRepresentation;
     edu:translates :MajorDenomination, :MinorDenomination.
+:CombinedEventConditions a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Events whose membership is determined by explicitly combining two or more conditions on outcome attributes or component observations, rather than evaluating a single elementary condition or a single condition on one combined summary value.";
+    rdfs:comment "Drawing one card that is both red and a face card; drawing one card that is red or a face card; rolling two dice where both dice show six.";
+    edu:expands :SingleEventCondition;
+    edu:partOf :EventConditionComplexity.
 :CommonDenominator a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Fractions characterized by an identical denominator.";
     edu:specializes :RelatedFractions.
@@ -396,6 +401,10 @@
     rdfs:comment "-4, 0, 6, or 18, when even divisibility is relevant to the task.";
     edu:contradicts :OddNumbers;
     edu:specializes :NumericDivisibility.
+:EventConditionComplexity a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "The structural conditions of an event definition that determine whether event membership depends on one condition or on an explicit combination of multiple conditions.";
+    rdfs:comment "Obtaining an even number on one die, obtaining a sum of seven on two dice, or drawing a card that is both red and a face card.";
+    edu:partOf :ExperimentComplexity.
 :EvidenceBasis a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The kind of information or concrete instances used as grounds for supporting or challenging a claim.";
     rdfs:comment "The basis is identified from the evidence as presented in the content, not from hidden production metadata. Different bases can be combined, and a basis alone does not determine whether a conclusion is proved.";
@@ -408,6 +417,10 @@
     rdfs:isDefinedBy "Examination of every individual instance in an identified finite population or domain.";
     rdfs:comment "Checking every integer from 1 through 10, or all 36 ordered outcomes of two six-sided dice. Coverage does not extend beyond the identified domain.";
     edu:specializes :EvidenceCoverage.
+:ExperimentComplexity a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "The structural conditions of a probability or simulation experiment that determine how observations form a single trial and how event membership criteria are combined.";
+    rdfs:comment "A single card draw versus a multi-step stopping trial; an event defined by a single outcome condition versus a conjunction of conditions.";
+    edu:partOf :ComplexityScope.
 :ExpressionComplexity a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The structural and numerical conditions of a mathematical expression or operation, including the forms, sizes, and counts of its constituent values.";
     edu:partOf :ComplexityScope.
@@ -435,6 +448,10 @@
     rdfs:isDefinedBy "A denomination worth one fiftieth of its associated major denomination.";
     edu:specializes :MinorDenomination;
     edu:translates :UnitFractions.
+:FixedLengthJointTrial a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Joint-trial protocols in which every complete trial consists of a prescribed number of at least two component observations.";
+    rdfs:comment "Rolling a pair of distinguishable dice; drawing two cards without replacement; simulating three consecutive blood donors per trial.";
+    edu:specializes :JointTrialOutcome.
 :Foldable a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The physical property of objects that allows for bending or overlapping of sections through flexible joints or creases to reduce volume or change configuration.";
     edu:specializes :ShapeProperties.
@@ -614,6 +631,11 @@
     rdfs:comment "√2 and π.";
     edu:expands :RationalNumbers;
     edu:specializes :RealNumbers.
+:JointTrialOutcome a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Probability or simulation trials whose outcome is determined by a sequence or collection of multiple component observations within one trial protocol.";
+    rdfs:comment "Recording the ordered pair from two dice rolls as one trial; simulating multiple consecutive blood donors to test whether type A appears before the fourth donor.";
+    edu:expands :SingleObservationTrial;
+    edu:partOf :TrialComplexity.
 :JustificationScope a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The form, basis, and limits of evidence or arguments used to support or challenge a claim.";
     rdfs:comment "The relevant method, evidence, coverage, or guarantee must be supplied or clearly required by the content. A method that could merely be used is not sufficient. The families describe independent aspects of justification, not a universal ordering of difficulty or strength.".
@@ -1090,6 +1112,11 @@
 :OunceScale a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Mass or weight measurements expressed in ounces.";
     edu:specializes :ImperialWeightScale.
+:OutcomeDependentStoppingTrial a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Joint-trial protocols in which observed component outcomes determine when a trial terminates, allowing complete trials to have different numbers of observations, including stopping on the first observation.";
+    rdfs:comment "Tossing a coin until heads appears or two tosses are reached, yielding outcomes H, TH, and TT; generating donors until the first type-A donor appears.";
+    edu:expands :FixedLengthJointTrial;
+    edu:specializes :JointTrialOutcome.
 :PairedPatterns a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Two sequences aligned term by term, each with its respective generative rule and starting condition.";
     rdfs:comment "Generating or analyzing two numerical patterns together, such as applying 'add 3' to one sequence and 'add 6' to another starting from zero. The paired structure can be evidenced without requiring the learner to infer a cross-sequence relationship.";
@@ -1334,6 +1361,10 @@
 :SingleDigitSmallestOperand a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A smallest operand with a single digit.";
     edu:partOf :SmallestOperandDigitCount.
+:SingleEventCondition a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Events whose membership is determined by a single elementary condition on an outcome or a single condition on one combined summary value.";
+    rdfs:comment "Drawing a red card on a single draw; rolling an even number on one die; obtaining a sum of seven from two dice.";
+    edu:partOf :EventConditionComplexity.
 :SingleFrameOfReference a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Interpreting or operating on quantities, relations, or representations within one consistent frame of reference.";
     rdfs:comment "Comparing fractions of one common whole, using one measurement scale, or locating positions in one coordinate system.";
@@ -1342,6 +1373,10 @@
     rdfs:isDefinedBy "Constructing a result in one composition level from inputs that are not themselves produced by another composition represented in the task.";
     rdfs:comment "Directly assembling component shapes into one figure, forming one sum directly from several numbers, or combining initial transformations into one composite transformation without reusing an intermediate result.";
     edu:specializes :CompositionDepth.
+:SingleObservationTrial a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Probability or simulation trials in which a single observation completely determines the outcome of one trial.";
+    rdfs:comment "Rolling one die once, drawing one card from a deck, or spinning one spinner a single time.";
+    edu:partOf :TrialComplexity.
 :SinglePattern a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A single sequence of terms generated or analyzed according to a rule.";
     rdfs:comment "Generating a pattern by repeatedly adding 3.";
@@ -1615,6 +1650,10 @@
 :ToolScope a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Physical or digital instruments, devices, and software tools supplied or required to perform a task.";
     rdfs:comment "A ruler used to measure a segment, a balance scale comparing masses, or graphing software used to inspect a function.".
+:TrialComplexity a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "The structural conditions of a probability or simulation protocol that determine how observations constitute a single complete trial.";
+    rdfs:comment "A single die roll per trial, a fixed pair of card draws per trial, or tossing a coin until heads appears.";
+    edu:partOf :ExperimentComplexity.
 :TriangleRuler a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A triangular straightedge with fixed reference angles and a graduated length scale.";
     rdfs:comment "Using its right-angle corner to construct perpendicular lines or its scale to measure a segment.";
