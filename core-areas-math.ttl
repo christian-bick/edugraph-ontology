@@ -2857,6 +2857,10 @@
     rdfs:isDefinedBy "Metric, angle and incidence relationships involving nondegenerate simple Euclidean quadrilaterals.";
     rdfs:comment "A parallelogram with equal diagonals is a rectangle.";
     edu:partOf :GeometricRelations.
+:QualitativeBivariateAssociation a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The qualitative pattern of co-variation between two numerical variables across paired observations, including positive or negative direction, linear or nonlinear form, strength of clustering along a trend, distinct clusters, and the absence of an apparent relationship.";
+    rdfs:comment "A negative, roughly linear trend between vehicle weight and fuel efficiency; a U-shaped pattern with no single upward or downward direction across the full range; two separate clusters of paired measurements.";
+    edu:partOf :BivariateStatistics.
 :Quantification a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The domains, binding and ordering of universal and existential claims.";
     rdfs:comment "Distinguishing a real y larger than every real x from a separate larger y for each x.";
