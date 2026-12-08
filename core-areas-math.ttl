@@ -97,8 +97,8 @@
     rdfs:isDefinedBy "Two angles that share a common vertex and a common side but do not overlap.";
     edu:partOf :AngleRelations.
 :AffineExpressionDependence a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Polynomial dependence whose governing expressions each have total degree at most one in the designated variables, including constant and zero expressions.";
-    rdfs:comment "3x + 2; 2x + 3y - 6 in x and y; the zero residual of x + 1 = x + 1; f(x) = 5.";
+    rdfs:isDefinedBy "Polynomial dependence whose governing expression has total degree at most one in the designated variables, including constant and zero expressions.";
+    rdfs:comment "3x + 2; 2x + 3y - 6 in x and y; the residual x - 3 of x = 3 in {x = 3, x^2 + y^2 = 25}; the zero residual of x + 1 = x + 1; f(x) = 5.";
     edu:specializes :PolynomialExpressionDependence.
 :AffineParametrization a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The description of an affine set by a fixed point plus linear combinations of independent direction vectors with freely varying real parameters.";
@@ -1167,8 +1167,8 @@
     rdfs:comment "2^3*2^4 = 2^7; 5^6/5^2 = 5^4; (x^2)^3 = x^6.";
     edu:partOf :ArithmeticLaws.
 :ExpressionBasedDependence a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Numerical dependence governed by algebraic expressions in designated variables, retaining original domains. Expressions and input-output rules are classified by their value expressions; constraints and systems are classified by the simplified left-minus-right expression of each studied relation.";
-    rdfs:comment "The dependence on x in x^2 + 3; the residual x^2 - 4 of x^2 = 4; the defining rule 2^t of f(t) = 2^t.";
+    rdfs:isDefinedBy "Numerical dependence governed by an algebraic expression in designated variables, retaining original domains. Expressions and input-output rules are classified by their value expressions, and each individual constraint, alone or in a system, is classified by its simplified left-minus-right expression.";
+    rdfs:comment "The dependence on x in x^2 + 3; the residual x^2 - 4 of x^2 = 4; the residuals x - 3 and x^2 + y^2 - 25 in {x = 3, x^2 + y^2 = 25}; the defining rule 2^t of f(t) = 2^t.";
     edu:partOf :Algebra.
 :ExpressionIndex a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The role of an expression identifying a member or position within an indexed collection.";
@@ -2658,7 +2658,7 @@
     rdfs:comment "Dividing x^2 + 1 by x - 1 to obtain quotient x + 1 and remainder 2.";
     edu:specializes :PolynomialRewriting.
 :PolynomialExpressionDependence a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Dependence whose governing expressions are polynomials in designated variables, with coefficients independent of those variables. Nonnegative integer powers, constants, and the zero polynomial are included on the stated domain.";
+    rdfs:isDefinedBy "Dependence whose governing expression is a polynomial in the designated variables, with coefficients independent of those variables. Nonnegative integer powers, constants, and the zero polynomial are included on the stated domain.";
     rdfs:comment "3x^2 - 2x + 5; xy + y^2 in x and y; the residual x - 1 of x^2 + x = x^2 + 1; f(x) = 5.";
     edu:specializes :RationalExpressionDependence.
 :PolynomialFactorTheorem a owl:NamedIndividual, edu:Area;
@@ -2839,8 +2839,8 @@
     rdfs:comment "A point with positive x and negative y lies in quadrant IV. The conventional numbering starts at the upper right and proceeds counterclockwise.";
     edu:partOf :CartesianPlane.
 :QuadraticExpressionDependence a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Polynomial dependence whose governing expressions each have total degree exactly two in the designated variables after collecting like terms.";
-    rdfs:comment "xy + y^2 in x and y; the residual x^2 - 1 of x^3 + x^2 = x^3 + 1; f(x) = (x - 2)^2 + 3.";
+    rdfs:isDefinedBy "Polynomial dependence whose governing expression has total degree exactly two in the designated variables after collecting like terms.";
+    rdfs:comment "xy + y^2 in x and y; the residual x^2 + y^2 - 25 of x^2 + y^2 = 25 in {x = 3, x^2 + y^2 = 25}; the residual x^2 - 1 of x^3 + x^2 = x^3 + 1; f(x) = (x - 2)^2 + 3.";
     edu:specializes :PolynomialExpressionDependence.
 :QuadraticFormula a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The formula x = (-b +/- sqrt(b^2 - 4ac))/(2a) characterizing all real or complex solutions of ax^2 + bx + c = 0 with a nonzero.";
@@ -2961,7 +2961,7 @@
     rdfs:isDefinedBy "The understanding and application of numbers that can be expressed as the quotient or fraction of two integers, where the denominator is non-zero.";
     edu:partOf :ArithmeticSpaces.
 :RationalExpressionDependence a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Dependence whose governing expressions are quotients of polynomials in designated variables with denominator polynomials that are not identically zero, including nonzero constant denominators. Original denominator exclusions remain in force after cancellation.";
+    rdfs:isDefinedBy "Dependence whose governing expression is a quotient of polynomials in the designated variables with a denominator polynomial that is not identically zero, including a nonzero constant denominator. Original denominator exclusions remain in force after cancellation.";
     rdfs:comment "x^2 + 3 = (x^2 + 3)/1; (x^2 - 1)/(x - 1), with x != 1; the residual 1/x - 2 of 1/x = 2, with x != 0; f(x) = 1/(x + 1).";
     edu:specializes :ExpressionBasedDependence.
 :RationalityAndApproximation a owl:NamedIndividual, edu:Area;
