@@ -119,9 +119,32 @@
     rdfs:isDefinedBy "The form and meaning of mathematical expressions containing variables, symbolic parameters, function applications beyond arithmetic operations, or conditional branches. Explicit limits, derivatives, integrals, and infinite sums or products are excluded.";
     rdfs:comment "Interpreting x, 3x + 2, 2^x, sin(x), and sin(1) as algebraic expressions; interpreting a + 2 with a fixed symbolic parameter; constructing { -x if x < 0; x if x >= 0 }.";
     edu:specializes :MathematicalExpression.
+:AlgebraicExpressionAddition a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Combining algebraic expressions, including constant operands, as addends and representing their sum in an equivalent form on their common domain, retaining all original domain restrictions.";
+    rdfs:comment "(2x + 1) + (x - 3) = 3x - 2; 1/x + 1/(x + 1) = (2x + 1)/(x(x + 1)) with x != -1, 0.";
+    edu:expands :Addition, :AlgebraicExpression;
+    edu:specializes :AlgebraicEquivalence.
+:AlgebraicExpressionDivision a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Forming the quotient of algebraic expressions, including constant operands, and representing it in an equivalent form on their common domain, excluding inputs where the divisor is zero and retaining all original domain restrictions.";
+    rdfs:comment "Dividing 1 by x/(x + 1) gives (x + 1)/x with x != -1, 0; ((x^2 - 1)/x) / ((x - 1)/(x + 2)) = (x + 1)(x + 2)/x with x != -2, 0, 1.";
+    edu:expands :AlgebraicExpression, :Division;
+    edu:inverts :AlgebraicExpressionMultiplication;
+    edu:specializes :AlgebraicEquivalence.
+:AlgebraicExpressionMultiplication a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Combining algebraic expressions, including constant operands, as factors and representing their product in an equivalent form on their common domain, retaining all original domain restrictions.";
+    rdfs:comment "(x + 1)(x - 2) = x^2 - x - 2; ((x + 1)/x)(x/(x + 2)) = (x + 1)/(x + 2) with x != -2, 0.";
+    edu:expands :AlgebraicExpression, :Multiplication;
+    edu:specializes :AlgebraicEquivalence.
+:AlgebraicExpressionSubtraction a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Forming the difference of algebraic expressions, including constant operands, by subtracting the entire second operand from the first and representing the result in an equivalent form on their common domain, retaining all original domain restrictions.";
+    rdfs:comment "(3x + 1) - (x - 4) = 2x + 5; 1/x - 1/(x + 1) = 1/(x(x + 1)) with x != -1, 0.";
+    edu:expands :AlgebraicExpression, :Subtraction;
+    edu:inverts :AlgebraicExpressionAddition;
+    edu:specializes :AlgebraicEquivalence.
 :AlgebraicFactorization a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Expressing an algebraic expression as a product within a stated class of factors and coefficient domain, preserving its values and original domain restrictions.";
     rdfs:comment "Factoring x^2 + 5x + 6 as (x + 2)(x + 3) over integer polynomial factors; factoring ab + ac as a(b + c).";
+    edu:inverts :AlgebraicExpressionMultiplication;
     edu:specializes :AlgebraicEquivalence.
 :AlgebraicFunctions a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The study of functions through their types, input and output sets, representations, constructions, and rates of change.";
