@@ -942,6 +942,10 @@
     rdfs:isDefinedBy "A numerical summary of how widely the observed values in a data collection are spread.";
     rdfs:comment "Comparing two classes whose journey times have equal means but different spreads.";
     edu:partOf :DescriptiveStatistics.
+:DisplayReferenceValue a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The quantitative value or reference state assigned to the starting or reference position of an axis or scale on a graph or data display, determining how displayed positions, offsets, and visual comparisons are read relative to that baseline.";
+    rdfs:comment "A temperature axis beginning at 18 °C with 2 °C tick spacing places 20 °C and 24 °C at 2 °C and 6 °C above the baseline; an elapsed-time axis with t = 0 at the year 2000 represents 2005 at t = 5.";
+    edu:partOf :StatisticalData.
 :DistanceCalculation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The calculation of distance between two points.";
     edu:expands :Difference;
