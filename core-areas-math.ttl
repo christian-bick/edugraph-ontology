@@ -3120,6 +3120,10 @@
     rdfs:isDefinedBy "A numerical summary calculated from observed sample data without using unknown population parameters.";
     rdfs:comment "The proportion 18/60 of sampled residents who commute by bicycle.";
     edu:partOf :StatisticalData.
+:SampleSurvey a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Data collection from a sample of units from a specified population to describe that population or estimate its characteristics.";
+    rdfs:comment "Recording the commuting habits of a sample of town households to estimate the share of households with a bicycle commuter.";
+    edu:partOf :StudyDesign.
 :SamplingBias a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Systematic distortion of population conclusions caused by the selection or participation process, distinct from random sampling variation.";
     rdfs:comment "An online-only transport survey underrepresents residents without internet access.";
