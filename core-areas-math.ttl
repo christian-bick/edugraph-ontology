@@ -158,6 +158,10 @@
     rdfs:isDefinedBy "The amount of rotation or divergence between two intersecting rays, lines or planes.";
     edu:expands :Arc, :IntersectionRelation;
     edu:partOf :GeometricFoundations.
+:AngleBisection a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Constructing the interior ray from the vertex of a given angle that divides it into two equal angles.";
+    rdfs:comment "Constructing the ray that divides a 60° angle into two 30° angles using equal-radius arcs from the vertex and from the two arc-side intersections.";
+    edu:specializes :GeometricConstructionTechnique.
 :AngleCalculation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Determining the magnitude of an angle from given measurements and geometric relationships.";
     rdfs:comment "Finding a triangle's missing angle from its other two angles.";
@@ -1063,7 +1067,7 @@
 :EquilateralTriangle a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "A triangle in which all three sides are of equal length and all three angles are 60 degrees.";
     edu:expands :SymmetryRelation;
-    edu:specializes :AcuteTriangle, :IsoscelesTriangle.
+    edu:specializes :AcuteTriangle, :IsoscelesTriangle, :RegularPolygon.
 :EquilibriumSolution a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "A constant function that satisfies a differential equation throughout the stated interval.";
     rdfs:comment "y=0 and y=1 satisfy y'=y(1-y).";
@@ -1707,6 +1711,12 @@
     rdfs:isDefinedBy "The equality of an inscribed angle to half the central-angle measure of its intercepted arc.";
     rdfs:comment "An intercepted arc with central-angle measure 120° gives an inscribed angle of 60°.";
     edu:partOf :CircleRelations.
+:InscribedRegularPolygonConstruction a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Constructing a specified regular polygon in a given circle, with all vertices on the circumference and adjacent vertices equally spaced around it. The constructed vertices are joined in cyclic order.";
+    rdfs:comment "Stepping off six chords equal to a circle's radius around its circumference to form an inscribed regular hexagon, or joining every second vertex to form an inscribed equilateral triangle.";
+    edu:expands :RegularPolygon;
+    edu:integrates :Circle;
+    edu:specializes :GeometricConstructionTechnique.
 :InstantaneousRateOfChange a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The finite limit of [f(a + h) - f(a)]/h for a real-valued function at a fixed real input a as h approaches zero, when that limit exists.";
     rdfs:comment "The rate 6 of f(x) = x^2 at x = 3; the rate 0 of g(x) = 5 at every real input.";
@@ -3027,6 +3037,11 @@
     rdfs:isDefinedBy "The difference between an observed response and the response predicted by a fitted model at the same explanatory value.";
     rdfs:comment "An observed stopping distance of 24 m and a predicted distance of 21 m give a residual of 3 m.";
     edu:partOf :BivariateStatistics.
+:RegularPolygon a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "A simple plane polygon with all sides equal and all interior angles equal.";
+    rdfs:comment "A regular pentagon with five equal sides and five 108° interior angles, or a regular hexagon with six rotational symmetries and six reflection axes.";
+    edu:expands :SymmetryRelation;
+    edu:specializes :Polygon.
 :RelatedRates a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Relating the instantaneous rates of quantities constrained by an equation by differentiating that relationship with respect to their shared parameter.";
     rdfs:comment "Differentiating V = 4pi r^3/3 with respect to time gives dV/dt = 4pi r^2 dr/dt.";
@@ -3184,6 +3199,10 @@
     rdfs:isDefinedBy "Establishing an inflection at a continuous point from opposite strict signs of the second derivative on the two neighboring intervals. A zero or nonexistent second derivative at the point alone is insufficient.";
     rdfs:comment "For x^3, f''=6x changes sign at 0, establishing an inflection; for x^4, f''=12x^2 does not.";
     edu:specializes :DerivativeSignAnalysis.
+:SegmentBisection a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Constructing the unique midpoint of a given segment, producing two equal subsegments.";
+    rdfs:comment "Intersecting a line segment with its constructed perpendicular bisector to mark its midpoint and form two segments of equal length.";
+    edu:specializes :GeometricConstructionTechnique.
 :SeparationOfVariables a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Rewriting y'=g(x)h(y) as dy/h(y)=g(x) dx and integrating on intervals where h(y) is nonzero. Constant solutions at zeros of h must be considered separately.";
     rdfs:comment "y'=y^2 has solutions y=-1/(x+C) on intervals avoiding the pole, and the equilibrium y=0.";
@@ -3411,7 +3430,7 @@
     edu:specializes :SolidOfRevolution.
 :Square a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The study of four-sided polygons with four right angles and four equal sides, their properties, and related measurements.";
-    edu:specializes :Rectangle, :Rhombus.
+    edu:specializes :Rectangle, :RegularPolygon, :Rhombus.
 :SqueezeTheorem a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The guarantee that a function bounded between two functions with the same finite limit has that limit, when the bounds hold sufficiently near the approached point or end of the domain.";
     rdfs:comment "From -x^2 <= x^2 sin(1/x) <= x^2, infer a limit of zero at x = 0.";
