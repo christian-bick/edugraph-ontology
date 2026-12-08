@@ -502,6 +502,10 @@
     rdfs:isDefinedBy "Gallons to measure volumes.";
     edu:specializes :ImperialVolumeScale;
     edu:translates :CubicInchScale.
+:GameOfChancePayoff a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Games of chance represented by random outcomes, their explicit or model-implied probabilities, and the player's gain, loss, or net return in money, points, or other units assigned to each outcome. Payoffs may be stated directly per outcome or determined from gross payouts and a stated cost to play across verbal, tabular, diagrammatic, or symbolic forms.";
+    rdfs:comment "A $2 ticket that pays $5 on heads and $0 on tails with a fair coin, yielding net payoffs of $3 and -$2; a spinner game awarding +10, 0, or -5 points across sectors with stated probabilities.";
+    edu:specializes :ProbabilityRepresentation.
 :Gas a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Matter in a state with neither a fixed shape nor a fixed volume.";
     rdfs:comment "Water vapor. The state depends on the conditions under which the material is considered.";
@@ -1183,7 +1187,7 @@
     rdfs:comment "A binomial distribution with probabilities 1/4, 1/2 and 1/4 displayed by bars of width 1; intervals of widths 1 and 2 with probabilities 0.2 and 0.8 displayed with heights 0.2 and 0.4.";
     edu:specializes :ProbabilityRepresentation.
 :ProbabilityRepresentation a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "Random outcomes, events, and their probabilities or distributions expressed through diagrams, tables, graphs, or symbolic forms.";
+    rdfs:isDefinedBy "Random outcomes, events, and their probabilities, distributions, or associated payoffs expressed through language, diagrams, tables, graphs, or symbolic forms.";
     rdfs:comment "A two-draw urn tree with branch probabilities; a table assigning probabilities to die outcomes.";
     edu:partOf :RepresentationalScope.
 :ProbabilityTree a owl:NamedIndividual, edu:Scope;
