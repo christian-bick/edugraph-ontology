@@ -1365,6 +1365,10 @@
     rdfs:isDefinedBy "Agreement between a real-valued function's limiting value and its value at a domain point, including continuity on stated intervals and one-sided continuity at included endpoints.";
     rdfs:comment "f(x) = |x| is continuous at 0; f(x) = sqrt(x) is continuous on [0, infinity), including from the right at 0.";
     edu:partOf :FunctionRegularity.
+:FunctionCorrespondence a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The correspondence between an input set and an output set that assigns each element of the domain to a single element of the codomain. Multiple inputs may share an output and codomain elements may remain unattained, whereas an unassigned input or multiple outputs for one input fail to define a function.";
+    rdfs:comment "Assigning each student in a class to a single homeroom; mapping each point (x, y) in the plane to (x + 2, y - 1); distinguishing a many-to-one assignment from a relation that assigns one person to two phone numbers.";
+    edu:partOf :FunctionStructure.
 :FunctionCriticalPoints a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Interior domain points of a real-valued function where its derivative is zero or does not exist, considered as candidates rather than guarantees for local extrema.";
     rdfs:comment "x = 0 is critical for f(x) = x^3 without being an extremum and for g(x) = |x| at its minimum; the endpoint extrema of h(x) = x on [0, 1] are not interior critical points.";
