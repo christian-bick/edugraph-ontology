@@ -455,6 +455,10 @@
 :Foldable a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The physical property of objects that allows for bending or overlapping of sections through flexible joints or creases to reduce volume or change configuration.";
     edu:specializes :ShapeProperties.
+:FoldingPaper a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Paper used as a folding medium to construct geometric figures by aligning given features and forming creases, rather than merely serving as a surface for a drawn or printed figure.";
+    rdfs:comment "Folding a sheet of paper so two marked endpoints coincide to crease their perpendicular bisector; folding one ray of a drawn angle onto the other on translucent paper to crease the angle bisector.";
+    edu:partOf :GeometricConstruction.
 :FootScale a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Distances expressed in feet.";
     edu:specializes :ImperialDistanceScale;
