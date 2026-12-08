@@ -630,6 +630,11 @@
     rdfs:isDefinedBy "The role of an additive term independent of the designated variables, including a term expressed using fixed parameters.";
     rdfs:comment "Separating the constant term 5 from 3x in 3x + 5; identifying b + 1 as the constant term in x + (b + 1) when x varies and b is fixed.";
     edu:specializes :Term.
+:ConstrainedOptimization a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Maximizing or minimizing an objective quantity over a set of admissible alternatives defined by stated constraints, including establishing that no feasible alternative improves on the optimal value.";
+    rdfs:comment "Minimizing the surface area of a rectangular box of fixed volume subject to side-length bounds; selecting a feasible work schedule that minimizes total idle time across all schedules satisfying coverage rules.";
+    edu:expands :RelationSatisfaction;
+    edu:partOf :AlgebraicConstraints.
 :ConstraintSolving a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Determining the complete set of admissible assignments to designated unknowns that satisfy a mathematical constraint or simultaneous system, within a stated domain.";
     rdfs:comment "Finding {-3, 3} as the real solutions of x^2 = 9; finding all real x > 2 satisfying x - 2 > 0; finding the pair (4, 3) satisfying x + y = 7 and x - y = 1.";
@@ -845,7 +850,8 @@
 :DerivativeOptimization a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Reducing a constrained extremum problem to an admissible function domain and using derivative information with boundary checks to identify the required optimum.";
     rdfs:comment "Among positive rectangles of perimeter 20, maximize A(x)=x(10-x) for 0 < x < 10 to obtain a square of side 5.";
-    edu:partOf :DerivativeApplications.
+    edu:partOf :DerivativeApplications;
+    edu:specializes :ConstrainedOptimization.
 :DerivativeSignAnalysis a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Using first- or second-derivative signs on intervals to establish monotonicity, concavity, or changes of concavity.";
     rdfs:comment "For x^3, the nonnegative first derivative establishes nondecrease; the second derivative changes from negative to positive at 0.";
@@ -1546,6 +1552,11 @@
 :GeometricFoundations a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The basic geometric entities and ambient spaces, together with quantities and parameterized descriptions used to specify geometric configurations.";
     rdfs:comment "Points, lines, planes, angles, and vectors.";
+    edu:partOf :Geometry.
+:GeometricIdealization a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Representing a physical object, surface, or spatial region by an idealized geometric figure, mapping observed dimensions to the figure's geometric parameters, and accounting for the simplifying assumptions of that approximation.";
+    rdfs:comment "Modeling a tapered tree trunk as a right circular cylinder using its mid-height circumference and length; approximating an irregular pond surface by a polygon or ellipse to estimate its area.";
+    edu:expands :SpatialModeling;
     edu:partOf :Geometry.
 :GeometricObjects a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The study of specific geometric shapes and figures in one, two, and three dimensions.";
@@ -2422,6 +2433,11 @@
     rdfs:isDefinedBy "The explicit input role of a value or subexpression in an operation or function application, as determined by written structure and grouping.";
     rdfs:comment "Identifying 3 and x as the multiplication inputs in 3x; treating x + 2 and 5 as the two inputs of the division in (x + 2)/5.";
     edu:partOf :ExpressionStructure.
+:OperationalQuantityDefinition a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Defining a quantitative measure or rate to represent an attribute of a situation for a stated purpose, specifying the quantities to count or measure, how they are combined or normalized, and the conditions needed for reproducible observation.";
+    rdfs:comment "Defining train crowding as standing passengers per square meter of unobstructed floor area during the peak 15-minute interval; defining reading fluency as words read accurately per minute from a grade-level passage.";
+    edu:integrates :RatioInterpretation;
+    edu:partOf :Measurement.
 :OperationAssociativity a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The property that regrouping a specified binary operation on a stated set preserves its result, satisfying (a*b)*c = a*(b*c) for all a, b, and c in that set.";
     rdfs:comment "(A*B)*C = A*(B*C) for square matrices of one fixed size; (8-3)-2 = 3 while 8-(3-2) = 7.";
@@ -2746,6 +2762,11 @@
     rdfs:isDefinedBy "A solid geometric figure that has two congruent and parallel bases and lateral faces that are parallelograms.";
     edu:expands :Parallelogram;
     edu:specializes :Polyhedron.
+:ProbabilisticDecisionAnalysis a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "Comparing candidate actions or strategies under uncertainty by linking each choice to the probability distribution of its outcomes and evaluating those consequences against a stated goal, threshold, or benchmark.";
+    rdfs:comment "Choosing between two game tactics by comparing their probabilities of at least tying; selecting a travel route that keeps the probability of arriving late below 0.05; comparing insurance options by expected net cost.";
+    edu:integrates :ProbabilityModel;
+    edu:partOf :ProbabilityMethods.
 :Probability a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The mathematical study of random outcomes, their likelihoods, and the behavior of random quantities and processes.";
     rdfs:comment "Modeling repeated coin tosses; comparing the chances of different outcomes.".
