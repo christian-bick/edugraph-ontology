@@ -1081,6 +1081,10 @@
     rdfs:isDefinedBy "The unique representation of an integer a as bq + r for a positive integer b, with integers q and r satisfying 0 <= r < b.";
     rdfs:comment "-7 = 3(-3) + 2; 17 = 5 * 3 + 2.";
     edu:partOf :IntegerDivisibility.
+:EuclideanIsometry a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "A transformation of a Euclidean space onto itself that preserves the distance d(T(P), T(Q)) = d(P, Q) between every pair of points P and Q. Such transformations also preserve collinearity and angle measures, whether they preserve or reverse orientation.";
+    rdfs:comment "T(x, y) = (x + 3, y - 1) and reflection across y = x preserve all pairwise distances and angle measures; T(x, y) = (2x, y) preserves distances along the y-axis but doubles horizontal distances.";
+    edu:specializes :GeometricTransformations.
 :EulerMethod a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Approximating a solution of y'=F(x,y) by repeated tangent steps y_(n+1)=y_n+hF(x_n,y_n), with x_(n+1)=x_n+h and a supplied initial value.";
     rdfs:comment "For y'=y, y(0)=1 and h=0.1, the first two estimates are 1.1 and 1.21.";
@@ -3007,7 +3011,7 @@
 :Reflection a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "A transformation that flips a geometric figure across a line, creating a mirror image.";
     edu:expands :ShapeReflection;
-    edu:specializes :GeometricTransformations.
+    edu:specializes :EuclideanIsometry.
 :ReflexAngle a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "An angle that measures more than 180 degrees but less than 360 degrees.";
     edu:specializes :Angle.
@@ -3099,7 +3103,7 @@
     rdfs:isDefinedBy "A Euclidean transformation turning points through a specified oriented angle about a fixed center in the plane or a fixed axis in three-dimensional space.";
     rdfs:comment "A positive 90° rotation about the oriented z-axis sends (1,0,2) to (0,1,2).";
     edu:expands :ShapeRotationConservation;
-    edu:specializes :GeometricTransformations.
+    edu:specializes :EuclideanIsometry.
 :Rounding a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The mathematical procedure of adjusting a number to a simpler or shorter value that is close to its original value.";
     edu:specializes :NumericApproximation.
@@ -3665,7 +3669,7 @@
 :Translation a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "A transformation that slides a geometric figure in a specific direction and by a specific distance without altering its shape, size, or orientation.";
     edu:expands :ShapeTranslationConservation;
-    edu:specializes :GeometricTransformations.
+    edu:specializes :EuclideanIsometry.
 :Trapezoid a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "A quadrilateral with at least one pair of parallel sides.";
     edu:expands :ParallelismRelation;
