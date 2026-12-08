@@ -1497,9 +1497,13 @@
     rdfs:isDefinedBy "Identifying and classifying functions according to their algebraic structure and characteristic behaviors to distinguish their unique growth patterns and graphical features.";
     rdfs:comment "Distinguishing numerical correspondence in f(x) = x^2, distinct outputs for distinct inputs in g(x) = 2x + 1, and indexed terms in a_n = n^2.";
     edu:partOf :AlgebraicFunctions.
+:FunctionValueAtZero a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The output assigned by a numerical function to input zero when zero belongs to its stated domain, and the absence of such an output when zero lies outside that domain. On a Cartesian graph of a one-variable function, this value is the vertical coordinate of the vertical-axis intercept (0, f(0)).";
+    rdfs:comment "The value f(0) = 7 of f(x) = 3*2^x + 4 on the real numbers; the vertical-axis intercept (0, 7) on a graph or the pair (0, 7) in an input-output table; the absence of a value at 0 for g(x) = log(x) on (0, infinity).";
+    edu:partOf :FunctionValueProperties.
 :FunctionValueProperties a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "The zeros, signs, and output bounds of functions on stated domains.";
-    rdfs:comment "The zeros -1 and 1, negative values on (-1, 1), and attained lower bound -1 of f(x) = x^2 - 1 over the real numbers.";
+    rdfs:isDefinedBy "The value at input zero, zeros, signs, and output bounds of functions on stated domains.";
+    rdfs:comment "The value f(0) = -1, zeros -1 and 1, negative values on (-1, 1), and attained lower bound -1 of f(x) = x^2 - 1 over the real numbers.";
     edu:partOf :FunctionProperties.
 :FunctionZeros a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The admissible inputs at which a numerical function has output zero.";
