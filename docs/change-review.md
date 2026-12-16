@@ -24,10 +24,25 @@ Review in this order:
 2. **Structure:** Classify each affected edge and check all resulting paths under ONT-S1 through
    ONT-S5. Inspect incoming references as well as outgoing ones.
 3. **Other relations:** Check logical constraints and direct progression assertions separately
-   under ONT-R1 through ONT-R6, including conceptual-expansion precedence under
+   under ONT-R1 through ONT-R10. For progression, inspect both endpoints' complete structural
+   child sets under [ONT-R10](relations.md#ont-r10--exclude-organizational-nodes-from-progression).
+   For each eligible pair, record both the domain argument and what a learner develops or learns
+   to use under [ONT-R3](relations.md#ont-r3--state-the-conceptual-progression-precisely).
+   Reject the candidate if either criterion is unsupported. Apply conceptual-expansion precedence under
    [ONT-R6](relations.md#ont-r6--prefer-conceptual-expansion-over-strategy-integration).
+   Inspect alternative progression paths and avoid duplicating indirect relationships under
+   [ONT-R7](relations.md#ont-r7--represent-indirect-progression-through-paths). Record unresolved
+   mixed-path or subproperty cases and verify covering paths after the entire proposed change.
+   Name the closest existing alternative or intermediate concept considered, even when no
+   covering path is currently authored. Explain why the proposed edge is immediate. A valid
+   example and the absence of a path do not alone establish that account.
    Check the combined progression graph for cycles under
    [ONT-R3](relations.md#ont-r3--state-the-conceptual-progression-precisely).
+   Check composition/progression overlap under
+   [ONT-R8](relations.md#ont-r8--keep-composition-separate-from-progression), assess specialization
+   coexistence under [ONT-R9](relations.md#ont-r9--assess-progression-within-specialization-families),
+   and apply the inference boundary under [ONT-R4](relations.md#ont-r4--state-the-inference-rule-separately).
+   Check for extra progression edges or apparent redundancies introduced by structural traversal.
 4. **Content evidence:** Check labeling eligibility and apply the descriptor to contrasting
    content examples under ONT-E1 through ONT-E7. A definition must work beyond the single example
    that motivated it.
@@ -43,10 +58,13 @@ Record unresolved choices in a scoped tracking document, with evidence and the d
 needed. A documented limitation is not permission to introduce an exception into new work.
 
 Adding a descriptor's first constituent child is a change to labeling eligibility under
-[ONT-E7](content-evidence.md#ont-e7--label-observable-descriptors-not-organizational-nodes),
-not just a navigation change. Review existing direct uses. If the descriptor still represents an
-observable concept, consider a separate organizational parent or a corrected relationship according
-to meaning; do not change `partOf` to `specializes` merely to preserve labeling eligibility.
+[ONT-E7](content-evidence.md#ont-e7--label-observable-descriptors-not-organizational-nodes)
+and to progression eligibility under
+[ONT-R10](relations.md#ont-r10--exclude-organizational-nodes-from-progression).
+Review existing direct uses and every incoming and outgoing progression relation.
+If the descriptor still represents an observable concept, consider a separate organizational
+parent or a correction grounded in meaning. Do not change `partOf` to `specializes` merely
+to preserve eligibility.
 
 ## ONT-W3 — Verify and report the actual change
 
@@ -72,5 +90,5 @@ rather than copying them into reviews or agent instructions.
 ## Audit
 
 - [ ] **ONT-W1:** The proposal has an example, counterexample, and justified distinction; existing edits are preserved.
-- [ ] **ONT-W2:** Definitions, incoming and outgoing edges, complete paths, and effects on annotations and models were reviewed.
+- [ ] **ONT-W2:** Review covers definitions, incoming and outgoing edges, complete paths, the closest alternatives and effects on annotations and models. Progression endpoints meet ONT-R10 and candidates meet both ONT-R3 criteria.
 - [ ] **ONT-W3:** Verification matches the changed artifact, and the report distinguishes checks from remaining work.

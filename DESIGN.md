@@ -242,18 +242,55 @@ The two general relations are `expands` and `integrates`, with `inverts` and `tr
 as their respective subproperties. They describe proposed conceptual dependencies rather than
 a mandatory sequence for every learner.
 
+Organizational fields group concepts without constituting another step in understanding them.
+Keeping those organizers out of progression prevents a change of navigation level from appearing
+to be a conceptual development. The structural endpoint criterion is specified in
+[ONT-R10](docs/relations.md#ont-r10--exclude-organizational-nodes-from-progression).
+
+A mathematically valid connection becomes useful as progression when it also explains a
+meaningful step in a learner's understanding or use of a strategy. Conversely, an appealing
+learning sequence needs a sound conceptual basis. This combined perspective keeps algebraic
+connections and instructional intuition accountable to each other. See the criteria in
+[ONT-R3](docs/relations.md#ont-r3--state-the-conceptual-progression-precisely).
+
 Conceptual development is the primary account of how understanding grows; a borrowed
 strategy serves a different purpose. Giving the conceptual account priority keeps the expansion
 graph informative even when the same knowledge is also used in calculations. The authoring
 decision and subproperty handling are specified in
 [ONT-R6](docs/relations.md#ont-r6--prefer-conceptual-expansion-over-strategy-integration).
 
-Their coverage and inference semantics remain a separate refinement task. The capability rule
-for `specializes` does not decide how progression propagates through a hierarchy:
-a `partOf` relation may also contribute to a justified inference without permitting capability
-substitution. Existing progression assertions and the illustrative examples below are inputs to
-that review, not evidence that a propagation rule is correct. See
-[the inference boundary](docs/relations.md#ont-r4--state-the-inference-rule-separately).
+A general calculation activity can be combined with the mathematical relations chosen for a
+particular task. Those relations determine the procedure without requiring a separate
+calculation concept for every pairing or a progression edge between the two descriptors.
+For example, AngleCalculation can be combined with LawOfCosines to describe finding a triangle
+angle from three side lengths, without making their co-occurrence a progression assertion.
+The composition and authoring distinction is specified in
+[ONT-R5](docs/relations.md#ont-r5--compose-competency-descriptions-with-involves) and ONT-R6.
+
+The authored graph should expose the intervening steps that explain a progression. Repeating
+every distant connection as a direct edge hides that explanation and inflates the graph.
+A seemingly remote relationship can therefore be useful evidence for investigating intermediate
+links. A conflicting conceptual edge and mixed strategy path call for review of the underlying
+meanings before reducing the graph. The authoring rule is specified in
+[ONT-R7](docs/relations.md#ont-r7--represent-indirect-progression-through-paths).
+
+Composition organizes a whole and its constituents. Adding progression between them would
+confuse membership in a field with a step in learning. Within a specialization family,
+learners can generalize from a familiar special case or develop a specialized form by
+introducing a meaningful condition. The hierarchy does not prescribe the direction of learning.
+These distinctions are specified in
+[ONT-R8](docs/relations.md#ont-r8--keep-composition-separate-from-progression) and
+[ONT-R9](docs/relations.md#ont-r9--assess-progression-within-specialization-families).
+Specialization preserves the broader concept's defining meaning, but a special case need not
+develop every concept used in the general construction. Linear approximation is a first-order
+Taylor approximation without developing higher-order derivatives. Automatically transferring
+progression would therefore conflate mathematical classification with educational development.
+Progression is not inherited through specialization; an ancestor's relationships can still be
+retrieved as context with their original source. Inference conditions must be explicit in the
+ontology rather than depend on an unencoded educational judgment.
+See [the inference rule](docs/relations.md#ont-r4--state-the-inference-rule-separately).
+Existing progression assertions and the illustrative examples below remain inputs to review,
+not evidence that a propagation rule or an existing pair is correct.
 
 ### 3.1 Expands
 
@@ -280,12 +317,12 @@ Growing with implied inversion: Entity A inverts Entity B when the expands relat
 Directly applying formed capabilities: integration records how an already-accounted-for concept
 uses knowledge from elsewhere as part of a strategy. It does not substitute for explaining
 that concept's development. The illustrations below describe possible application roles;
-each proposed assertion still needs the pair-specific review in ONT-R6, especially for broad fields.
+each proposed assertion needs eligible endpoints under ONT-R10 and the pair-specific review in ONT-R6.
 
 | Field | Example |
 | :---- | :---- |
 | **Algebra** | **The Quadratic Formula integrates Powers & Fractions.**  The quadratic formula applies base arithmetic capabilities to solve a problem in a specific field of algebra. |
-| **Geometry** | **Geometric Calculations integrates Arithmetic.**  The entire field of calculating geometric properties like areas, midpoints, perimeters etc. applies various arithmetic capabilities. |
+| **Geometry** | **Illustrative use of area calculation.** Comparing the areas of squares on the sides of a right triangle can supply a strategy for justifying the Pythagorean theorem. |
 | **Time Intervals** | **Calendar integrates Day, Week, Month & Year.** The concepts of time intervals expressed as days, months, weeks and years are applied to represent their relationship in the scope of a year. |
 
 ### 3.2.1 Translates
@@ -356,7 +393,7 @@ is to make competencies and their relationships available for software to compar
 
 **Overlap:** EduGraph also makes competency descriptions and their relationships explicit, so applications can use shared relations between content and systematically explore connections between competencies.
 
-**Difference:** EduGraph distinguishes relations such as *expands*, *integrates*, and *translates* rather than treating every connection as a prerequisite or equivalence. For example, *GeometricCalculations integrates Arithmetic* describes the use of arithmetic within geometry, not a required sequence of lessons.
+**Difference:** EduGraph distinguishes relations such as *expands*, *integrates*, and *translates*. For example, the illustrative use of powers in applying the Pythagorean theorem describes a strategy without prescribing a sequence of lessons.
 
 **Reasoning:** Applications need to understand the connections that can be inferred between competencies. Distinguishing relations between their atomic parts makes claims inspectable without assuming that every learner follows the same path. Progression inference and learning-path recommendations at the competency level still need their own validation.
 

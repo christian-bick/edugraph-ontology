@@ -38,9 +38,16 @@ A label can support a broader claim through a chain consisting entirely of `spec
 edges. A `partOf` step does not carry that substitution further.
 The rule is the same for Area, Scope, and Ability.
 
+Specialization does not transfer the broader concept's progression relationships under
+[ONT-R4](relations.md#ont-r4--state-the-inference-rule-separately).
+A separately justified progression can run
+in either direction between broader and narrower concepts under
+[ONT-R9](relations.md#ont-r9--assess-progression-within-specialization-families).
+The composition exclusion in
+[ONT-R8](relations.md#ont-r8--keep-composition-separate-from-progression) concerns `partOf`.
+
 These are relations between descriptor individuals. `specializes` is not an
 `rdfs:subClassOf` assertion, and its prose definition does not implement an OWL rule engine.
-See [ONT-R4](relations.md#ont-r4--state-the-inference-rule-separately).
 
 ## ONT-S3 — Keep structural navigation distinct from inheritance
 
@@ -94,6 +101,9 @@ Each edge still needs a truthful meaning and each resulting path must respect ON
 Child roles also determine eligibility for direct content labeling. Apply
 [ONT-E7](content-evidence.md#ont-e7--label-observable-descriptors-not-organizational-nodes)
 when reviewing a family change; structural organization is not an additional content claim.
+The same child-role distinction governs progression endpoints under
+[ONT-R10](relations.md#ont-r10--exclude-organizational-nodes-from-progression). Review both
+incoming and outgoing progression when a descriptor becomes organizational or ceases to be so.
 
 ## Audit
 

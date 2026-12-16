@@ -123,7 +123,10 @@ evidenced constituents; if none expresses the intended meaning, review the ontol
 
 Organizational nodes remain useful for navigation, summaries, and representations of relationships.
 Keep those uses distinct from direct content annotations under
-[ONT-E5](#ont-e5--keep-asserted-claims-and-derived-information-distinguishable).
+[ONT-E5](#ont-e5--keep-asserted-claims-and-derived-information-distinguishable). They are also
+excluded as progression endpoints under
+[ONT-R10](relations.md#ont-r10--exclude-organizational-nodes-from-progression). A summary of
+constituents' relationships does not attribute those relationships to the organizer.
 
 ## Audit
 

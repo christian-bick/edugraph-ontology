@@ -342,8 +342,9 @@ traversal of one selected relation map.
 The Turtle schema declares inverses and subproperties, but not OWL transitivity or generic
 property chains implementing capability or progression inheritance. A helper named
 `...Transitive` reports reachable nodes; whether that path entails a particular semantic claim
-depends on the relation and application rule. For the authoring contract and the deferred
-progression questions, see
+depends on the relation and application rule. When a client reads a broader descriptor's
+progression relationships through a specialization path, the broader descriptor remains their
+source. See
 [the inference rules](docs/relations.md#ont-r4--state-the-inference-rule-separately).
 
 ### 6.6 Verification scope
@@ -364,13 +365,21 @@ The current automated coverage is:
 | O3 | Authored descriptors use primary properties, with at most one relation per family and directed pair. |
 | O4–O6 | Structural graphs are acyclic, composition precedes specialization, and parents have uniform child roles. |
 | O7 | Consumer helpers report label eligibility from the complete constituent-child set; ineligible organizers do not fail ontology validation. |
-| O8 | The combined progression graph is acyclic. |
+| O8 | The combined progression graph is acyclic. Coverage, relation choice and the checks under ONT-R7 through ONT-R10 still require review. |
 | O9 | Focused client and package regressions check generated identifiers, definitions, relations, and supported APIs. |
 | O10 | Documentation checks cover local links, anchors, rule references, and documented descriptor/relation examples. |
 
+Reviewers check [alternate paths](docs/relations.md#ont-r7--represent-indirect-progression-through-paths),
+[composition](docs/relations.md#ont-r8--keep-composition-separate-from-progression),
+[specialization](docs/relations.md#ont-r9--assess-progression-within-specialization-families)
+and [endpoint eligibility](docs/relations.md#ont-r10--exclude-organizational-nodes-from-progression).
+The O7 helpers expose the constituent-child test used by ONT-R10. They do not filter stored
+progression relationships or enforce that rule.
+
 The [validator contracts](libraries/typescript/ValidationRules.ts) define the source-check
-identifiers and diagnostic fields. Definitions, conceptual placement, content evidence, and
-future inference semantics still require review. Outstanding performance evidence and conditions
+identifiers and diagnostic fields. Definitions, conceptual placement, content evidence,
+[expansion precedence](docs/relations.md#ont-r6--prefer-conceptual-expansion-over-strategy-integration),
+and future inference semantics still require review. Outstanding performance evidence and conditions
 for any incremental validation are preserved in the
 [validation archive](docs/history/2026-10-working-plan-archive.md#validation-and-consumer-work).
 
