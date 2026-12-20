@@ -2381,32 +2381,32 @@
     rdfs:comment "Using a rounded measurement when estimating a total.";
     edu:partOf :NumberSense.
 :NumericComparison a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Determining whether one numerical value is greater than, less than, or equal to another.";
-    rdfs:comment "Comparing quantities represented by 3/4 and 0.8.";
+    rdfs:isDefinedBy "Comparing two or more numerical quantities, values, or expressions to determine how their values relate in equality, non-equality, or relative magnitude.";
+    rdfs:comment "Comparing quantities represented by 3/4 and 0.8; determining how 3 + 5 and 2 * 4 relate in value.";
     edu:partOf :NumberSense.
 :NumericEquality a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Determining that two numerical quantities or expressions have the same value.";
-    rdfs:comment "Establishing that 1/2 and 0.5 represent equal quantities.";
+    rdfs:comment "Establishing that 3 + 4 and 2 + 5 have the same value, or that 1/2 and 0.5 represent equal quantities.";
     edu:expands :NumericOrder;
-    edu:partOf :NumericComparison.
+    edu:specializes :NumericComparison.
 :NumericFunction a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The correspondence between numerical inputs and outputs in stated number systems, assigning exactly one output to each admissible input.";
     rdfs:comment "Interpreting a time-temperature rule as a correspondence between numerical quantities; relating each real input x to the output x^2.";
     edu:partOf :FunctionTypes.
 :NumericIdentity a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "Understanding that a number retains its value across different representations.";
-    rdfs:comment "Recognizing the same quantity in a numeral, a number name, and a collection of objects.";
-    edu:partOf :NumericComparison.
+    rdfs:isDefinedBy "Understanding that a single number retains its value across different concrete, verbal, or symbolic representations.";
+    rdfs:comment "Matching the numeral 4, the word four, and a collection of four counters.";
+    edu:partOf :NumberSense.
 :NumericInequality a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Determining that two numerical quantities or expressions have different values.";
     rdfs:comment "Establishing that 3 + 4 and 2 + 6 are unequal.";
     edu:contradicts :NumericEquality;
-    edu:partOf :NumericComparison.
+    edu:specializes :NumericComparison.
 :NumericOrder a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Arranging numerical values in a sequence according to their magnitude.";
-    rdfs:comment "Ordering 0.2, 1/2, and 1 from least to greatest.";
+    rdfs:comment "Rearranging number cards 7, 2, and 5 into 2, 5, 7; ordering 0.2, 1/2, and 1 from least to greatest.";
     edu:expands :NumericIdentity;
-    edu:partOf :NumericComparison.
+    edu:specializes :NumericComparison.
 :NumericSubstitution a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The consistent replacement of designated symbol occurrences by specified admissible numerical values, represented by numerals or expressions without free variables, while respecting variable binding and domain restrictions.";
     rdfs:comment "Replacing x by 4 in 3x + 2 to obtain 3*4 + 2; replacing x by sqrt(2) in x^2; rewriting {x = 2, x + y = 5} as {x = 2, 2 + y = 5}.";
