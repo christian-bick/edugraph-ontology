@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "batch": "df5739b5-fdfd-4195-9f00-669bdfad9947",
+  "sequence": 1,
+  "tag": "v0.42.0",
+  "revision": "c7b61d4b5425c4033411dc0096823c3ca94ceee9",
+  "parent": "c7b61d4b5425c4033411dc0096823c3ca94ceee9",
+  "graph": "529fdd35afd7c0aefff06a538f6c356a802b5bcbc693b33694dbeb7de92319c1",
+  "attempts": [],
+  "entities": [
+    {
+      "source": "http://edugraph.io/edu/Sum",
+      "before": 0,
+      "through": 1,
+      "sha256": "e51701905b61cd94f6742f46bf7b66ae26df174fcc87ff1af6b07e0f253d3bfa",
+      "roundsHash": "57303260c488ce4e3cd1f2e2239c483c0c2ee0863d3ab6030f157799fa60c19b"
+    },
+    {
+      "source": "http://edugraph.io/edu/Difference",
+      "before": 0,
+      "through": 1,
+      "sha256": "7057c1e99aaea64d7e49bd646bb2710c5b6713a6262ec3788ae9fdd1f183acb2",
+      "roundsHash": "75d2d79d326e095f52f071dd3a7bbabb85e5b615e9c2d3c68be67b4e28c1d5b2"
+    },
+    {
+      "source": "http://edugraph.io/edu/Addition",
+      "before": 0,
+      "through": 1,
+      "sha256": "cfb56ab2175b002f999fca88044482800a92b122baca179b201f014daeb560c5",
+      "roundsHash": "2020a9fa557681935b4386aa91a19ae10c1691c3858b38e752d8ca55e213d7f7"
+    },
+    {
+      "source": "http://edugraph.io/edu/Subtraction",
+      "before": 0,
+      "through": 1,
+      "sha256": "01a48072ab90e0096182443e73e54ded0ea1f3c394c60252f26056e7029a3752",
+      "roundsHash": "9fa59f1807543462f73f6b1e3cc922eaad6e025ef9f539b5299c66c59c4a126c"
+    }
+  ]
+}

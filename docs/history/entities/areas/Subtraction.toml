@@ -1,0 +1,182 @@
+schema_version = 4
+source = "http://edugraph.io/edu/Subtraction"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Difference"
+arguments_for = ["The overhang of two aligned strips shows a difference before they are measured. With lengths 8 and 3, the learner can predict the extra length from $8-3=5$. The same numerical relation handles taking three away, separating three from a whole and comparing eight with three."]
+arguments_against = ["Difference already includes numerical gaps. Restricting the examples to numbers or executing a procedure alone would not demonstrate progression. A gap without direction also misses the distinction between $8-3$ and $3-8$."]
+references = [
+  { title = "California Department of Education, 1.OA.1 — Subtraction situations", url = "https://www2.cde.ca.gov/cacs/id/web/280" },
+  { title = "California Department of Education, 7.NS.1.c — Subtracting rational numbers", url = "https://www2.cde.ca.gov/cacs/id/web/484" },
+]
+
+[[claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/Addition"
+arguments_for = ["A learner who knows $5+3=8$ can recover the missing five from $8-3$. In general, $a-b$ recovers the number $x$ satisfying $x+b=a$. Swapping the two addends alone undoes nothing."]
+arguments_against = ["Difference already inverts Sum, and thinking of addition is also a named subtraction strategy. These facts can make the direct reversal seem duplicative."]
+references = [
+  { title = "California Department of Education, 1.OA.4 — The unknown addend", url = "https://www2.cde.ca.gov/cacs/id/web/283" },
+]
+
+[[claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/PartitionOfCollections"
+arguments_for = ["Connecting a split of eight counters into three and five to $8-3=5$ is a real representational skill. Claude notes that even a three-way partition can support successive subtractions, and that no model has to cover every signed case."]
+arguments_against = ["Splitting a whole explains why the known part determines the remainder. Difference captures the complementary amount and Subtraction uses the numerical relation. NumericIdentity covers matching numerals to groups. Gemini gave less weight after critique to the limits of the model for negatives, fractions and partitions with several parts."]
+references = [
+  { title = "California Department of Education, K.OA.1 — Models and equations", url = "https://www2.cde.ca.gov/cacs/id/web/265" },
+  { title = "California Department of Education, 1.OA.1 — Subtraction situations", url = "https://www2.cde.ca.gov/cacs/id/web/280" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["The numbers eight and three must stand for amounts before a learner can use them to predict the remaining five. A direct numerical foundation warrants another look if the proposed path through Addition fails."]
+arguments_against = ["Reversing addition reuses the number meanings developed when combining amounts. The provisional path Subtraction inverts Addition expands Numeration covers that development."]
+references = [
+  { title = "California Department of Education, 1.OA.5 — Counting and subtraction", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+  { title = "California Department of Education, 1.OA.4 — The unknown addend", url = "https://www2.cde.ca.gov/cacs/id/web/283" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Counting down three unit steps from eight finds five. Counting up from three to eight can also measure the gap. A strategy may be useful for only part of the domain."]
+arguments_against = ["SubtractionCountingBack names the choice to decompose the subtrahend into unit steps. Counting up finds the number of steps as its result. Repeatedly removing four from twelve to find how many groups fit answers a division question."]
+references = [
+  { title = "California Department of Education, 1.OA.5 — Counting and subtraction", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/InverseElement"
+arguments_for = ["Rewriting $a-b=a+(-b)$ explains subtraction in terms of additive inverses and helps with signed values. Gemini mentioned this identity initially and explicitly accepted Claude’s assessment of the candidate in critique."]
+arguments_against = ["InverseElement concerns a two-sided identity and an operation on a stated set. Learners can find the missing addend in $5+3=8$ without invoking that algebraic structure."]
+references = [
+  { title = "California Department of Education, 1.OA.4 — The unknown addend", url = "https://www2.cde.ca.gov/cacs/id/web/283" },
+  { title = "California Department of Education, 7.NS.1.c — Subtracting rational numbers", url = "https://www2.cde.ca.gov/cacs/id/web/484" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumericComparison"
+arguments_for = ["A learner might move from $0.80>0.75$ to finding the numerical gap of $0.05$. Claude asks for a fresh assessment here if that step is judged too specifically numerical for Difference."]
+arguments_against = ["Both oppose a direct link here. Claude places that step at Difference. Gemini questions the direction because differences can help compare values. The earlier critiques actually split on Difference expands NumericComparison, with Claude supporting it and Gemini opposing it."]
+references = [
+  { title = "California Department of Education, 7.NS.1.c — Subtracting rational numbers", url = "https://www2.cde.ca.gov/cacs/id/web/484" },
+]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Difference"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the expansion. Learners unify several situations under one ordered numerical operation. Reversing the inputs can give $-5$ even when the unsigned gap is five. Decrement and partition capture particular situations through Difference. ProcedureExecution is a separate Ability (ONT-D2, ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.1 — Subtraction situations", url = "https://www2.cde.ca.gov/cacs/id/web/280" },
+  { title = "California Department of Education, 7.NS.1.c — Subtracting rational numbers", url = "https://www2.cde.ca.gov/cacs/id/web/484" },
+]
+
+[[rounds.claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/Addition"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the specific inversion. Subtraction expands Difference inverts Sum reaches the general total. Subtraction inverts Addition expands Sum captures the reversal for numbers. The former route never reaches Addition. SubtractionThinkAddition uses the reversal. Reversing the edge as well would create a cycle (ONT-R1, ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.4 — The unknown addend", url = "https://www2.cde.ca.gov/cacs/id/web/283" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/PartitionOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the translation. A split alone may never ask for a missing quantity. When it does, the example develops the very meaning carried by Subtraction expands Difference expands PartitionOfCollections. No additional representational role is established for this pair. Keep that path without duplicating it or inferring a translation from it (ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, K.OA.1 — Models and equations", url = "https://www2.cde.ca.gov/cacs/id/web/265" },
+  { title = "California Department of Education, 1.OA.1 — Subtraction situations", url = "https://www2.cde.ca.gov/cacs/id/web/280" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the direct link under the proposed batch (ONT-R7). With both Iteration removals, rejecting Addition expands Numeration would leave no such path. The snapshot’s routes via Iteration involve a counting strategy and cannot by themselves establish conceptual coverage."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.5 — Counting and subtraction", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+  { title = "California Department of Education, 1.OA.4 — The unknown addend", url = "https://www2.cde.ca.gov/cacs/id/web/283" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. With the numerical and inverse foundations established, no distinct general strategy beyond the specific counting method emerged. Neither limited range nor knowing the repeat count in advance decides the issue. Losing the routes through Difference and Sum to Iteration creates no presumption of a direct link (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.5 — Counting and subtraction", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/InverseElement"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the expansion. Reversing Addition gives the immediate learner step. The signed rewrite offers an algebraic interpretation, and equivalence alone supplies no direct developmental link to the general inverse-element concept (ONT-R3, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.4 — The unknown addend", url = "https://www2.cde.ca.gov/cacs/id/web/283" },
+  { title = "California Department of Education, 7.NS.1.c — Subtracting rational numbers", url = "https://www2.cde.ca.gov/cacs/id/web/484" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumericComparison"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline a direct link here. The proposed Subtraction expands Difference expands NumericComparison path covers quantifying a comparison. If the second edge is declined, review why before reconsidering. NumericOrder specializes NumericComparison supplies no progression path. The two retained Subtraction links stand in either scenario (ONT-R3–R4, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 7.NS.1.c — Subtracting rational numbers", url = "https://www2.cde.ca.gov/cacs/id/web/484" },
+]
