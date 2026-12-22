@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "batch": "a369db71-20fc-4989-aa8c-d179eeb6a781",
+  "sequence": 2,
+  "tag": "v0.42.0",
+  "revision": "c7b61d4b5425c4033411dc0096823c3ca94ceee9",
+  "parent": "330f38a821fe8db70a4d15f5ef736e3ace46c89a",
+  "graph": "e589eff9b4f6a595e51141e686fdee405eade922635b93ffd98ec4b448577f46",
+  "attempts": [],
+  "entities": [
+    {
+      "source": "http://edugraph.io/edu/Iteration",
+      "before": 0,
+      "through": 1,
+      "sha256": "b6a322bd7730d25e5c435c5ffd6c481cbab0b2b5ab74629e94092ce63e912f54",
+      "roundsHash": "d14d53235f1c7e0383aeb37c557063dfa4ad3451ffbd5204a43f551bdbf9d9b7"
+    },
+    {
+      "source": "http://edugraph.io/edu/AdditionCountingOn",
+      "before": 0,
+      "through": 1,
+      "sha256": "9464848f125e0936e4399d75020fd2658f6999e890b26e6bd596c00bbdc65ce7",
+      "roundsHash": "b4fbbef3fabe2f4ac8076390ac17380563313faab4296ffe800b07f55eee4c17"
+    },
+    {
+      "source": "http://edugraph.io/edu/SubtractionCountingBack",
+      "before": 0,
+      "through": 1,
+      "sha256": "e7d8e726809ee587990bad7ba4fdd6d2380644a4b08eb042a1eb64e22740bc7a",
+      "roundsHash": "194ccc834167442c2c87c9fb1b55fd5acae5576dc15b701fd49aa69c2391cd38"
+    },
+    {
+      "source": "http://edugraph.io/edu/SubtractionThinkAddition",
+      "before": 0,
+      "through": 1,
+      "sha256": "95f4f8890923e134cf27090ea765122ac9c9a86e298475b2265306bec148beaa",
+      "roundsHash": "5b73b8b009c3be4a4e77c3bbdfc8edf3dd3339fb9b7711c106d673944b9f4d38"
+    }
+  ]
+}

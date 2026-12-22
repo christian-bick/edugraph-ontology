@@ -1,0 +1,172 @@
+schema_version = 4
+source = "http://edugraph.io/edu/SubtractionCountingBack"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Subtraction"
+arguments_for = ["For $9-3$, start at nine and say eight, seven, six. The learner uses the known starting value and obtains the difference without rebuilding the group and counting the remainder from one."]
+arguments_against = ["Subtraction can be solved by recall or by splitting the amount removed. Reciting numbers in reverse alone does not establish a subtraction problem."]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+  { title = "Wright, Assessing Early Numeracy – Four counting strategies", url = "https://files.eric.ed.gov/fulltext/EJ1187408.pdf#page=9" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["For a positive whole-number subtrahend, repeat the rule $x\\mapsto x-1$ that many times. In $9-3$ the running value falls through eight, seven, six while the number of completed steps rises through one, two, three. Learners coordinate the two counts."]
+arguments_against = ["Repetition might seem to be merely one way to subtract. A child can use fingers or visible objects without first learning an abstract theory of iteration. The researchers’ forward-counting examples alone cannot establish how backward counting develops."]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+  { title = "Wright, Assessing Early Numeracy – Four counting strategies", url = "https://files.eric.ed.gov/fulltext/EJ1187408.pdf#page=9" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Decrement"
+arguments_for = ["Every step reduces the current value by one. Difference also includes comparisons in which nothing decreases, so an indirect link could seem to miss the action of taking away."]
+arguments_against = ["SubtractionCountingBack expands Subtraction expands Difference expands Decrement connects the numerical operation to the gap produced by a reduction. Decrement covers decreases of any size. Repeating a unit decrease is the extra feature explained by Iteration."]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+]
+
+[[claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/AdditionCountingOn"
+arguments_for = ["Counting on three from six reaches nine, and counting back three returns to six. A learner might transfer the skill of tracking steps and reverse the direction. The proposed inverse would be acyclic."]
+arguments_against = ["Subtraction inverts Addition and Decrement inverts Increment already describe the operation and change reversals. In both strategies the step tally advances from zero to three. No evidence establishes that reversing the entire forward strategy is the immediate learning step."]
+references = [
+  { title = "Wright, Assessing Early Numeracy – Four counting strategies", url = "https://files.eric.ed.gov/fulltext/EJ1187408.pdf#page=9" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Repeated unit decreases can supply a calculation method when the subtraction goal is already understood."]
+arguments_against = ["The source is the counting-back strategy itself. Remove the tracked steps and the learner may still subtract by recall, but has ceased to count back."]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["Saying number words backwards requires knowledge of the sequence. Claude cautions that SubtractionCountingBack expands Subtraction inverts Addition expands Numeration explains numerical inputs without explaining backward recitation."]
+arguments_against = ["Both final critiques favor the closer route SubtractionCountingBack expands Iteration expands Numeration for counting the steps. Gemini explicitly acknowledges the limitation that Numeration does not name backward counting."]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumerationWithIntegers"
+arguments_for = ["Knowing integer order lets a learner name the predecessor of a value, including when a countdown crosses zero."]
+arguments_against = ["The target also covers signed magnitude and order. The basic strategy of counting three steps back from nine does not require the broader signed-number interpretation."]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Subtraction"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the expansion. A learner turns the subtraction inputs into a starting value and a stopping count, then reads the last value as the difference. Difference itself is reached through Subtraction. No other path reaches the operation (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+  { title = "Wright, Assessing Early Numeracy – Four counting strategies", url = "https://files.eric.ed.gov/fulltext/EJ1187408.pdf#page=9" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "approve"
+decision = "approve"
+rationale = "Add the expansion. Keeping track of an exact number of backward steps distinguishes this method from simply reciting backwards. In $9-\\square=6$, reaching six instead determines when to stop. That can still involve Iteration, but the count is now the answer. The distinction follows the source definition (ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+  { title = "Wright, Assessing Early Numeracy – Four counting strategies", url = "https://files.eric.ed.gov/fulltext/EJ1187408.pdf#page=9" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Decrement"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the direct expansion. The final step of the verified path explicitly relates a decrease to the gap between start and end. That path survives all current proposals. No distinct direct progression remains (ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+]
+
+[[rounds.claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/AdditionCountingOn"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the inversion. Undoing the numerical result alone does not establish a distinct progression between strategies. Gemini flagged an alternate route to Iteration through AdditionCountingOn. Claude correctly noted that the route would require review, without deciding which link to keep (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Wright, Assessing Early Numeracy – Four counting strategies", url = "https://files.eric.ed.gov/fulltext/EJ1187408.pdf#page=9" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline integration. Repetition distinguishes the strategy at the conceptual level. Expansion takes precedence and only one progression predicate applies to the pair (ONT-R1, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline a direct link. Iteration covers counting the applications, while the subtraction method supplies their direction. A direct link to the same general counting concept would not express backward sequence fluency more precisely (ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NSW Department of Education, Developing Efficient Numeracy Strategies, Stage 1 – Counting down to and counting down from", url = "https://education.nsw.gov.au/content/dam/main-education/teaching-and-learning/curriculum/key-learning-areas/mathematics/media/documents/mathematics-s1-dens.pdf#page=187" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumerationWithIntegers"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. No separate development from signed integer magnitude is established. Numeration covers continuing a count. Its specialization relation does not create a progression to NumerationWithIntegers (ONT-R3–R4, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]

@@ -1,0 +1,150 @@
+schema_version = 4
+source = "http://edugraph.io/edu/AdditionCountingOn"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Addition"
+arguments_for = ["For $8+3$, the learner treats eight as the entire first amount and continues with nine, ten and eleven. This develops an understanding of a numerical total into a way of obtaining it without recounting the first group."]
+arguments_against = ["Counting every object from one, recalling eleven and making ten also find the total. The general idea of Addition alone cannot distinguish counting on, and calling it an addition strategy does not establish a progression."]
+references = [
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+  { title = "California Department of Education, 1.OA.6 — Addition strategies", url = "https://www2.cde.ca.gov/cacs/id/web/285" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Gemini defended expansion and Claude adopted it. With $S(x)=x+1$, starting at eight and applying $S$ three times gives eleven. The second addend sets the number of applications. The learner coordinates the running value with completed steps, whether marked by fingers, visible objects or a mental count."]
+arguments_against = ["Claude initially saw repetition as the method for achieving an addition goal. Some learners can count on with visible objects before reliably tracking unaided repetitions. This weakens a rigid teaching-order claim. Parallels with PatternGeneration cannot decide the predicate."]
+references = [
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+  { title = "California Department of Education, 1.OA.5 — Counting on", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Claude initially proposed integration because Addition explains the goal and repetition provides a practical way to reach it. A learner can use this procedure without articulating a general theory of repetition."]
+arguments_against = ["Gemini distinguished a strategy for adding from a strategy for applying counting on. Claude accepted the distinction. Repetition defines this method. The choice of fingers or counters is a separate implementation detail."]
+references = [
+  { title = "California Department of Education, 1.OA.6 — Addition strategies", url = "https://www2.cde.ca.gov/cacs/id/web/285" },
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Increment"
+arguments_for = ["The overall move from eight to eleven is a rise of three. Each individual step, including eight to nine, is also an increase. A direct link could seem useful for the single-step reading."]
+arguments_against = ["AdditionCountingOn expands Addition expands Sum expands Increment already relates numerical totaling to increasing a starting amount. Increment allows any increase. It does not specify the repeated unit steps or the stopping count."]
+references = [
+  { title = "California Department of Education, 1.OA.5 — Counting on", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["Continuing the number sequence from eight and counting the three actions both depend on counting knowledge."]
+arguments_against = ["AdditionCountingOn expands Addition expands Numeration handles numbers as amounts. AdditionCountingOn expands Iteration expands Numeration handles counting applications. Both routes use only expansions."]
+references = [
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumerationWithIntegers"
+arguments_for = ["The next number in the integer sequence matters at every forward step. The broader counting concept might seem less precise."]
+arguments_against = ["NumerationWithIntegers concerns integer sequence, order and magnitude. Ordering signed integers does not explain using one addend to control the number of forward steps."]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Addition"
+recommendation = "approve"
+decision = "approve"
+rationale = "Retain the expansion. Reusing the first addend as the starting count is the concrete learner step. Sum supplies the more general total through Addition. The route through Iteration alone never reaches Addition (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+  { title = "California Department of Education, 1.OA.6 — Addition strategies", url = "https://www2.cde.ca.gov/cacs/id/web/285" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "approve"
+decision = "approve"
+rationale = "Add the expansion. The learner gives one addend a new role as a repeat count and interprets the endpoint as the total. Without bounded forward steps, correct addition could be recall or another strategy. No separate tally or prior mastery of abstract iteration is required. Neither Numeration nor Increment alone accounts for this coordination (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+  { title = "California Department of Education, 1.OA.5 — Counting on", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline integration. The source under review is AdditionCountingOn. Addition alone leaves its conceptual basis incomplete. The constructive role of an exact step count warrants expansion, and only one progression predicate may be used for this pair (ONT-R1, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.6 — Addition strategies", url = "https://www2.cde.ca.gov/cacs/id/web/285" },
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Increment"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the direct edge. The three expansions cover the general increase, and Iteration supplies the distinct step-tracking idea. The path survives the complete proposal. No replacement integration is warranted (ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 1.OA.5 — Counting on", url = "https://www2.cde.ca.gov/cacs/id/web/284" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline a direct edge. The two paths explain the distinct roles of counting and leave no extra immediate step for a third link (ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "John Olive (2001), Children’s Number Sequences, pp. 5–6", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumerationWithIntegers"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. Continuing the count and tracking its length are covered by Numeration through the two reviewed routes. No path reaches NumerationWithIntegers, and specialization supplies none. No independent learner step was established (ONT-R3–R4, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
