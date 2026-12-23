@@ -1,0 +1,328 @@
+schema_version = 4
+source = "http://edugraph.io/edu/DivisionOfCollections"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PartitionOfCollections"
+arguments_for = ["The learner starts with one whole, assigns every object once and keeps the parts disjoint. Both $5+4+3$ and $4+4+4$ partition twelve. Requiring all parts to have the same size turns the second split into three equal units of four."]
+arguments_against = ["The recorded specialization already classifies the split. Reading that classification as a learning step would be circular. Recognizing groups alone also says little about where their members came from."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumericEquality"
+arguments_for = ["A learner extends equality of two values to a condition on every part. If one of three equal shares contains four counters, each other share must also contain four. Two unrelated groups of four can show equality without dividing one whole."]
+arguments_against = ["Children can deal fairly without naming numbers or inferring the size of one share from another. The researchers also noted that limited language complicates interpreting a child’s explanation. Successful dealing alone is weak evidence of understanding."]
+references = [
+  { title = "Nuffield Foundation, Key Understandings in Mathematics Learning, Papers 2 and 3 — Frydman and Bryant reviewed, PDF pp. 46 and 87", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/11/Key-understandings-in-mathematics-learning-1-8.pdf#page=87" },
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/SetComparison"
+arguments_for = ["Gemini initially supported this link. Matching each group to a reference row with nothing unmatched can help a learner construct equal shares before counting. The reviewed Difference link also draws meaning from matching collections. No existing path covers SetComparison, and the proposed addition is acyclic."]
+arguments_against = ["Claude distinguished assigning objects to recipients from comparing two completed collections. Gemini withdrew support in critique. In Difference, unmatched objects explain excess. Here equality of all group sizes already supplies the condition, including for six counted piles of eight. Division already reaches SetComparison through three expansions via Subtraction and Difference. That route does not start at DivisionOfCollections."]
+references = [
+  { title = "Nuffield Foundation, Key Understandings in Mathematics Learning, Papers 2 and 3 — Frydman and Bryant reviewed, PDF pp. 46 and 87", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/11/Key-understandings-in-mathematics-learning-1-8.pdf#page=87" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/SetComparison"
+arguments_for = ["Once partitioning and equality are understood, a learner could align each share against a reference row to locate a surplus counter and move it."]
+arguments_against = ["This check applies to any two visible collections. Comparing two of three piles can miss an unequal third pile or a leftover object. The initial proposal concerned conceptual expansion, and both critiques also oppose integration."]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["In a regular deal to three recipients, a learner can see how each complete round preserves equal sizes and how four rounds give each person four counters. The exact count can be discovered during the deal."]
+arguments_against = ["A learner can mark three equal rows in an existing array or redistribute a surplus from a $5,4,3$ split. Neither requires tracking applications of a fixed rule. Giving two to each twice is itself repetition, so that earlier example fails as a counterexample."]
+references = [
+  { title = "ERIC, research digest of Pepper and Hunting (1998), Preschoolers’ Counting and Sharing, p. 82", url = "https://files.eric.ed.gov/fulltext/ED458085.pdf#page=82" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["The strongest case is a discovered count. Removing groups of four from twelve takes three steps. Dealing to three recipients one at a time takes four rounds. The counts give different unknown factors."]
+arguments_against = ["The group-size or group-count question gives that count its role. A learner can deal until empty without tracking it. A known product can also identify the missing factor before the learner splits the collection."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["Knowing $3\\times4=12$ helps a learner predict the size of three shares. The definition explicitly relates the total to the product."]
+arguments_against = ["Finding the total from three known groups of four combines factors. The split starts with one collection. Gemini adopted this distinction in critique."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+arguments_for = ["Using $12\\div3=4$ can tell a learner how many objects to put into each of three groups."]
+arguments_against = ["A learner can split a collection equally without applying the general numerical operation. A numerical quotient can also exist where three equal shares of thirteen whole objects cannot."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["A learner who lists factor pairs of twelve can predict several possible splits, such as two groups of six or three of four."]
+arguments_against = ["Making one complete split requires neither listing factor pairs nor understanding multiples across integers. The group count and common size explain the product in this case."]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PartitiveDivision"
+arguments_for = ["Starting with familiar sharing, a learner might generalize from distributing twelve among three children to recognizing an equal split."]
+arguments_against = ["PartitiveDivision fixes the number of groups and asks for their size. The general split can already be shown by marking three rows of four with no unknown specified."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/QuotativeDivision"
+arguments_for = ["A learner can first make packets of four from twelve objects and discover that the three packets form an equal split."]
+arguments_against = ["QuotativeDivision fixes the size of each packet and asks how many packets there are. Equal splitting also covers being given a packet count instead."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisibilityOfCollections"
+arguments_for = ["Checking whether a proposed grouping will leave a remainder can help a learner choose feasible group sizes before splitting."]
+arguments_against = ["Judging whether thirteen objects can form three equal shares requires knowing what an equal split would be. Successfully splitting twelve does not require the broader possible-or-impossible judgment."]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["A learner can count twelve counters, count three groups and label each group with its size, four. This makes the quantities explicit."]
+arguments_against = ["Matching small shares can establish equal sizes without a counting sequence. NumericEquality supplies the exact relationship. Its expansion through NumericOrder to NumericIdentity already addresses associating a number with a quantity."]
+references = [
+  { title = "Nuffield Foundation, Key Understandings in Mathematics Learning, Papers 2 and 3 — Frydman and Bryant reviewed, PDF pp. 46 and 87", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/11/Key-understandings-in-mathematics-learning-1-8.pdf#page=87" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["A learner can count out each group of four or recount all three groups to detect an error."]
+arguments_against = ["Counting a pile is a general measurement step. Establishing agreement across the piles and checking that all objects are assigned rely on equality and the partition."]
+references = [
+  { title = "ERIC, research digest of Pepper and Hunting (1998), Preschoolers’ Counting and Sharing, p. 82", url = "https://files.eric.ed.gov/fulltext/ED458085.pdf#page=82" },
+]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PartitionOfCollections"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the expansion. A learner must coordinate the boundaries of one partition with a common group size. GroupRecognition alone cannot explain the split. There is no alternate progression path to PartitionOfCollections when this edge is removed. Specialization is independently compatible (ONT-R3–R4, ONT-R7–R9)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/NumericEquality"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the expansion. Equal cardinality is what the learner must preserve and explain, even without counting aloud. NumericComparison includes other relations, and SetComparison specifies one way to check. Neither the partition branch nor another path reaches NumericEquality with this link removed (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Nuffield Foundation, Key Understandings in Mathematics Learning, Papers 2 and 3 — Frydman and Bryant reviewed, PDF pp. 46 and 87", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/11/Key-understandings-in-mathematics-learning-1-8.pdf#page=87" },
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/SetComparison"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the expansion. Matching can establish equality, but the evidence does not establish a separate step from comparing two collections without counting to dividing one whole. Both final positions oppose. The review of Frydman and Bryant distinguishes dealing from inferring equal numbers and does not settle a teaching order (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Nuffield Foundation, Key Understandings in Mathematics Learning, Papers 2 and 3 — Frydman and Bryant reviewed, PDF pp. 46 and 87", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/11/Key-understandings-in-mathematics-learning-1-8.pdf#page=87" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/SetComparison"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the strategy link. The pairing tests the same equality condition in a particular display. The evidence does not establish a further strategy specific to applying the whole split, beyond choosing this check for a task (ONT-R3, ONT-R6, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the expansion. The learner needs to coordinate parts of equal size. The synchronized Iteration decision requires attention to an exact number of applications, a separate feature of some methods. No missing intermediate path makes that feature defining here (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "ERIC, research digest of Pepper and Hunting (1998), Preschoolers’ Counting and Sharing, p. 82", url = "https://files.eric.ed.gov/fulltext/ED458085.pdf#page=82" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the general strategy link. The evidence concerns finding a specified quotient in PartitiveDivision or QuotativeDivision. For each numerical operation, a route via translates DivisionOfCollections then integrates Iteration would also compete with its direct integration. That warrants separate review of those sources and does not decide this claim (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reject the reverse link. The equal groups give meaning to the product here. Multiplication translates DivisionOfCollections already, so returning to Multiplication would close a cycle (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reject the reverse link. The split models particular quotient problems. Division translates DivisionOfCollections directly and also inverts Multiplication, which translates this source. An outgoing progression to Division would cycle (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reject the link. FactorsAndMultiples expands Multiplication and Division. Each translates DivisionOfCollections, so adding this edge closes a mixed cycle. Factor classification goes beyond the immediate split (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PartitiveDivision"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. The fixed group count adds a question to the common structure. Neither an encounter with sharing first nor the specialization demonstrates conceptual dependence in the proposed direction (ONT-R3–R4, ONT-R9)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/QuotativeDivision"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. The specified unknown distinguishes this case. No independent argument makes that case an immediate foundation for the general split. Structural links supply no progression path (ONT-R3–R4, ONT-R9)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisibilityOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. Feasibility tests an already understood split against a specified size or count. The immediate concepts here are partitioning and equality. The reverse direction belongs to a different source review (ONT-R3, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the expansion. Counting and grouping numbers add no distinct immediate concept in the move to equal parts. There is no alternate path to Numeration, but the absence of a path does not establish a gap (ONT-R3, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Nuffield Foundation, Key Understandings in Mathematics Learning, Papers 2 and 3 — Frydman and Bryant reviewed, PDF pp. 46 and 87", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/11/Key-understandings-in-mathematics-learning-1-8.pdf#page=87" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the integration. No separate strategy for organizing the split follows from counting alone. Tracking completed rounds is the more specific Iteration question assessed separately. Both critiques oppose a new Numeration link (ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "ERIC, research digest of Pepper and Hunting (1998), Preschoolers’ Counting and Sharing, p. 82", url = "https://files.eric.ed.gov/fulltext/ED458085.pdf#page=82" },
+]

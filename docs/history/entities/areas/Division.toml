@@ -1,0 +1,271 @@
+schema_version = 4
+source = "http://edugraph.io/edu/Division"
+
+[[claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["Both researchers retain the inversion. When $b\\ne 0$, $a\\div b=q$ means $bq=a$. A learner who knows $3\\times4=12$ can recover four from twelve and three. The same relation gives $3\\div4=3/4$ and $(-12)\\div3=-4$."]
+arguments_against = ["A learner can share objects successfully before learning product facts. Treating inversion as a required teaching order would miss that route. Zero cannot serve as divisor because multiplying by zero cannot identify a unique missing factor."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+arguments_for = ["Gemini defended this link and Claude changed to support it. Share twelve counters among three plates and the answer is four counters per plate. Make groups of three and the answer is four groups. A learner can turn either way of splitting one whole into the same numerical quotient and then solve without objects."]
+arguments_against = ["Claude initially saw the link as redundant if Division inverts Multiplication and Multiplication expands DivisionOfCollections. That route uses the equal-group relation and asks for a missing factor. The concern is strongest if the provisional expansion is accepted. Earlier learning alone would not justify a separate edge."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+]
+
+[[claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+arguments_for = ["For an already known $12\\div3=4$, drawing three boxes of four makes one interpretation visible. This model is useful for exact splits into at least two groups. A signed quotient or a fractional share of indivisible counters requires another interpretation."]
+arguments_against = ["Both opposed retention throughout. Claude initially considered the picture covered via Multiplication. Gemini and then Claude emphasized that constructing equal shares teaches what the divisor and quotient stand for. The provisional change to Multiplication also leaves the conceptual case to assess directly."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Subtraction"
+arguments_for = ["Claude proposed this strategy and Gemini adopted it. With four in each group, subtracting four gives $12\\to8\\to4\\to0$. Each remainder says whether another group fits. The same check works for half-unit lengths in $2\\div\\tfrac12=4$. A known fact can give the quotient without any removals."]
+arguments_against = ["Gemini initially treated equal removal as part of the meaning of measurement division. In the other direction, a single convenient calculation is too weak for integration. Removing whole fours from three cannot yield $3/4$ by counting complete removals."]
+references = [
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, Paper 4, pp. 8 and 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf#page=8" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Subtraction"
+arguments_for = ["Gemini initially argued that moving from one removal to counting equal removals develops measurement division. For $a\\ge b>0$, $a/b=1+(a-b)/b$. Removing one divisor leaves a smaller problem. Division by a fixed nonzero number also distributes over a difference."]
+arguments_against = ["Claude and ultimately Gemini distinguish the question from a way to calculate its answer. A learner can mark six halves along a strip of length three without taking anything away. The recurrence reduces a problem and the distribution identity follows from the additive structure of multiplication. Neither alone establishes the learner progression."]
+references = [
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, Paper 4, pp. 8 and 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf#page=8" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Gemini initially defended a discovered repeat count. Removing fours from twelve takes three steps. Dealing one object per plate to three plates takes four rounds. In either method the learner can tally actions to find the answer. Partial quotients can instead remove unequal multiples."]
+arguments_against = ["Claude argued that inversion already turns a given count into the unknown. Gemini agreed in critique. Multiplication uses a specified number of copies to build a total. Division inverts that relation to find how many copies fit. The reviewed Iteration definition permits discovering the count. Subtraction explains working downward."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["A learner can shift from making exactly three jumps of four to finding how many jumps reach twelve. The count acquires meaning as a quotient, which makes a conceptual link plausible."]
+arguments_against = ["Both critiques oppose this addition. Inversion supplies the change of unknown. Recalling a fact can give a quotient without making jumps. For $3\\div4$, counting full jumps of four cannot model the entire answer."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PartitiveDivision"
+arguments_for = ["Sharing twelve equally among three gives four per share. A learner could generalize from this familiar question to numerical division."]
+arguments_against = ["Both researchers oppose an additional link. Fixing the number of groups selects one unknown. It does not explain the four groups obtained by making packets of three."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/QuotativeDivision"
+arguments_for = ["Counting how many groups of three fit into twelve gives four groups. This helps a learner interpret a quotient as a count of groups."]
+arguments_against = ["Both critiques oppose this addition. Fixing each group size selects the other unknown within the same equal split. It does not explain the size of one of three shares."]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["A learner counts the four groups of three made from twelve counters to obtain the quotient. Losing the direct Iteration link might appear to leave counting uncovered."]
+arguments_against = ["Counting the twelve items alone cannot tell the learner whether to count groups or objects within a share. The count acquires that meaning through the factor roles."]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Zero"
+arguments_for = ["The divisor must be nonzero. A learner can contrast $0\\div3=0$ with $3\\div0$, where no factor can give the required product."]
+arguments_against = ["Both oppose an additional link. The restriction sets a boundary on inversion. A positive quotient such as $12\\div3$ does not itself develop the additive identity or the place of zero among signed values."]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep inverts. Switching from an unknown product to an unknown factor explains the full numerical operation. No alternate path reaches Multiplication. One correction to the critique is that Addition still remains reachable via integrates Subtraction then inverts Addition. That route concerns a missing addend and cannot supply the product reversal (ONT-R1, ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "approve"
+decision = "approve"
+rationale = "Replace translates with expands. Division starts from a whole and one constraint, then constructs a complete split. The path through inverts Multiplication uses a grouping to relate factors and total. Its second step is translates DivisionOfCollections in the snapshot and expands DivisionOfCollections provisionally. Reversing the product relation in either case leaves out how to assign each object once and interpret what the quotient counts (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Retire translates as part of the change to expands. Constructing the split explains the two unknowns in ways a picture of a known answer alone cannot. Keep one predicate for this pair (ONT-R1, ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Subtraction"
+recommendation = "approve"
+decision = "reject"
+rationale = "Replace expands with integrates. Inversion and equal splitting explain the quotient. Subtraction contributes a reusable check on how much is left after removing one group or several at once. No alternative reaches Subtraction. The link from Subtraction to Addition cannot be traversed backwards to supply the missing step (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, Paper 4, pp. 8 and 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf#page=8" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Subtraction"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reject retention in favor of integrates. Equal units explain what is being measured. Subtraction tells the learner how much remains during a particular method. The analogy with Multiplication expands Addition has limits. Nunes and Bryant classify both repeated calculations as procedural (ONT-R1, ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, Paper 4, pp. 8 and 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf#page=8" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the direct integration. Division inverts Multiplication, which integrates Iteration in the snapshot and provisionally expands Iteration. Both routes cover recovering the repeat count. No separate role remains for generic repetition once Subtraction tracks what remains. Reopen if either step disappears (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline a direct expansion. The provisional route inverts Multiplication then expands Iteration already accounts for the change from known to unknown copy count. With the synchronized integrates second step, the same example is a use of the method and gives no additional conceptual step. Neither path entails a new predicate (ONT-R3–R4, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Grade 6, 6.NS.1, interpreting quotients of fractions through multiplication (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/6/NS/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PartitiveDivision"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. DivisionOfCollections already explicitly allows either factor to be found. PartitiveDivision supplies a particular choice of input. There is no progression path to it and specialization cannot supply one. No independent learner step beyond that choice was identified (ONT-R3–R4, ONT-R9, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/QuotativeDivision"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. The general equal split and the missing-factor relation already explain this interpretation. There is no directed path to QuotativeDivision. The case for exclusion rests on meaning, with no inheritance through specialization (ONT-R3–R4, ONT-R9, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.2 — Two meanings of a quotient", url = "https://www2.cde.ca.gov/cacs/id/web/332" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the shortcut. Division inverts Multiplication, which expands Addition, which expands Numeration. This route survives all proposed changes. The path through Iteration also retains its expansion to Numeration (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Zero"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. Multiplication by zero cannot identify a unique missing factor. The inversion explains that restriction without a further progression to Zero. No alternate path was found and the absence of one is insufficient (ONT-R3, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]

@@ -1,0 +1,265 @@
+schema_version = 4
+source = "http://edugraph.io/edu/Multiplication"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Addition"
+arguments_for = ["Both researchers retain this link. A learner moves from composing numerical amounts to treating each equal contribution as one unit. Both $5+4+3$ and $4+4+4$ total twelve. Only the latter records three equal fours. Splitting each four into two pairs also explains why $3\\times(2+2)=3\\times2+3\\times2$."]
+arguments_against = ["Claude cites Nunes and Bryant’s procedural account. In Park and Nunes, instruction through correspondence outperformed repeated addition on multiplicative reasoning. The study was small and brief. Neither distributivity alone nor success with sums establishes how children first develop multiplication."]
+references = [
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+  { title = "Park and Nunes (2001), The Development of the Concept of Multiplication, abstract", url = "https://www.sciencedirect.com/science/article/abs/pii/S0885201401000582" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Gemini defends the exact repeat count. From zero, take one more group of four each time. A learner who tracks identical actions can now regard each action as creating a unit of four and predict that a fourth copy changes twelve to sixteen. The same reasoning makes three copies of $2/5$ into six fifths. Olive describes coordinating counts at two levels. In $3\\times4$ the number of copies is given. Grouping twelve in fours discovers the count. Recalling the related quotient can skip the count entirely."]
+arguments_against = ["Claude points out that three prepared bags or a rectangular array already have a product. Starting at four takes only two further additions to reach twelve. The factor cannot simply count calculator steps. Counting on and back explicitly require steps. Claude withdrew fractions as a decisive objection in critique, since any developmental model can have limits."]
+references = [
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+  { title = "Grade 4, 4.NF.4, multiples of a fraction (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/4/NF/" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["Claude would retain this strategy given Addition and DivisionOfCollections as foundations. Starting at zero and adding $0.4$ three times computes $3\\times0.4$. A given factor specifies the stopping count. A known fact can bypass the procedure, and a fractional multiplier need not give a whole number of steps."]
+arguments_against = ["Gemini argues that restricting the link to calculation loses how a learner constructs a product from a fixed number of identical units. A source can build on a simpler concept even when some examples bypass it. The reviewed counting strategies illustrate that possibility, though their definitions differ."]
+references = [
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+  { title = "Grade 5, 5.NF.5, multiplication as scaling (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/5/NF/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+arguments_for = ["Claude and the chair initially favored expansion. In a complete split into three equal rows, seeing four objects in one row suffices to infer twelve even if two rows are covered. An unequal split would not suffice. The definition states the product relation explicitly. Earlier Sum and Difference decisions also treated collection actions as explaining numerical concepts. Two sources can each expand the same target if each contributes a distinct development."]
+arguments_against = ["Gemini maintained opposition. Claude reversed after comparing the covered rows with three separately filled bags that hold four each. The same inference uses a group count and a common size in both cases. In Division the learner actually constructs groups from a given whole to find a missing factor. The research distinguishes one-to-many correspondence from sharing. It does not show that learning to split a whole specifically develops the product."]
+references = [
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+]
+
+[[claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+arguments_for = ["Gemini consistently supported retention. Claude originally preferred expansion with translation as a fallback and now supports translation. With Addition explaining how quantities combine and Iteration how a unit can be copied, a learner can show $3\\times4=12$ by dividing a single set of twelve tiles into three rows of four. The rows display both factors and the total. Rows of three, four and five give twelve without showing this product."]
+arguments_against = ["The earlier objection was that translation might conceal a missing conceptual basis. One visible row can determine a hidden whole, and ordinary joining via Addition expands Sum expands UnionOfCollections lacks uniform size. The model also requires at least two groups of whole objects. Claude now considers the Addition basis sufficient here. Gemini relies more on the reviewed Iteration expansion. The graph still has no separate general account of equal groups however formed."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+arguments_for = ["The learner must distinguish counting three groups from counting twelve objects. A direct link could appear to capture this difference."]
+arguments_against = ["Counting alone does not say what each count represents. Both researchers identify Addition and Iteration as nearer concepts. A child can count twelve individual counters without recognizing three equal groups."]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/ProportionalScaling"
+arguments_for = ["The definition’s comment explicitly raises fractional scaling. A learner predicting that $\\tfrac12\\times 8$ makes a quantity smaller has moved beyond whole copies."]
+arguments_against = ["Both researchers see applying a scale factor to a reference quantity as using multiplication. Resizing all quantities in a recipe preserves a relation across quantities that finding a single product need not address."]
+references = [
+  { title = "Grade 5, 5.NF.5, multiplication as scaling (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/5/NF/" },
+]
+
+[[claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/AreaCalculation"
+arguments_for = ["A learner can read a three-by-four rectangle as twelve unit squares. This can make both factor roles visible and help explain why swapping them gives the same product."]
+arguments_against = ["Both researchers oppose the target. AreaCalculation concerns measuring surfaces generally. Three bags of four give the same product without a surface, and measuring an arbitrary surface need not present equal rows."]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/IteratedOperation"
+arguments_for = ["Evaluating repeated additions of four could suggest a direct step from arithmetic repetition to a product."]
+arguments_against = ["The recorded target describes repeated evaluation on one operand value. Doubling a running value repeatedly is also an iterated calculation, with changing contributions. It does not by itself identify two factors as a number of equal units and their size."]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Addition"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the expansion. Composing contributions still explains why breaking each group into parts preserves the total, even when the learner uses a known fact. The new step coordinates the size and number of those contributions. Addition is the immediate numerical concept, with Sum one step further away. No alternate path reaches Addition (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+  { title = "Park and Nunes (2001), The Development of the Concept of Multiplication, abstract", url = "https://www.sciencedirect.com/science/article/abs/pii/S0885201401000582" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "approve"
+decision = "approve"
+rationale = "Replace integrates with expands, with moderate confidence. The step is from repeating one fixed rule to understanding how the number of copies controls the total. The prediction still works before anyone calculates. Numeration counts items and IteratedOperation describes an evaluation. Neither supplies this step or an alternate path. The whole-number case suffices for this development (ONT-R1, ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+  { title = "Grade 4, 4.NF.4, multiples of a fraction (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/4/NF/" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rationale = "Reject retention as part of the change to expands. Tracking the copies explains what changes when the multiplier changes, in addition to supplying a calculation. The conceptual use takes precedence. Keep a single link for the pair and preserve the target (ONT-R1, ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+  { title = "Grade 5, 5.NF.5, multiplication as scaling (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/5/NF/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "approve"
+decision = "approve"
+rationale = "Replace translates with expands, with moderate confidence. The learner turns the constraints of an actual equal split into sufficient numerical data for an unknown total. This uses the recorded relation without broadening the act of splitting or reversing it. The learner can predict a total without physically joining the groups. Addition expands Sum expands UnionOfCollections reaches joining, which lacks uniform size. No alternate path supplies this target (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "reject"
+decision = "reject"
+rationale = "Reject retention only in favor of the replacement expansion. Modeling the result is legitimate, but the same relation also lets the learner infer it. ONT-R6 gives that development priority. Keep one predicate for this pair and avoid losing the collection link (ONT-R1, ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Numeration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the direct link. Multiplication expands Addition expands Numeration already covers numerical composition. Under the proposal, Multiplication expands Iteration expands Numeration also accounts for counting applications. The first path survives either resolution of the dispute (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/ProportionalScaling"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. Scaling is a genuine meaning of multiplication, but the proposed target describes applying a ratio or factor. The recorded direction lacks a distinct learner step from that application to the general operation. No direct or intermediate path was found. Fractional scaling remains a limit of the early models (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 5, 5.NF.5, multiplication as scaling (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/5/NF/" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/AreaCalculation"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline this representation link. The equal rows are explained by the collection structure. The broader measurement activity adds no separate immediate representation at this pair. There is no covering path to AreaCalculation, so the reason is the mismatch in scope (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/IteratedOperation"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the additional link. Iteration captures the fixed rule and number of applications directly. The narrower evaluation concept adds no separate development of the two factor roles. No alternate progression path to that target is assumed (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+
+[[rounds]]
+number = 2
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reverse the earlier recommendation. Reject expands. My covered-row example established the value of equal groups but did not isolate a contribution from splitting. The evidence supports a change of representation. Claude stresses the definition and Gemini also flags the competing route Division inverts Multiplication then expands DivisionOfCollections. That overlap merits scrutiny, but the missing independent learner step decides this claim. Division can justify its own expansion separately (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+  { title = "Nunes and Bryant, Understanding Relations and Their Graphical Representation, pp. 8, 15–16, 21, 32", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P4.pdf" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep translates as the only predicate for this pair. The two reviewed expansions support the product. A completed split lets learners interpret the factors in a concrete whole. Excluding this link leaves no other route from Multiplication to the target. Division inverts Multiplication then translates DivisionOfCollections supplies that perspective, while Division’s direct expansion explains constructing the split to obtain the quotient. Both endpoints are eligible. No combined progression cycle arises (ONT-R1, ONT-R3, ONT-R6–R8, ONT-R10)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "Nunes and Bryant, Understanding Extensive Quantities and Whole Numbers, Paper 2, p. 5", url = "https://www.nuffieldfoundation.org/wp-content/uploads/2019/12/P2.pdf#page=5" },
+  { title = "A Focus on Multiplication and Division, 2nd ed., chapter 1, pp. 3–4, composite units and changes in a factor", url = "https://api.pageplace.de/preview/DT0400.9781000886122_A46040851/preview-9781000886122_A46040851.pdf#page=18" },
+  { title = "Olive (2001), Children’s Number Sequences, pp. 5–8", url = "https://openjournals.libs.uga.edu/tme/article/download/1824/1732/2815#page=1" },
+]

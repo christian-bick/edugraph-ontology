@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "batch": "66b2d2e3-26f1-4750-9720-fa471bf2b19d",
+  "sequence": 3,
+  "tag": "v0.42.0",
+  "revision": "c7b61d4b5425c4033411dc0096823c3ca94ceee9",
+  "parent": "9045a592406ae71b0eeb83d95c133eb71949cca2",
+  "graph": "bcf789e1e203cc7154cc6530bf8d3cfcb8fbc4ce536c5b1fe29f3aca619903f1",
+  "attempts": [],
+  "entities": [
+    {
+      "source": "http://edugraph.io/edu/DivisionOfCollections",
+      "before": 0,
+      "through": 1,
+      "sha256": "75db10d4de44795ab10d38f75b04f8cd005b253ccac5ce38a19e540186a2dc8e",
+      "roundsHash": "7351e21dae1c419209cf092a942ec4a4f5b7113bb7d4830741d89909c73a1c20"
+    },
+    {
+      "source": "http://edugraph.io/edu/Multiplication",
+      "before": 0,
+      "through": 2,
+      "sha256": "4a5c8b2292aad4f7f5b7cb6d9cc45e3a4a0c048c302c1ed4ab63bfe7b3889456",
+      "roundsHash": "34ada3a1a4afec7149df96b4d7f5940c04ea4ac25ea3f530db394dc18dbf22f6"
+    },
+    {
+      "source": "http://edugraph.io/edu/Division",
+      "before": 0,
+      "through": 1,
+      "sha256": "e03a1b4747789bdedd3142c6abf3fd09a34bb759b75fa689637f86a4d31c243a",
+      "roundsHash": "3187ec7c109869494e745f0a01d5fc40c846c97e01f6875a9049b876fa5dfbc9"
+    },
+    {
+      "source": "http://edugraph.io/edu/DivisionKnownFactDerivation",
+      "before": 0,
+      "through": 1,
+      "sha256": "2247fa16a61c47629e348450268f61f9e61c7e43e97c71f26b7acdb0a020ff09",
+      "roundsHash": "f74cb6d105e167bd84ac00b198faaf6552543e84b2ac8110fb95a63b24a098b5"
+    }
+  ]
+}

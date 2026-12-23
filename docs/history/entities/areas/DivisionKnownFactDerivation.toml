@@ -1,0 +1,265 @@
+schema_version = 4
+source = "http://edugraph.io/edu/DivisionKnownFactDerivation"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+arguments_for = ["The learner goes from understanding a quotient to choosing a fact that determines it. Knowing $7\\times8=56$ gives $56\\div7=8$. Starting with $49\\div7=7$, one extra group of seven gives the same answer. Counting out groups from scratch also works but supplies no known-fact derivation. Scaling both inputs by two also takes $12\\div3=4$ to $24\\div6=4$."]
+arguments_against = ["Before the changes, a second route expands FactorsAndMultiples then expands Division. This makes the direct link look redundant. Treating every procedure as an expansion would also be too broad."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+  { title = "NCETM, Equivalence, changing dividend and divisor together", url = "https://www.ncetm.org.uk/media/eikhvgl5/ncetm_spine2_segment18_y5.pdf#page=12" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["The definition names known products explicitly. Using $7\\times8=56$ to identify the missing factor in $7\\times\\square=56$ appears to develop multiplication directly."]
+arguments_against = ["Both researchers distinguish retrieving a fact from learning the operation. The path expands Division then inverts Multiplication already explains why the known factor and total determine the other factor. An adjusted division fact can also be the starting point."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["A remembered product can save the work of counting groups. For example, recall $8\\times5=40$ to find $40\\div5$."]
+arguments_against = ["The useful step is recognizing the missing factor, precisely the meaning of Division inverts Multiplication. Retrieval itself concerns performance. A known division fact can also yield a quotient directly."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+]
+
+[[claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["Reading $7\\times8=56$ backwards to obtain $56\\div7=8$ is an inverse use of a known fact."]
+arguments_against = ["Division already supplies that reversal. Going from $48\\div4=12$ to $48\\div8=6$ by doubling the divisor and halving the quotient relates two division facts without reversing another operation."]
+references = [
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["The divisor and quotient in an exact positive integer example form a factor pair of the dividend. Recognizing that 49 and 56 are consecutive multiples of seven offers a real connection. The target covers individual factor relationships as well as exhaustive searches."]
+arguments_against = ["Knowing one product or adding one group to a known quotient already determines the result. Comparing all factor pairs is a different task. Gemini stressed the duplicate route to Division. Claude pointed out that overlap alone cannot decide which edge to discard. The different curriculum grades provide context only."]
+references = [
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["Knowing which numbers are multiples of seven could help a learner choose $49\\div7$ as a starting point for $56\\div7$. Both researchers acknowledge this possibility."]
+arguments_against = ["The choice is useful because the learner knows the earlier quotient and can add one group. Knowing only that 56 is divisible by seven leaves the group count unknown. A learner could equally start with the product or scale a familiar quotient."]
+references = [
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+  { title = "NCETM, Equivalence, changing dividend and divisor together", url = "https://www.ncetm.org.uk/media/eikhvgl5/ncetm_spine2_segment18_y5.pdf#page=12" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/MultiplicationKnownFactDerivation"
+arguments_for = ["Both strategies use familiar facts to derive unfamiliar answers. A learner might work out $7\\times8$ from $7\\times7$ before using the product to divide."]
+arguments_against = ["When $7\\times8=56$ is already known, no new product is needed. Deriving $56\\div7$ from $49\\div7$ and one extra group of seven can stay within division throughout."]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["A sequence of multiples can lead to a familiar fact. Three additions of four from zero give twelve. Counting fours up to twelve discovers the count of three."]
+arguments_against = ["The learner using $3\\times4=12$ to infer $12\\div4=3$ can skip both processes. Selecting a known relation supplies the distinctive step."]
+references = [
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["A learner could start with a known quotient and count up several equal groups to reach a larger dividend."]
+arguments_against = ["Counting steps does not explain why a particular known fact establishes a new quotient. Applying one adjustment or recalling an inverse fact need not involve repetition."]
+references = [
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+arguments_for = ["A seven-by-eight collection can illustrate why one product supplies two quotient facts. A learner can identify the size of one group or the number of groups."]
+arguments_against = ["The equal split explains the underlying division. The further step is working from an already known relation. For example $7\\times(-8)=-56$ can also yield $(-56)\\div7=-8$ without any physical split."]
+references = [
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "GPT-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the direct expansion. The learner uses a known relationship to justify a new quotient. The detour concerns recognizing integer factors. Once that unsupported link is removed, no alternative reaches Division. Division is the operation being developed and the strategy introduces no further reversal (ONT-R3, ONT-R6–R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+  { title = "NCETM, Equivalence, changing dividend and divisor together", url = "https://www.ncetm.org.uk/media/eikhvgl5/ncetm_spine2_segment18_y5.pdf#page=12" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the direct expansion. The path through Division preserves the specific reversal, just as in the reviewed SubtractionThinkAddition case. Both paths through FactorsAndMultiples disappear with its removal, but the route through Division survives. Reassess if either step changes (ONT-D2, ONT-R1, ONT-R4, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the substitution. With expansion to Division established, the proposed integration offers no distinct strategy beyond the existing reversal. The competing path was assessed for meaning as well as reachability (ONT-D2, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+]
+
+[[rounds.claims]]
+predicate = "inverts"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the substitution. Keep inverts on Division to Multiplication. Selecting and adjusting a useful fact adds a way of reasoning about the quotient, with no second operation to invert (ONT-R1, ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove with moderate confidence. The known fact and the change in group count do the explanatory work. No additional step from studying integer divisibility to using that fact was shown. There is no alternate route to FactorsAndMultiples, so losing access to this target is deliberate. The decision rests on meaning (ONT-R3, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline with moderate confidence. Division accounts for the conceptual basis. The suggested aid does not establish a separate reusable method. The proposed route through integrates FactorsAndMultiples followed by expands Division would revisit the same operation without explaining an extra step (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+  { title = "NCETM, Equivalence, changing dividend and divisor together", url = "https://www.ncetm.org.uk/media/eikhvgl5/ncetm_spine2_segment18_y5.pdf#page=12" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/MultiplicationKnownFactDerivation"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. The nearest parallel strategy produces a new product. This one produces a quotient. Neither the parallel nor the absence of a path establishes a further development from one method to the other (ONT-R3, ONT-R6, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Grade 3 Operations and Algebraic Thinking, 3.OA.1–2 and 6–7 (standards mirror)", url = "https://www.thecorestandards.org/Math/Content/3/OA/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline this expansion. The provisional path expands Division, inverts Multiplication, expands Iteration already accounts for the underlying copy count. With the synchronized integrates last step, repetition remains an optional calculation. Neither version establishes a new direct concept (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the strategy link. The extra action is ordinary grouping or skip counting, already available through Division. No distinct repeat-count role specific to known facts is established (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisionOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the additional link. The path expands Division then provisionally expands DivisionOfCollections covers the split. The synchronized second link translates that model. A separate direct development from splitting to fact selection has not been shown in either case (ONT-R3, ONT-R6–R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Structures of division, teaching points 2–4, skip counting and known facts", url = "https://www.ncetm.org.uk/classroom-resources/primm-206-structures-quotitive-and-partitive-division/" },
+  { title = "NCETM, Making connections, section 1, corresponding factors and quotient", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=8" },
+]
