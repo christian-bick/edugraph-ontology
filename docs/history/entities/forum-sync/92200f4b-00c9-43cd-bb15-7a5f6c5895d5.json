@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "batch": "92200f4b-00c9-43cd-bb15-7a5f6c5895d5",
+  "sequence": 4,
+  "tag": "v0.42.0",
+  "revision": "c7b61d4b5425c4033411dc0096823c3ca94ceee9",
+  "parent": "b2823402dd62396e3e408d25da197694a06f28de",
+  "graph": "dcf9cad36790eef3a03d05f739a8fc57409fdccc7cd0f1b4cb0ecc9ef9ce3434",
+  "attempts": [],
+  "entities": [
+    {
+      "source": "http://edugraph.io/edu/FactorsAndMultiples",
+      "before": 0,
+      "through": 1,
+      "sha256": "0f2e8c6e569f7ed7e62df058b8a69ee7273111bc945c21d32640e5566bafec4d",
+      "roundsHash": "70793fd6e00ea7114c713cd032eca3d01742db10dda0056da7fcd84d04ca57a0"
+    },
+    {
+      "source": "http://edugraph.io/edu/MultiplicationKnownFactDerivation",
+      "before": 0,
+      "through": 1,
+      "sha256": "c0c2a1b12c60fee7c7489e4ca8d26de5736be2eb5cb630abaa5f71c120827ef5",
+      "roundsHash": "78a771becb21304ac0ba38afe5b0e79e54d6959678ba0c6f412558bbb4065adc"
+    },
+    {
+      "source": "http://edugraph.io/edu/DivisionDividendPartitioning",
+      "before": 0,
+      "through": 1,
+      "sha256": "fda0c16474b2c592b1955b98a9d14f14bddb2f817ae2ca624ecf78c9a8624ae8",
+      "roundsHash": "3af6d4c897ad1d653178a007e85db7dc2ac3f9ad17516de5bedc9ed90399e300"
+    },
+    {
+      "source": "http://edugraph.io/edu/DivisionPartialQuotients",
+      "before": 0,
+      "through": 1,
+      "sha256": "99632b9c7b0cbcdcd486240a34194beb5ff550ff822001de2e3d460241746e7a",
+      "roundsHash": "230b619be738988e108bfc7b7feed55891fbd1cbe33357aab1251863b3830398"
+    }
+  ]
+}

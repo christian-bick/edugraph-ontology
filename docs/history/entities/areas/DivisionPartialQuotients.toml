@@ -1,0 +1,351 @@
+schema_version = 4
+source = "http://edugraph.io/edu/DivisionPartialQuotients"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+arguments_for = ["Both support retention. A learner builds the missing factor in $6q=96$ from counts of removed groups. After removing ten sixes, $96\\div6=10+(96-60)\\div6$. Recalling $6\\times16=96$ answers the same question without constructing partial quotients."]
+arguments_against = ["Excluding this link leaves expands FactorsAndMultiples then expands Division in the snapshot. After substitution the path starts with integrates FactorsAndMultiples. Testing how many sixes make 60 still uses division."]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Subtraction"
+arguments_for = ["Both support retention. The learner turns each difference into the next amount to divide. In $98\\div6$, removing 60 leaves 38 and removing 36 leaves 2. The difference first guides the next choice and then explains stopping. Gemini adopted Claude’s recurrence to make this step explicit."]
+arguments_against = ["Subtraction can look like bookkeeping because group counts give the quotient. A learner can also build up from zero or plan a complete split without maintaining a running balance. The synchronized review declined a general Division link to Subtraction."]
+references = [
+  { title = "Anghileri, Beishuizen and van Putten (2002), From Informal Strategies to Structured Procedures, pp. 159–160, 164", url = "https://www.researchgate.net/publication/225139727_From_Informal_Strategies_to_Structured_Procedures_mind_the_gap" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Subtraction"
+arguments_for = ["Subtracting a known product is a repeatable way of recording unused quantity. One might treat $96-60=36$ simply as a calculation within division."]
+arguments_against = ["Both oppose substitution. The difference has a new role as the dividend of a smaller problem with the same divisor. Switching to upward accumulation would change the defined process of successive removal."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["Only whole groups can contribute integer partial quotients. The learner coordinates the factor, its multiple and the changing upper bound. Removing 50 from 96 is possible arithmetically but cannot record an integer number of sixes."]
+arguments_against = ["Both oppose retention. With $98\\div6$, 60 and 36 work even though 98 is not divisible by 6. The learner uses an existing relation to select amounts. Changing the size of the removals changes efficiency while preserving the reasoning."]
+references = [
+  { title = "Anghileri, Beishuizen and van Putten (2002), From Informal Strategies to Structured Procedures, pp. 159–160, 164", url = "https://www.researchgate.net/publication/225139727_From_Informal_Strategies_to_Structured_Procedures_mind_the_gap" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["Both support this replacement. Recalling $10\\times6=60$ supplies a fact. Recognizing 60 as a multiple establishes eligibility. Choosing it when 96 remains, then choosing 36 when 60 no longer fits, uses the current balance to select efficient groups. Smaller choices like 30 also work."]
+arguments_against = ["The definition explicitly names convenient multiples, suggesting a foundation. Conversely one could repeatedly remove six with little search. Claude refined that comparison in critique. Removing single groups shows the arithmetic but gives limited evidence of the selection skill."]
+references = [
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+  { title = "Anghileri, Beishuizen and van Putten (2002), From Informal Strategies to Structured Procedures, pp. 159–160, 164", url = "https://www.researchgate.net/publication/225139727_From_Informal_Strategies_to_Structured_Procedures_mind_the_gap" },
+  { title = "Van Putten, van den Brom-Snijders and Beishuizen (2005), Progressive Mathematization of Long Division Strategies in Dutch Primary Schools, abstract", url = "https://doi.org/10.2307/30034920" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["Learners often choose a count first and calculate $10\\times6=60$ before subtracting. Recovering a missing factor alone does not capture that forward calculation."]
+arguments_against = ["Gemini identified two complementary paths. Claude raised confidence in removal after accepting the second. Expands Division then inverts Multiplication recovers the group count. Integrates FactorsAndMultiples then expands Multiplication generates candidate products. The longer route through FactorsAndMultiples then Division tests exactness and uses the same inversion."]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["Trial multiplication can identify useful removals. For example $7\\times6=42$ overshoots a balance of 38, while $6\\times6=36$ fits."]
+arguments_against = ["Both oppose a substitute. Testing forward products is already the strategy of generating candidate multiples. Reading 36 as six groups also uses the inversion on Division."]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DistributiveLaw"
+arguments_for = ["The identity $6(10+6)=6\\times10+6\\times6$ explains why two removals can be combined. At each step transferring groups from the balance to the count preserves the original total. This is the strongest candidate for an extra foundation."]
+arguments_against = ["Both oppose addition, with Claude marking this a close call. A learner can count ten groups, then six more, without first treating 96 as a sum to divide. The advance partition method starts with just that sum. The same finished arithmetic can reflect either process."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "K–5 Number and Operations in Base Ten progression, p. 16, decomposing a dividend and the distributive property", url = "https://achievethecore.org/content/upload/ccss_progression_nbp_k5_2015_03_16.pdf#page=16" },
+  { title = "NCETM, Division by two-digit divisors, 2.24, p. 12, partitioning 434 into multiples of 31", url = "https://www.ncetm.org.uk/media/grsozl2r/ncetm_spine2_segment24_y6.pdf#page=12" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/DistributiveLaw"
+arguments_for = ["Claude notes that a learner can regroup the removed products to check the count. For $98\\div6$, verify $60+36+2=6(10+6)+2$ even though 2 remains."]
+arguments_against = ["Both oppose this link. Combining the numbers of equal groups already produces the running quotient. The rewrite checks completed work and does not by itself select the next amount, update the balance or give a separate route to the count."]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "K–5 Number and Operations in Base Ten progression, p. 16, decomposing a dividend and the distributive property", url = "https://achievethecore.org/content/upload/ccss_progression_nbp_k5_2015_03_16.pdf#page=16" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PlaceValue"
+arguments_for = ["A learner can use hundreds and tens to anticipate how many groups will fit. For $135\\div5$, start with 100 and record 20 groups."]
+arguments_against = ["Both oppose this foundation. $96\\div6$ can use two removals of 48, each worth eight groups, without partitioning by digit position. The method is flexible about the size and order of removals."]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "California Department of Education, 4.NBT.6, strategies for whole-number quotients and remainders", url = "https://www2.cde.ca.gov/cacs/id/web/375" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/PlaceValue"
+arguments_for = ["The Pennsylvania lesson explicitly uses the hundreds place in 135 to estimate 20 groups of 5. This is stronger evidence than the mere appearance of 10 or 100."]
+arguments_against = ["Both oppose addition. Using a leading place suggests a first estimate. What makes it usable is that $20\\times5=100$ fits. Learners can choose another accessible multiple without aligning columns."]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["A learner repeatedly chooses a fitting multiple, subtracts it and records the count. The same overall rule can repeat even as the multiple changes."]
+arguments_against = ["Both oppose a direct link. The total number of steps need not be known in advance. The balance determines when to stop. Division inverts Multiplication, which expands Iteration, already accounting for counts of equal copies."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+arguments_for = ["If 30 is easy, a learner can repeat a removal of 30 twice before removing 36. This can simplify the mental work."]
+arguments_against = ["Both oppose this link. A second use of the same multiple follows from selecting it again when it fits. The same path through Multiplication covers repeated copies."]
+references = [
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "gpt-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the expansion. Selecting a multiple and testing its exact quotient serve one removal. The direct step develops the whole quotient as a running count. Claude correctly notes that changing the predicate leaves the mixed path. Its meaning resolves the overlap. There is no new inversion (ONT-R1, ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Subtraction"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep expands for this particular method. The remaining amount determines what can happen next. A preplanned split needs no such update. The reviewed general Division decision stands. No path reaches Subtraction with this edge excluded, and its inversion of Addition cannot be traversed backward (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Anghileri, Beishuizen and van Putten (2002), From Informal Strategies to Structured Procedures, pp. 159–160, 164", url = "https://www.researchgate.net/publication/225139727_From_Informal_Strategies_to_Structured_Procedures_mind_the_gap" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Subtraction"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the substitution. Understanding the changing balance explains both the next step and termination. This conceptual role takes precedence over arithmetic use (ONT-R1, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove expands as part of the change to integrates. The method develops quotient construction and subtraction of groups. It uses divisibility as a selection criterion. The two paths to Division invite review but cannot decide the predicate on their own (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Anghileri, Beishuizen and van Putten (2002), From Informal Strategies to Structured Procedures, pp. 159–160, 164", url = "https://www.researchgate.net/publication/225139727_From_Informal_Strategies_to_Structured_Procedures_mind_the_gap" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "approve"
+decision = "approve"
+rationale = "Add integrates with Division and Subtraction providing the reviewed conceptual basis here. Selecting an easy positive multiple within the balance is a distinct, reusable strategy. It need not be the largest possible. No other path reaches FactorsAndMultiples. The route through it to Division covers exactness of a candidate only (ONT-R1, ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+  { title = "Anghileri, Beishuizen and van Putten (2002), From Informal Strategies to Structured Procedures, pp. 159–160, 164", url = "https://www.researchgate.net/publication/225139727_From_Informal_Strategies_to_Structured_Procedures_mind_the_gap" },
+  { title = "Van Putten, van den Brom-Snijders and Beishuizen (2005), Progressive Mathematization of Long Division Strategies in Dutch Primary Schools, abstract", url = "https://doi.org/10.2307/30034920" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the direct expansion. The two surviving routes cover the forward and inverse roles after both changes. DivisionStandardAlgorithm still reaches Multiplication through this source. Revisit if either covering role is later lost (ONT-R3, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reject the extra strategy link. The retained routes account separately for generating and interpreting the product. No further use specific to partial quotients was shown (ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DistributiveLaw"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline with moderate confidence. The identity proves conservation, but the count of disjoint groups and the changing balance already explain the learner’s next step and total. No further development of the law was demonstrated in this direction. No alternative path reaches it. DivisionDividendPartitioning offers the closest comparison without supplying a necessary step (ONT-R3, ONT-R6, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "K–5 Number and Operations in Base Ten progression, p. 16, decomposing a dividend and the distributive property", url = "https://achievethecore.org/content/upload/ccss_progression_nbp_k5_2015_03_16.pdf#page=16" },
+  { title = "NCETM, Division by two-digit divisors, 2.24, p. 12, partitioning 434 into multiples of 31", url = "https://www.ncetm.org.uk/media/grsozl2r/ncetm_spine2_segment24_y6.pdf#page=12" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/DistributiveLaw"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the strategy link. Division and Subtraction account for the method. The available examples support a mathematical explanation and a possible check. They give insufficient grounds for a separate, immediate application strategy (ONT-R3, ONT-R6, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "K–5 Number and Operations in Base Ten progression, p. 16, decomposing a dividend and the distributive property", url = "https://achievethecore.org/content/upload/ccss_progression_nbp_k5_2015_03_16.pdf#page=16" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PlaceValue"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline expansion. Place alignment and exchanges belong to the standard algorithm, which expands IntegerRegrouping then reaches PlaceValue. That path cannot be read backward from this strategy. No direct development of digit value was established (ONT-R3, ONT-R4, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "California Department of Education, 4.NBT.6, strategies for whole-number quotients and remainders", url = "https://www2.cde.ca.gov/cacs/id/web/375" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/PlaceValue"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline with moderate confidence. Place value can guide estimation, but the demonstrated use suggests a candidate within the existing multiples strategy. It does not show a further step beyond choosing a convenient amount. No alternative path reaches PlaceValue here (ONT-R3, ONT-R6, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Pennsylvania Department of Education, Partial Quotients, estimating groups in 135 divided by 5", url = "https://www.pdesas.org/ContentWeb/Content/Content/26550/Lesson" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline expansion. Repeating a fixed rule a specified number of times differs from updating a balance until no group fits. The existing route covers the copy count. Unequal removals alone do not decide this (ONT-R3, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Iteration"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the strategy. Once selection and the update are accounted for, repeating a particular removal supplies no independent technique here (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Illustrative Mathematics, Grade 5, Unit 4, Lesson 13, p. 2, comparing choices of multiples", url = "https://cms-assets.illustrativemathematics.org/tcs9heq3pjdmysuttakg74mddxgl#page=2" },
+  { title = "Cambridge Mathematics, Espresso 42, downward and upward approaches to 222 divided by 3", url = "https://www.cambridgemaths.org/Images/espresso_42_division_and_multiplication.pdf" },
+]

@@ -1,0 +1,300 @@
+schema_version = 4
+source = "http://edugraph.io/edu/MultiplicationKnownFactDerivation"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["Both researchers support keeping this link. A learner who knows $6\\times7=42$ can justify $8\\times7=42+14=56$ by accounting for two more groups. Simply recalling 56 or counting from zero lacks that step. This extends product reasoning without reversing the operation."]
+arguments_against = ["With the direct link excluded, the pinned graph reaches Multiplication via expands FactorsAndMultiples then expands Multiplication, or via expands FactorsAndMultiples then expands Division then inverts Multiplication. The first path classifies integer products. The second solves for a missing factor. The proposed law links also supply routes back to Multiplication."]
+references = [
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["The source includes number relationships. Knowing $8=2\\times4$ lets a learner connect $4\\times7$ with $8\\times7$, and 49 and 56 are consecutive multiples of 7. A single recognized pair can matter even without a search for every factor."]
+arguments_against = ["Both researchers oppose retention. The known value $7\\times7=49$ anchors the next group. Knowing only that 49 and 56 are multiples does not locate them in the table. Doubling a group count uses a familiar product and a change of scale. A swap can derive another fact without considering divisibility at all."]
+references = [
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+arguments_for = ["A learner might seek a useful factor of 8 to exploit the familiar $4\\times7=28$, or look for a nearby multiple of 7."]
+arguments_against = ["Both researchers oppose substitution. Retrieving $2\\times4=8$ gives the split, but the useful move is regrouping or adding equal contributions. Generating multiples from scratch need not use any known fact."]
+references = [
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/DistributiveLaw"
+arguments_for = ["Claude originally proposed this link. Gemini moved from opposition to support. The law maps each part of a split to its own product. Knowing $8\\times5=40$ and $8\\times2=16$ gives $8\\times(5+2)=40+16$, avoiding the error $40+2$. NCETM explicitly uses partitioning to derive new facts. The same relation can recover a missing contribution from a larger known product."]
+arguments_against = ["Claude withdrew support. Multiplication expands Iteration and Addition, so a learner can add groups without stating a general law. Knowledge of specific numbers influences which split is helpful. The law validates every split and cannot choose one. Gemini originally objected to singling it out among other properties. MultiplicationPartialProducts is a close alternative for decomposition."]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DistributiveLaw"
+arguments_for = ["Seeing why two extra groups of 7 contribute 14 can generalize to combining any known products with a common factor. The law applies numerically before a learner knows its formal name."]
+arguments_against = ["Both oppose this as a foundation. A learner can derive $4\\times6$ from $6\\times4$ without splitting anything. Conversely the law can justify a split even if all the subproducts must still be computed."]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/CommutativeLaw"
+arguments_for = ["Given $6\\times4=24$, a learner who cannot recall $4\\times6$ can swap the factors and transfer the value. The numbers of groups and items per group switch roles. The total is preserved. California 3.OA.5 gives precisely this known-to-unknown strategy. The Minnesota guidance identifies treating the two facts as unrelated as a difficulty."]
+arguments_against = ["Both researchers oppose a link. Gemini emphasizes that swapping supplies only one partner and combines no facts. Claude initially made the same objection, then questioned its force while concluding that the properties need no separate links. Someone who already recalls both answers has no derivation to make."]
+references = [
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "Minnesota STEM Teacher Center, Mult/Div Facts, misconceptions and classroom example", url = "https://stemtc.scimathmn.org/frameworks/411a-multdiv-facts" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/CommutativeLaw"
+arguments_for = ["A learner can extend the principle that order preserves a product to obtain an unfamiliar table entry by reversing a known one."]
+arguments_against = ["Both researchers oppose expansion. Deriving $8\\times7$ from $8\\times5$ and $8\\times2$ keeps the factor order throughout. The derivation introduces no extension of the order principle itself."]
+references = [
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/AssociativeLaw"
+arguments_for = ["A learner can expose a familiar product by changing parentheses. Since $6=3\\times2$, $7\\times6=7\\times(3\\times2)=(7\\times3)\\times2=21\\times2$. Florida State explicitly distinguishes this from the additive split $21+21$. Gemini also recognizes that regrouping works with a multiplier of three."]
+arguments_against = ["Both oppose addition. Claude notes that doubling can be recovered by addition. Gemini argues regrouping is narrower than distributing over sums. An observed answer of 42 does not reveal whether the learner regrouped, added or recalled it."]
+references = [
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "Minnesota STEM Teacher Center, Mult/Div Facts, misconceptions and classroom example", url = "https://stemtc.scimathmn.org/frameworks/411a-multdiv-facts" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/AssociativeLaw"
+arguments_for = ["Recognizing that regrouping preserves a product lets a learner treat $3\\times(2\\times7)$ as six groups of seven and reuse the inner product."]
+arguments_against = ["Both oppose the link. Moving from one known product to another can instead use one additional group or a change of order. Neither develops the meaning of parentheses."]
+references = [
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Subtraction"
+arguments_for = ["Starting above the target is reusable. From $10\\times7=70$ one fewer group gives $9\\times7=70-7$. No current path reaches Subtraction."]
+arguments_against = ["Both oppose adding a link. Subtraction alone cannot explain why the adjustment is 7 when the group count changes by 1. The equal groups or the product relation $10\\times7=9\\times7+1\\times7$ identify what must change."]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/MultiplicationPartialProducts"
+arguments_for = ["In $8\\times(5+2)$ the learner can use two familiar partial products and combine them. The pinned partial-products method expands DistributiveLaw and Multiplication."]
+arguments_against = ["Both researchers decline the additional link. Partial products may all require fresh calculation. Conversely, recovering an unknown product from a known total and one known part does not decompose the target into parts. No place-value condition appears in the partial-products definition."]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "gpt-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the direct expansion. The two original routes disappear together on removal of the factor link. The remaining paths are integrates DistributiveLaw then expands Multiplication and integrates CommutativeLaw then expands Multiplication. They explain particular rewrites. Neither explains the general step from computing one product to using it as evidence for another. Excluding this edge leaves no route consisting only of conceptual expansions (ONT-D2, ONT-R1, ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Remove the expansion. No new development from classifying integers is established. Excluding this link leaves no route to FactorsAndMultiples. Loss of the route through it to Division is intentional. The reviewed quotient strategy supplies a useful comparison, and curricular order alone cannot decide the relation (ONT-R3, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/FactorsAndMultiples"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the substitution. Once Multiplication is accounted for, no distinct test of divisibility or search for multiples has been shown to transform the fact. The proposed detour would lead back to Multiplication and Division through the same classification step (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/DistributiveLaw"
+recommendation = "approve"
+decision = "approve"
+rationale = "Add the integration. Multiplication supplies the concept. Choosing useful facts and proving how to combine them are separate steps. The law supplies the second. For instance, $8\\times10=8\\times7+8\\times3$ derives $8\\times7=80-24$ using the law for a sum, with no need to split the target itself. No other path reaches DistributiveLaw. Its expansions to Addition and Multiplication explain the law’s ingredients, while the direct product link covers all derivations. The two critiques remain split despite both reporting agreement (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DistributiveLaw"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the expansion. What defines the source is using prior products. Partitioning supplies one method. A triangle back to Multiplication alone would not decide this. The role of the law supports only integrates for this pair (ONT-R1, ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/CommutativeLaw"
+recommendation = "approve"
+decision = "approve"
+rationale = "I recommend adding it despite both researchers’ opposition. The definition expressly allows one known fact. Swapping is a repeatable rule across unequal pairs, even if each pair has just one reversal. It changes which fact the learner can use. Multiplication explains the product and does not itself supply this order change. No other path reaches CommutativeLaw. Its expansions to Multiplication and Addition describe the law’s scope. The multiplication case supplies the strategy here (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "Minnesota STEM Teacher Center, Mult/Div Facts, misconceptions and classroom example", url = "https://stemtc.scimathmn.org/frameworks/411a-multdiv-facts" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/CommutativeLaw"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline expansion. The learner applies the order rule as one way of using a fact. The source develops product reasoning in general. Swapping inputs also leaves the product as the unknown, so there is no inversion (ONT-R1, ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/AssociativeLaw"
+recommendation = "approve"
+decision = "approve"
+rationale = "I recommend adding it. The learner preserves the ordered factors and changes which pair is evaluated first. That reusable move exposes a known product without introducing a sum. The two strategies can yield the same answer and still teach different moves. Multiplication supplies the basis. No other path reaches AssociativeLaw, and no progression follows from its specialization or is inherited from the other laws (ONT-R3, ONT-R4, ONT-R6, ONT-R7, ONT-R9)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+  { title = "Minnesota STEM Teacher Center, Mult/Div Facts, misconceptions and classroom example", url = "https://stemtc.scimathmn.org/frameworks/411a-multdiv-facts" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/AssociativeLaw"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline expansion. Regrouping supplies an optional transformation of the factors. The immediate conceptual development concerns reusing multiplication results. Keep only the more appropriate strategy relation for this pair (ONT-R1, ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Florida State University, Promoting Multiplication Fact Fluency Through Focus on Relationships, p. 4", url = "https://teachingisproblemsolving.org/downloads/whats-next-stories/fact-fluency/Promoting%20Multiplication%20Fact%20Fluency%20Through%20Focus%20on%20Relationships.pdf#page=4" },
+  { title = "California Department of Education, 3.OA.5, properties as multiplication strategies", url = "https://www2.cde.ca.gov/cacs/id/web/336" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Subtraction"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. Subtraction evaluates the missing contribution once the product relation is established. The laws directly change which multiplication facts can be used. This case does not establish a further method beyond the group adjustment. The synchronized rejection on Division is context only (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/MultiplicationPartialProducts"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline this intermediate link. The shared operation is the distributive rewrite. Neither method establishes a further reusable step from one to the other beyond it. With the candidate absent, there is no path through partial products replacing the direct strategy link (ONT-R3, ONT-R6, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Connecting multiplication and division, and the distributive law, teaching points 2–3", url = "https://www.ncetm.org.uk/media/qdif4n2k/ncetm_spine2_segment10_y4.pdf#page=1" },
+  { title = "Sherin and Fuson (2005), Multiplication Strategies and the Appropriation of Computational Resources, pp. 360, 374–375, 384", url = "https://karenfusonmath.net/wp-content/uploads/2023/06/19-SD-Multiplication-Strategies-JRME-2005.pdf#page=14" },
+]

@@ -1,0 +1,234 @@
+schema_version = 4
+source = "http://edugraph.io/edu/FactorsAndMultiples"
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+arguments_for = ["From $3\\times4=12$ a learner can read both factors and see that 12 is a multiple of each. Holding 3 fixed and varying the integer partner generates $\\ldots,-3,0,3,6,9,12,\\ldots$. By contrast, $0.5\\times24=12$ is a valid product but gives no integer factor pair. Claude broadened the original forward/backward distinction after Gemini pointed out that a known product already shows its factors."]
+arguments_against = ["Removing this edge loses no reachability. FactorsAndMultiples expands Division, which inverts Multiplication. For every nonzero candidate that route can test a specified product and recover its partner. Because inversion is a kind of expansion, duplicating this meaning would violate ONT-R7."]
+references = [
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+  { title = "NCETM, Factors, multiples, prime numbers and composite numbers, teaching points 1, 2, 5 and 6", url = "https://ncetm.org.uk/classroom-resources/primm-221-factors-multiples-prime-numbers-and-composite-numbers/" },
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+arguments_for = ["Division finds the value in $bq=a$ for $b\\ne0$. Learners now ask whether that value is an integer. In $3q=12$ the partner is 4, while in $5q=12$ the valid quotient $2.4$ rules out 5. Gemini stressed exact tests and extended the examples to signed factors, as in $(-3)(-4)=12$. Both critiques recognize the missing-factor question even when no division is written."]
+arguments_against = ["The source definition uses products alone. Consecutive multiples $10<12<15$ already exclude 5. Claude therefore retained moderate confidence and cautioned that routinely dividing to check an answer is weak evidence of understanding. Gemini gave more weight to systematic testing."]
+references = [
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Division"
+arguments_for = ["Once integer products are understood, dividing by each candidate is a repeatable strategy. For instance, $84\\div7=12$ gives a pair, while $84\\div5=16.8$ eliminates 5."]
+arguments_against = ["Treating division solely as a calculation method misses what the learner understands when deciding whether $5q=84$ has an integer solution. Multiplying out and dividing back can even conceal recognition of the given factors."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisibilityOfCollections"
+arguments_for = ["Twelve counters fit into threes exactly. Trying fives leaves two. A learner could generalize the contrast between successful and failed grouping to a numerical factor test. The existing routes to DivisionOfCollections cover a completed split only."]
+arguments_against = ["Both researchers distinguish testing the feasibility of one bounded partition from developing integer products. The new idea about leftover objects corresponds most closely to exact division versus division with a remainder. Signed pairs such as $(-3,-4)$ also have no literal grouping here."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisibilityOfCollections"
+arguments_for = ["With products and missing factors established, a learner could model “does 5 divide 12?” by making two groups of five and seeing two counters left. That picture supplies a failure case beyond a completed split."]
+arguments_against = ["The picture specifically represents a remainder test. Reading factors from a successful split already has a route through Multiplication translates DivisionOfCollections. The extra step in the failure case is interpreting leftovers, which is closer to exact versus inexact grouping."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PerfectDivisibility"
+arguments_for = ["From $12=3\\times4+0$ a learner can name the divisor and quotient as partners and the dividend as their multiple. The remainder condition separates this from $12=5\\times2+2$."]
+arguments_against = ["For a positive divisor, saying the remainder vanishes already states the same integer-product condition. The source also covers negative partners and can start with two known factors without computing any remainder."]
+references = [
+  { title = "NCETM, Factors, multiples, prime numbers and composite numbers, teaching points 1, 2, 5 and 6", url = "https://ncetm.org.uk/classroom-resources/primm-221-factors-multiples-prime-numbers-and-composite-numbers/" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+]
+
+[[claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/PerfectDivisibility"
+arguments_for = ["Writing $12=3\\times4+0$ alongside $3\\times4=12$ could help learners connect “divides exactly” to “is a factor of”."]
+arguments_against = ["Once the two expansions are accounted for, appending zero simply restates equality for positive divisors. A general quotient-and-remainder representation would involve EuclideanDivision and would also express failures."]
+references = [
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+]
+
+[[claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Modulo"
+arguments_for = ["A learner can use $84\\bmod7=0$ and $84\\bmod5=4$ to distinguish factors from nonfactors."]
+arguments_against = ["Modulo returns a remainder and loses the partner 12. It already expands Division. The product relation makes sense without a separate operation extracting the remainder. Claude explicitly adopted Gemini’s point about the missing partner in critique."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Modulo"
+arguments_for = ["After products and missing factors are understood, checking for a zero remainder is reusable. A yes-or-no question such as whether 7 divides 84 needs no partner."]
+arguments_against = ["Both researchers judged this a particular implementation of the exactness check. The criterion a learner must connect to factors is the zero-remainder condition in PerfectDivisibility for positive divisors. The operator itself also returns nonzero remainders for unrelated tasks."]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[rounds]]
+number = 1
+ontology_tag = "v0.42.0"
+orchestrator = { name = "Orchestrator", model = "gpt-6" }
+reviewer = "Human"
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Multiplication"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the link. The first step on the alternate path classifies the missing value, and the second reverses a product to obtain it. Neither step starts with two known integers to generate products or read a pair directly. Even $0=0\\times k$ makes sense for all integers $k$ where $0\\div0$ is undefined. The forward development is distinct and does not reverse an operation (ONT-R1, ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+  { title = "NCETM, Factors, multiples, prime numbers and composite numbers, teaching points 1, 2, 5 and 6", url = "https://ncetm.org.uk/classroom-resources/primm-221-factors-multiples-prime-numbers-and-composite-numbers/" },
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Division"
+recommendation = "approve"
+decision = "approve"
+rationale = "Keep the link. The learner turns finding a partner into deciding whether any integer partner exists. Even bracketing 12 answers this question. The nonzero restriction belongs to Division. With this edge excluded, no path reaches Division from the source. Eight further Areas would lose that route. This consequence carries no independent weight. Both researchers support the concept even though they emphasized different methods (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "support" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "support" },
+]
+references = [
+  { title = "California Department of Education, 4.OA.4, factor pairs and multiples", url = "https://www2.cde.ca.gov/cacs/id/web/368" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Division"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Reject the substitution. Both researchers give precedence to the conceptual step in expands Division. A second predicate for the same pair would duplicate it (ONT-R1, ONT-R6). The Cambridge summary cautions against inferring understanding from a routine check. Claude could not verify the cited 1996 study, so this conclusion does not depend on that interpretation."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/DivisibilityOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the direct expansion. The closest intermediate for the leftover question is PerfectDivisibility for positive group sizes. No authored path reaches DivisibilityOfCollections. Neither that gap nor the specialization of pairs establishes a direct foundation for the source (ONT-R3, ONT-R4, ONT-R7, ONT-R9, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/DivisibilityOfCollections"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the translation. A restricted model can be useful, but the distinct part of this one represents the remainder criterion. Both researchers found insufficient evidence for a separate, immediate representation of the factor and multiple relation beyond those steps. The two collection Areas remain distinct (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/PerfectDivisibility"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the link. Both researchers found no independent step from formal remainder-zero division to the source beyond the retained product and missing-factor developments. PerfectDivisibility has no existing route from the source. Its narrower overlap alone cannot establish priority (ONT-R3, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Factors, multiples, prime numbers and composite numbers, teaching points 1, 2, 5 and 6", url = "https://ncetm.org.uk/classroom-resources/primm-221-factors-multiples-prime-numbers-and-composite-numbers/" },
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+]
+
+[[rounds.claims]]
+predicate = "translates"
+target = "http://edugraph.io/edu/PerfectDivisibility"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline a separate translation. Neither researcher identified a distinct way to apply the source by restating the successful case alone (ONT-R1, ONT-R3, ONT-R6)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "NCETM, Properties of factors and multiples, section 1, using exact division to identify factors", url = "https://www.ncetm.org.uk/media/vfeeuuie/ncetm_spine2_segment21_y5.pdf#page=8" },
+]
+
+[[rounds.claims]]
+predicate = "expands"
+target = "http://edugraph.io/edu/Modulo"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline the expansion. No path reaches Modulo here. Adding it would lead back to Division through a remainder calculation without explaining a new step from that calculation to integer products (ONT-R3, ONT-R6, ONT-R7)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
+
+[[rounds.claims]]
+predicate = "integrates"
+target = "http://edugraph.io/edu/Modulo"
+recommendation = "reject"
+decision = "reject"
+rejection_reason = "Saved together because both researchers opposed the claim and the orchestrator recommended rejection."
+rationale = "Decline a separate strategy link. A yes-or-no test is useful, but its immediate explanation runs through the zero-remainder criterion. No distinct general strategy beyond that criterion was established for the source (ONT-R3, ONT-R6, ONT-R7, ONT-W2)."
+positions = [
+  { name = "claude-opus-5-6", model = "claude-opus-5-6", stance = "oppose" },
+  { name = "Gemini (High)", model = "Gemini (High)", stance = "oppose" },
+]
+references = [
+  { title = "Cambridge Mathematics, Espresso 43, sections 2–4, grouping, divisibility and reasoning from products", url = "https://www.cambridgemaths.org/Images/espresso_43_factors_multiples_and_prime_numbers.pdf#page=2" },
+]
