@@ -281,6 +281,16 @@
 :DayIntervals a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Time expressed in intervals of days.";
     edu:specializes :TimeIntervals.
+:DecimalDividend a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "A division context in which the dividend is expressed as a base-ten decimal numeral with an explicit decimal separator and at least one fractional-place digit, including whole-valued decimals. Dividends written without fractional decimal places, as fractions or mixed numbers, or in scientific notation are excluded.";
+    rdfs:comment "The dividend 1.5 in 1.5 ÷ 3; the dividend 0.48 in 0.48 ÷ 0.12; the dividend 3.0 in 3.0 ÷ 1.5.";
+    edu:implies :DecimalNumbers;
+    edu:partOf :DividendNumberType.
+:DecimalDivisor a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "A division context in which the divisor is expressed as a base-ten decimal numeral with an explicit decimal separator and at least one fractional-place digit, including whole-valued decimals. Divisors written without fractional decimal places, as fractions or mixed numbers, or in scientific notation are excluded.";
+    rdfs:comment "The divisor 1.5 in 3 ÷ 1.5; the divisor 0.12 in 0.48 ÷ 0.12; the divisor 2.0 in 5 ÷ 2.0.";
+    edu:implies :DecimalNumbers;
+    edu:partOf :DivisorNumberType.
 :DecimalNumbers a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Real numbers represented using base-ten positional notation.";
     rdfs:comment "0.25 or 2.0. Decimal representation does not by itself establish that a value has a nonzero fractional part.";
@@ -356,6 +366,10 @@
 :DividendDigitCount a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Digit-count distinctions for the dividend of a mathematical operation.";
     edu:partOf :OperandDigitCount.
+:DividendNumberType a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "The numeric form or number system of the dividend, the quantity being divided in a division operation, excluding the divisor, the quotient, and operand digit counts.";
+    rdfs:comment "The integer dividend 16 in 16 ÷ 4; the fractional dividend 1/2 in 1/2 ÷ 12; the decimal dividend 1.5 in 1.5 ÷ 3.";
+    edu:partOf :ValueNumberType.
 :DividingByVariableExpression a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Constraint transformations that divide both sides of an equation or inequality by the same expression containing a variable, with its zeros considered relative to the original domain.";
     rdfs:comment "The proposed step from x(x - 1) = 0 to x - 1 = 0 by division by x over the reals.";
@@ -363,6 +377,10 @@
 :DivisorDigitCount a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Digit-count distinctions for the divisor of a mathematical operation.";
     edu:partOf :OperandDigitCount.
+:DivisorNumberType a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "The numeric form or number system of the divisor, the quantity by which the dividend is divided in a division operation, excluding the dividend, the quotient, and operand digit counts.";
+    rdfs:comment "The integer divisor 4 in 16 ÷ 4; the fractional divisor 1/2 in 12 ÷ 1/2; the decimal divisor 1.5 in 3 ÷ 1.5.";
+    edu:partOf :ValueNumberType.
 :Dollar a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The Dollar currency.";
     edu:integrates :MajorDenomination, :MinorDenomination;
@@ -483,11 +501,11 @@
 :FractionDividend a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A division context in which the dividend is expressed as a fraction.";
     edu:implies :FractionNumbers;
-    edu:partOf :ValueNumberType.
+    edu:partOf :DividendNumberType.
 :FractionDivisor a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A division context in which the divisor is expressed as a fraction.";
     edu:implies :FractionNumbers;
-    edu:partOf :ValueNumberType.
+    edu:partOf :DivisorNumberType.
 :FractionExponent a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "An exponentiation context in which an exponent is expressed as a fraction.";
     rdfs:comment "16^(1/2).";
@@ -617,11 +635,11 @@
 :IntegerDividend a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A division context in which the dividend is an integer.";
     edu:implies :IntegerNumbers;
-    edu:partOf :ValueNumberType.
+    edu:partOf :DividendNumberType.
 :IntegerDivisor a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A division context in which the divisor is an integer.";
     edu:implies :IntegerNumbers;
-    edu:partOf :ValueNumberType.
+    edu:partOf :DivisorNumberType.
 :IntegerExponent a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "An exponentiation context in which an exponent is an integer.";
     rdfs:comment "2^3 or 10^-2.";
