@@ -479,7 +479,7 @@
     rdfs:isDefinedBy "A mathematical expression with exactly four explicit operand occurrences, counted across all nested operations.";
     rdfs:comment "4 + 7 + 5 + 2 and (8 × 2) + (8 × 10) each present four operands; the repeated 8 counts twice.";
     edu:expands :ThreeOperands;
-    edu:specializes :OperandCardinality.
+    edu:specializes :MultipleOperands.
 :FractionDividend a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A division context in which the dividend is expressed as a fraction.";
     edu:implies :FractionNumbers;
@@ -816,6 +816,10 @@
     rdfs:comment "Comparing fractions of different wholes, converting between measurement scales, or relating positions in different coordinate systems.";
     edu:expands :SingleFrameOfReference;
     edu:specializes :ReferenceFrameComplexity.
+:MultipleOperands a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "A mathematical expression with two or more explicit non-composite operand occurrences, counted across all nested operations. Repeated values count at each occurrence, while composite subexpressions and standalone results across an equation or inequality are not additional operands.";
+    rdfs:comment "4 + 4; 8 × (2 + 10); (8 × 2) + (8 × 10); 1 + 2 + 3 + 4 + 5.";
+    edu:partOf :OperandCardinality.
 :MultiplesOf10 a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Integer values divisible by 10 without a remainder.";
     rdfs:comment "10, 20, and 50, when divisibility by 10 is relevant to the task.";
@@ -1390,6 +1394,10 @@
     rdfs:isDefinedBy "Probability or simulation trials in which a single observation completely determines the outcome of one trial.";
     rdfs:comment "Rolling one die once, drawing one card from a deck, or spinning one spinner a single time.";
     edu:partOf :TrialComplexity.
+:SingleOperand a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "A mathematical expression in which at least one unary operation acts on a single explicit non-composite operand occurrence across all nested operations. Standalone values or variables without an operation and composite intermediate subexpressions do not count as operands.";
+    rdfs:comment "|-4|, √25, 5!, or √(|-9|).";
+    edu:partOf :OperandCardinality.
 :SinglePattern a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A single sequence of terms generated or analyzed according to a rule.";
     rdfs:comment "Generating a pattern by repeatedly adding 3.";
@@ -1638,7 +1646,7 @@
     rdfs:isDefinedBy "A mathematical expression with exactly three explicit operand occurrences, counted across all nested operations.";
     rdfs:comment "4 + 7 + 5 and 8 × (2 + 10) each present three operands. In 8 × (2 + 10) = 96, the operands of the left-hand expression are 8, 2, and 10.";
     edu:expands :TwoOperands;
-    edu:specializes :OperandCardinality.
+    edu:specializes :MultipleOperands.
 :ThreeVariables a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Exactly three distinct variables designated by the task as inputs or unknowns in the studied expression, constraint, system, or function, excluding fixed parameters and quantities designated solely as outputs. Designated unknowns may be jointly constrained, and a designated function input still counts when the output is constant with respect to it.";
     rdfs:comment "Solution triples (x, y, z) in x + y + z = 6; unknowns x, y, and z in a 3-by-3 linear system; inputs l, w, and h in the volume function V(l, w, h) = l * w * h.";
@@ -1701,7 +1709,7 @@
 :TwoOperands a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A mathematical expression with exactly two explicit operand occurrences, counted across all nested operations.";
     rdfs:comment "7 + 5 and 4 + 4 each present two operands, even when their values are equal.";
-    edu:specializes :OperandCardinality.
+    edu:specializes :MultipleOperands.
 :TwoVariables a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Exactly two distinct variables designated by the task as inputs or unknowns in the studied expression, constraint, system, or function, excluding fixed parameters and quantities designated solely as outputs. Designated unknowns may be jointly constrained, and a designated function input still counts when the output is constant with respect to it.";
     rdfs:comment "Solution pairs (x, y) in 2x + y = 12; unknowns x and y in the system x + y = 5 and x - y = 1; inputs l and w in the area function A(l, w) = l * w.";
