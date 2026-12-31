@@ -2283,6 +2283,11 @@
     rdfs:isDefinedBy "A number-valued function on the positive integers with f(1) = 1 and f(mn) = f(m)f(n) for coprime positive integers m and n.";
     rdfs:comment "Multiplying the divisor counts of 4 and 3 to obtain the divisor count of 12: 3 * 2 = 6.";
     edu:partOf :NumberTheoreticFunctions.
+:NestedIntervalCompleteness a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The completeness property of the real numbers that every sequence of nonempty closed bounded real intervals, each containing the next, has at least one common real number, and a unique common real number when the interval lengths tend to zero. Within the rational numbers alone, or when closedness or boundedness is omitted, nested nonempty intervals need not share a common point.";
+    rdfs:comment "The nested intervals [1, 2], [1.4, 1.5], [1.41, 1.42], ... have the single common real number sqrt(2) and no common rational number; the open intervals (0, 1/n) and unbounded intervals [n, +infinity) for n >= 1 have empty intersection.";
+    edu:expands :BoundedIntervals;
+    edu:partOf :RealNumberFoundations.
 :NewtonMethod a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "Approximating a root through x_(n+1)=x_n-f(x_n)/f'(x_n) where the derivative is nonzero, using tangent-line roots as successive estimates. Convergence depends on the function and starting value.";
     rdfs:comment "For x^2-2 from x_0=1, the first two updates are 1.5 and 17/12.";
@@ -2336,8 +2341,8 @@
     rdfs:comment "Explaining why every integer is rational, or why a real number cannot be both rational and irrational.";
     edu:partOf :NumberSystems.
 :NumberSystems a owl:NamedIndividual, edu:Area;
-    rdfs:isDefinedBy "The membership relationships, extensions, and operation-dependent properties of systems of numbers.";
-    rdfs:comment "The inclusion of integers in the rational numbers; real and imaginary parts of complex numbers; irrational results of mixed rational and irrational operations.";
+    rdfs:isDefinedBy "The defining structures and properties, membership relationships, extensions, and operation-dependent behavior of systems of numbers.";
+    rdfs:comment "The inclusion of integers in the rational numbers; completeness of the real numbers under nested intervals; real and imaginary parts of complex numbers; irrational results of mixed rational and irrational operations.";
     edu:partOf :NumberTheory.
 :NumberTheoreticFunctions a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The study of numerical functions on positive integers through divisibility, coprimality, prime factorization, and relationships among their values.";
@@ -3054,6 +3059,10 @@
     rdfs:isDefinedBy "A straight, one-dimensional figure that starts at a fixed point and extends infinitely in one direction.";
     edu:expands :Line;
     edu:partOf :OneDimensionalObjects.
+:RealNumberFoundations a owl:NamedIndividual, edu:Area;
+    rdfs:isDefinedBy "The order, density, and completeness properties that characterize the real number system and distinguish the real continuum from the rational numbers. Rationality criteria for individual numbers and formal limit theory for sequences and functions are excluded.";
+    rdfs:comment "Isolating sqrt(2) as the unique real number common to nested rational intervals [1, 2], [1.4, 1.5], [1.41, 1.42], ...; finding both rational and irrational numbers between any two distinct real numbers; exceeding any real bound with a positive integer multiple of a positive step.";
+    edu:partOf :NumberSystems.
 :Rectangle a owl:NamedIndividual, edu:Area;
     rdfs:isDefinedBy "The study of four-sided polygons with four right angles, their properties, and related measurements.";
     edu:integrates :RightAngle;
