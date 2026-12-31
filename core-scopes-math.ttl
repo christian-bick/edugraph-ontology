@@ -1025,6 +1025,12 @@
     rdfs:comment "-1000000, 0, and 1000000 each satisfy this inclusive upper bound on absolute value.";
     edu:contradicts :NumbersLarger1000000;
     edu:expands :NumbersSmaller100000;
+    edu:implies :NumbersSmaller10000000;
+    edu:specializes :NumericRange.
+:NumbersSmaller10000000 a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Numeric contexts in which all numerical values serving as inputs or results of the task have absolute values less than or equal to 10000000.";
+    rdfs:comment "3718 × 394 = 1464892; 4000 × 2500 = 10000000; -10000000 + 2500000 = -7500000.";
+    edu:expands :NumbersSmaller1000000;
     edu:specializes :NumericRange.
 :NumbersSmaller120 a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Numeric contexts in which all numerical values serving as inputs or results of the task have absolute values less than or equal to 120.";
