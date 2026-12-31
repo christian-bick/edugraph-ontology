@@ -834,6 +834,11 @@
     rdfs:comment "Comparing fractions of different wholes, converting between measurement scales, or relating positions in different coordinate systems.";
     edu:expands :SingleFrameOfReference;
     edu:specializes :ReferenceFrameComplexity.
+:MultipleMeasurementUnits a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Unit-bearing quantity expressions in which a single measured or monetary quantity is written across two or more explicit value-unit terms using different-sized commensurate units for the same attribute or currency.";
+    rdfs:comment "2 km 500 m; 1 h 30 min; 3 euros 45 cents; 5 ft 8 in; 2 h 15 min 30 s; 2 m 135 cm.";
+    edu:expands :SingleMeasurementUnit;
+    edu:partOf :UnitComplexity.
 :MultipleOperands a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A mathematical expression with two or more explicit non-composite operand occurrences, counted across all nested operations. Repeated values count at each occurrence, while composite subexpressions and standalone results across an equation or inequality are not additional operands.";
     rdfs:comment "4 + 4; 8 × (2 + 10); (8 × 2) + (8 × 10); 1 + 2 + 3 + 4 + 5.";
@@ -1414,6 +1419,10 @@
     rdfs:isDefinedBy "Constructing a result in one composition level from inputs that are not themselves produced by another composition represented in the task.";
     rdfs:comment "Directly assembling component shapes into one figure, forming one sum directly from several numbers, or combining initial transformations into one composite transformation without reusing an intermediate result.";
     edu:specializes :CompositionDepth.
+:SingleMeasurementUnit a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Standalone unit-bearing quantity expressions in which an individual measured or monetary quantity is written as one numerical value with a single explicit unit symbol or name, including a single derived product or quotient unit. Component terms within a multi-unit expression for one quantity, pure numbers without units, base-ten place-value decompositions, calendar dates, and unlabeled clock displays are excluded.";
+    rdfs:comment "2.5 km; 2,500 m; 2 1/2 km; 45 minutes; 3.50 euros; 60 km/h.";
+    edu:partOf :UnitComplexity.
 :SingleObservationTrial a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Probability or simulation trials in which a single observation completely determines the outcome of one trial.";
     rdfs:comment "Rolling one die once, drawing one card from a deck, or spinning one spinner a single time.";
@@ -1746,6 +1755,10 @@
     rdfs:isDefinedBy "Partitioning a whole into parts that do not have equal measure.";
     edu:contradicts :EqualShares;
     edu:specializes :PartitionAbstraction.
+:UnitComplexity a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Structural conditions of unit-bearing quantity expressions that determine whether an individual measured or monetary quantity is written with one explicit unit or across multiple commensurate units of different sizes.";
+    rdfs:comment "2.5 km; 2,500 m; 2 km 500 m; 1 h 30 min; 3 euros 45 cents.";
+    edu:partOf :ComplexityScope.
 :UnitFractions a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Fraction values with numerator one and a positive integer denominator.";
     rdfs:comment "One half, one third, one quarter, and one eighth, each representing one of the equal parts of a whole.";
