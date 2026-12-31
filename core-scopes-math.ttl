@@ -1129,6 +1129,10 @@
     rdfs:isDefinedBy "The representational form of graphic objects used in the content.";
     rdfs:comment "Objects represented by pixel images or by geometric primitives.";
     edu:partOf :ObjectRepresentation.
+:ObliqueDrawing a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Planar drawings of three-dimensional geometric figures in which shapes and segments parallel to the picture plane retain their true angles and lengths at a uniform drawing scale. Depth perpendicular to that plane is represented along parallel lines in a fixed direction with a constant positive depth scale factor.";
+    rdfs:comment "A rectangular prism drawn with a scaled rectangular front face and receding depth edges at 45 degrees and half length; a square pyramid on a grid with its front base edge and vertical height at drawing scale and receding base edges along grid diagonals.";
+    edu:specializes :VisualGeometry.
 :ObservedDataEvidence a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Data presented as records of observations or measurements of a real process or population.";
     rdfs:comment "A table of recorded plant heights used to examine a growth claim. Reading supplied data need not require observing a measurement directly from an object or instrument.";
