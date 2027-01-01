@@ -726,6 +726,18 @@
     rdfs:comment "A two-liter container has a volume of two cubic decimeters. The mass of a liter of a substance depends on its density and is not part of the unit's definition.";
     edu:specializes :MetricVolumeScale;
     edu:translates :CubicDecimeterScale.
+:LogarithmsBase10 a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Logarithmic expressions with ten as their base, including implicit base-ten notation such as lg, or unadorned log under a stated base-ten convention. Logarithms with other or unspecified bases, unadorned log without a stated base-ten convention, and base-ten powers or scientific notation without a base-ten logarithm are excluded.";
+    rdfs:comment "log_10(100); log_10(x); lg(0.01); log_10(10^t) = t.";
+    edu:specializes :NumericLogarithms.
+:LogarithmsBase2 a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Logarithmic expressions with two as their base, including implicit base-two notation such as lb or ld, or unadorned log under a stated base-two convention. Logarithms with other or unspecified bases, unadorned log without a stated base-two convention, and base-two powers without a base-two logarithm are excluded.";
+    rdfs:comment "log_2(8); log_2(x); lb(16); ld(n); log_2(2^x) = x.";
+    edu:specializes :NumericLogarithms.
+:LogarithmsBaseE a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Logarithmic expressions with Euler's number e as their base, including implicit base-e notation such as ln, or unadorned log under a stated base-e convention. Logarithms with other or unspecified bases, unadorned log without a stated base-e convention, and base-e powers or non-base occurrences of e without a base-e logarithm are excluded.";
+    rdfs:comment "ln(2); ln(u); log_e(5); ln(exp(t)) = t.";
+    edu:specializes :NumericLogarithms.
 :MajorDenomination a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "The principal monetary unit of a currency, relative to which its smaller units are valued.";
     rdfs:comment "The dollar in US currency or the euro in euro currency.";
@@ -1097,8 +1109,13 @@
 :NumericDivisibility a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Constraints on whether integers are divisible by specified divisors.";
     edu:partOf :NumericAbstraction.
+:NumericLogarithms a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Specified bases of logarithmic expressions, distinct from positional numeral bases.";
+    rdfs:comment "log_2(8); lb(n); log_10(100); lg(x); ln(u); log_e(5).";
+    edu:partOf :NumericAbstraction.
 :NumericPowers a owl:NamedIndividual, edu:Scope;
-    rdfs:isDefinedBy "Numeric contexts involving mathematical powers with specified bases.";
+    rdfs:isDefinedBy "Specified bases of power or exponential expressions, distinct from positional numeral bases.";
+    rdfs:comment "2^3; 3.47 × 10^2; e^(2x); exp(t).";
     edu:partOf :NumericAbstraction.
 :NumericRange a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Numbers within a certain range of absolute values, inclusive of its boundaries.";
@@ -1219,11 +1236,15 @@
 :PowersOf10 a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Numeric contexts containing a power with base ten.";
     rdfs:comment "3.47 × 10^2, 10^0, or 10^-2.";
-    edu:partOf :NumericPowers.
+    edu:specializes :NumericPowers.
 :PowersOf2 a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "Numeric contexts containing a power with base two.";
     rdfs:comment "2^3, 2^0, or 2^-1.";
-    edu:partOf :NumericPowers.
+    edu:specializes :NumericPowers.
+:PowersOfE a owl:NamedIndividual, edu:Scope;
+    rdfs:isDefinedBy "Power or exponential expressions with Euler's number e as their base, including implicit base-e notation such as exp. Expressions with other or unspecified bases, base-ten E notation, base-e logarithms without a base-e power or exponential expression, and non-base occurrences of e such as x^e or standalone constant e are excluded.";
+    rdfs:comment "e^2; e^-1; e^(2x); exp(t); exp(ln(u)) = u.";
+    edu:specializes :NumericPowers.
 :ProbabilisticErrorBound a owl:NamedIndividual, edu:Scope;
     rdfs:isDefinedBy "A stated limit on the probability of exceeding a specified error criterion under identified model or sampling assumptions.";
     rdfs:comment "A procedure with at most a five-percent probability of exceeding a stated error tolerance. A confidence-interval coverage guarantee concerns repeated sampling, not an automatic probability assignment to a fixed parameter after observing data.";
